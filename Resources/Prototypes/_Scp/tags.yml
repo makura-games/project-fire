@@ -8,6 +8,9 @@
   id: IkeaRooms
 
 - type: Tag
+  id: ClosetLabyrinth
+
+- type: Tag
   id: ShuttleChair
 
 - type: Tag
