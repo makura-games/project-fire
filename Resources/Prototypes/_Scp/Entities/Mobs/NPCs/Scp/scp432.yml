@@ -67,7 +67,7 @@
         Base: dead
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
-    baseSprintSpeed: 4
+    baseSprintSpeed: 3
   - type: MobState
     allowedStates:
     - Alive
