@@ -35,6 +35,14 @@
     rootTask:
       task: ScpWanderCombatCompound
     blackboard:
+      NavClimb: !type:Bool
+        true
+      NavInteract: !type:Bool
+        true
+      NavPry: !type:Bool
+        true
+      NavSmash: !type:Bool
+        true
       IdleRange: !type:Single
         99
       MinimumIdleTime: !type:Single
@@ -42,9 +50,9 @@
       MaximumIdleTime: !type:Single
         0
       VisionRadius: !type:Single
-        10
+        9
       AggroVisionRadius: !type:Single
-        12
+        10
   - type: NpcFactionMember
     factions:
     - SCPs
@@ -131,3 +139,5 @@
       params:
         maxDistance: 12
         volume: -10
+  - type: ComplexInteraction
+  - type: SoundWhileAlive
