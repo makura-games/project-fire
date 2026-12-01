@@ -2,10 +2,18 @@
   parent:
   - BaseSimpleMob
   - MobCombat
+  - BaseSlicingRefinable
+  - BaseScp
   id: Scp432Monster
-  suffix: SCP-432
+  suffix: SCP-432-1
   name: ???
   components:
+  - type: ToolRefinable
+    refineResult:
+    - id: Scp432Meat
+      amount: 3
+    - id: Scp432Claw
+      amount: 2
   - type: PermanentStatusEffects
     statusEffects:
     - TraitStatusEffectMuted

@@ -653,6 +653,38 @@
     - 0,0,2,2
 
 - type: entity
+  id: Scp432Note1
+  parent: Paper
+  components:
+  - type: Paper
+    content: paper-text-scp432-note-1
+
+- type: entity
+  id: Scp432Note2
+  parent: Paper
+  components:
+  - type: Paper
+    content: paper-text-scp432-note-2
+
+- type: entity
+  id: Scp432Note3
+  parent: Paper
+  components:
+  - type: Paper
+    content: paper-text-scp432-note-3
+
+- type: entity
+  id: Scp432Note4
+  parent: Paper
+  components:
+  - type: Paper
+    content: paper-text-scp432-note-4
+    stampState: "paper_stamp-hos"
+    stampedBy:
+    - stampedColor: '#cc0000'
+      stampedName: stamp-component-stamped-name-regional-command
+
+- type: entity
   parent: BaseStructure
   id: SoundEmitterScp432
   categories: [ HideSpawnMenu ]
@@ -775,8 +807,32 @@
     contents: BaseClutter
 
   - !type:LimitedEntityDunGen
-    entity: Scp432Monster
+    entity: Scp432Note1
+    limit: 1
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Note2
+    limit: 1
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Note3
+    limit: 1
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Note4
     limit: 2
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Meat
+    limit: 4
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Claw
+    limit: 2
+
+  - !type:LimitedEntityDunGen
+    entity: Scp432Monster
+    limit: 3 # карта довольно большая поэтому не факт что за весь раунд один 432-1 встретит хоть какого нибудь человека
 
   - !type:LimitedEntityDunGen
     entity: ScpMobRandomClassDCorpseScp432
