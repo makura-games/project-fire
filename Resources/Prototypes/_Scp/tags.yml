@@ -113,6 +113,12 @@
   id: Scp2295Fiber
 
 - type: Tag
+  id: Scp432Meat
+
+- type: Tag
+  id: Scp432Claw
+
+- type: Tag
   id: ReinforcedMaskScp096
 
 - type: Tag
