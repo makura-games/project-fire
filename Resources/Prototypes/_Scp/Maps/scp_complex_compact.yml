@@ -52,7 +52,7 @@
             SeniorExternalAdministrativeZoneOfficer: [ 1, 1 ]
             ExternalAdministrativeZoneOfficer: [ 5, 5 ]
             JuniorExternalAdministrativeZoneOfficer: [ 3, -1 ]
-            FieldMedicalSpecialist: [ 1, 1 ]
+            # FieldMedicalSpecialist: [ 1, 1 ] # выводим до лучших времен
             # Научная служба
             LeadResearcher: [ 1, 1 ]
             AnomarchologyResearcher: [ 7, 8 ]
