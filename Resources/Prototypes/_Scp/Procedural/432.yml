@@ -685,6 +685,44 @@
       stampedName: stamp-component-stamped-name-regional-command
 
 - type: entity
+  id: MobHoboScp432
+  categories: [ HideSpawnMenu ]
+  parent: MobHuman
+  name: ???
+  components:
+  - type: RandomHumanoidAppearance
+    randomizeName: false
+    hairColor: "#331500FF"
+    facialHairColor: "#331500FF"
+  - type: Loadout
+    prototypes: [Scp432HoboGear]
+  - type: HTN
+    rootTask:
+      task: ScpWanderCombatCompound
+    blackboard:
+      NavClimb: !type:Bool
+        true
+      NavInteract: !type:Bool
+        true
+      NavPry: !type:Bool
+        true
+      NavSmash: !type:Bool
+        true
+      IdleRange: !type:Single
+        5
+      MinimumIdleTime: !type:Single
+        0
+      MaximumIdleTime: !type:Single
+        0
+      VisionRadius: !type:Single
+        5
+      AggroVisionRadius: !type:Single
+        1
+  - type: NpcFactionMember
+    factions:
+    - Chaos
+
+- type: entity
   parent: BaseStructure
   id: SoundEmitterScp432
   categories: [ HideSpawnMenu ]
@@ -710,12 +748,12 @@
   suffix: Dead, Scp class-D, SCP-432
   components:
   - type: Loadout
-    prototypes: [ Scp432Gear ]
+    prototypes: [ Scp432ClassDGear ]
   - type: Inventory
     templateId: human
 
 - type: startingGear
-  id: Scp432Gear
+  id: Scp432ClassDGear
   equipment:
     belt: FlashlightSeclite
     jumpsuit: ClothingUniformClassDHostile
@@ -732,6 +770,24 @@
     - PowerCellSmall
     - Flare
     - Flare
+
+- type: startingGear
+  id: Scp432HoboGear
+  equipment:
+    head: ClothingHeadPaperSack
+    jumpsuit: ClothingUniformClassDHostile
+    shoes: ClothingShoesClassD
+    back: ClothingBackpack
+  inhand:
+  - ScpNailBaseBallBat
+  storage:
+    back:
+    - DrinkWaterBottleFull
+    - ShardGlass
+    - FoodPacketChocolateTrash
+    - Screwdriver
+    - WrenchImprovised
+    - FoodPacketEnergyTrash
 
 - type: entityTable
   id: LabyrinthCorridorEntities
@@ -833,6 +889,10 @@
   - !type:LimitedEntityDunGen
     entity: Scp432Monster
     limit: 3 # карта довольно большая поэтому не факт что за весь раунд один 432-1 встретит хоть какого нибудь человека
+
+  - !type:LimitedEntityDunGen
+    entity: MobHoboScp432
+    limit: 3
 
   - !type:LimitedEntityDunGen
     entity: ScpMobRandomClassDCorpseScp432

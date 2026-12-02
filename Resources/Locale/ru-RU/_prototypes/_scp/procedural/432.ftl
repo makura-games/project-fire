@@ -44,3 +44,5 @@ paper-text-scp432-note-4 =
 ent-ScpMobRandomClassDCorpseScp432 = { ent-SalvageHumanCorpse }
     .suffix = Мёртвый, Класс-Д, SCP-432
     .desc = { ent-SalvageHumanCorpse.desc }
+
+ent-MobHoboScp432 = ???
