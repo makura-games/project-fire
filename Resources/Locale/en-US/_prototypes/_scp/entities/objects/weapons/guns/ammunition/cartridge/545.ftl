@@ -1,6 +1,6 @@
 ent-BaseCartridge545SP = cartridge (5,45)
     .desc =  A classic cartridge used by many automatic rifles and small light machine guns.
-ent-CartridgeLightRifleSP = cartridge (5,45)
+ent-Cartridge545SP = cartridge (5,45)
     .desc = { ent-BaseCartridge545SP.desc }
 ent-Cartridge545FMJ = cartridge (5,45 FMJ)
     .desc = A classic cartridge used by many automatic rifles and small light machine guns. A standard cartridge with a steel-core bullet.
