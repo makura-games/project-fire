@@ -32,3 +32,11 @@
   storage:
     back:
     - HandheldStationMap
+
+- type: loadout
+  id: ScpLoadoutClothingNeckFoundationStar
+  equipment:
+    nead: ClothingNeckFoundationStar
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ScpHeroClothingTimer
