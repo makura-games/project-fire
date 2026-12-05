@@ -160,6 +160,39 @@
       - ReagentId: Scp106Reagent
         Quantity: 20
 
+# Scp432
+
+- type: entity
+  id: Scp432Meat
+  parent: BaseScpResearchMaterial
+  name: clot of meat
+  description: Red clot of strange meat.
+  components:
+  - type: Sprite
+    sprite: _Scp/Objects/Research/research_material.rsi
+    state: scp432-meat
+  - type: Tag
+    tags:
+    - Scp432Meat
+
+- type: entity
+  id: Scp432Claw
+  parent: BaseScpResearchMaterial
+  name: sharp claw
+  description: Large and sharp claw of some animal.
+  components:
+  - type: Sprite
+    sprite: _Scp/Objects/Research/research_material.rsi
+    state: scp432-claw
+  - type: Tag
+    tags:
+    - Scp432Claw
+  - type: MeleeWeapon
+    attackRate: 1.5
+    damage:
+      types:
+        Slash: 15
+
 # Scp2295
 
 - type: entity

@@ -16,6 +16,19 @@
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base" ]
       state: scp-173
+    - map: ["festive"]
+      state: festive
+      visible: false
+  - type: HolidayVisuals
+    holidays:
+      festive:
+      - FestiveSeason
+      - NewYear
+  - type: GenericVisualizer
+    visuals:
+      enum.HolidayVisuals.Holiday:
+        festive:
+          festive: { visible: true }
   - type: Scp
     name: SCP-173
     class: Euclid
