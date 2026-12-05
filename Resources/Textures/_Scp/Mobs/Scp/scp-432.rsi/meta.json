@@ -1,0 +1,18 @@
+﻿{
+    "version": 1,
+    "license": "CC-BY-3.0",
+    "copyright": "made by peper",
+    "size": {
+        "x": 48,
+        "y": 48
+    },
+    "states": [
+        {
+            "name": "basic",
+            "directions": 4
+        },
+        {
+            "name": "dead"
+        }
+    ]
+}

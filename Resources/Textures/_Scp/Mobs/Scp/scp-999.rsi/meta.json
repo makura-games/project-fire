@@ -103,6 +103,10 @@
 		{
             "name": "equipped-HELMET",
             "directions": 4
+        },
+		{
+            "name": "festive",
+            "directions": 4
         }
     ]
 }
