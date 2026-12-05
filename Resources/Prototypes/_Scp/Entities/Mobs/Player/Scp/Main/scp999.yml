@@ -13,6 +13,19 @@
     layers:
     - state: default
       map: [ "enum.DamageStateVisualLayers.Base", "enum.Scp999States.Default", "movement" ]
+    - state: festive
+      map: ["festive"]
+      visible: false
+  - type: HolidayVisuals
+    holidays:
+      festive:
+      - FestiveSeason
+      - NewYear
+  - type: GenericVisualizer
+    visuals:
+      enum.HolidayVisuals.Holiday:
+        festive:
+          festive: { visible: true }
   - type: Item
     size: Huge
     sprite: _Scp/Mobs/Scp/scp-999.rsi
