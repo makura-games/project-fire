@@ -104,7 +104,7 @@
     distance: 2
     stunTime: 0.1
   - type: TTS
-    voice: Dota2Pudge
+    voice: SuperMutantFL3
   - type: GuideHelp
     guides:
     - ScpResearch
