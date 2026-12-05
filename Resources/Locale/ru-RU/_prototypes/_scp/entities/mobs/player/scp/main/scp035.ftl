@@ -1,3 +1,3 @@
-ent-ClothingMaskScp035 = ???
+ent-ClothingMaskScp035 = фарфоровая маска
+    .desc = Белая фарфоровая маска. Из ее глазниц идёт странная чёрная субстанция.
 ent-MobServant035 = ???
-    .desc = ???
