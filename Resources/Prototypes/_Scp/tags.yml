@@ -206,6 +206,15 @@
   id: CartridgeRifleHeavy127MMM
 
 - type: Tag
+  id: Magazine545
+
+- type: Tag
+  id: Cartridge545
+
+- type: Tag
+  id: SpeedLoader127
+
+- type: Tag
   id: MagazineMP5
 - type: Tag
   id: Wall

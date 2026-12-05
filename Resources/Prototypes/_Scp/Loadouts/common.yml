@@ -12,6 +12,7 @@
   minLimit: 0
   maxLimit: 3
   loadouts:
+  - ScpLoadoutClothingNeckFoundationStar
   - ScpLoadoutClothingHeadHatFlowerWreath
   - ScpLoadoutClothingHeadHatHairflower
   - ScpLoadoutClothingMultipleHeadphones

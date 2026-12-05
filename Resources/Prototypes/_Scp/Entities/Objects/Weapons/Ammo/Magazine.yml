@@ -1,0 +1,141 @@
+- type: entity
+  id: BaseMagazine545
+  name: Magazine (5,45)
+  parent: [ BaseItem, BaseSecurityContraband ]
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+      - Magazine545
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - Cartridge545
+    proto: Cartridge545SP
+    capacity: 30
+  - type: Item
+    size: Small
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _Scp/Objects/Weapons/Ammo/Maga545.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance
+
+- type: entity
+  id: Magazine545big
+  name: drum magazine (5.45)
+  parent: BaseNonCycleableAmmoItem
+  components:
+  - type: Tag
+    tags:
+    - Magazine545
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    proto: Cartridge545SP 
+    whitelist:
+      tags:
+      - Cartridge545
+    capacity: 95
+  - type: Item
+    size: Normal
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: _Sunrise/Objects/Weapons/Guns/Ammunition/Magazines/ppsh41.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance
+
+- type: entity
+  id: Magazine545FMJ
+  name: magazine (5,45 FMJ)
+  parent: BaseMagazine545
+  components:
+  - type: BallisticAmmoProvider
+    proto: Cartridge545FMJ
+
+- type: entity
+  id: Magazine545Incendiary
+  name: magazine (5,45 Incendiary)
+  parent: BaseMagazine545
+  components:
+  - type: BallisticAmmoProvider
+    proto: Cartridge545Incendiary
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: stripe
+      color: "#ff6e52"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#ff6e52"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#ff6e52"
+
+- type: entity
+  id: Magazine545AP
+  name: magazine (5,45 AP)
+  parent: BaseMagazine545
+  components:
+  - type: BallisticAmmoProvider
+    proto: Cartridge545AP
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+    - state: stripe
+      color: "#540000"
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#540000"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#540000"
+
+- type: entity
+  id: Magazine545Empty
+  name: magazine (5,45 Empty)
+  suffix: Empty
+  parent: BaseMagazine545
+  components:
+  - type: BallisticAmmoProvider
+    proto: null
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]

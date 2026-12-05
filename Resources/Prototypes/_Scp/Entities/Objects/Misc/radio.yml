@@ -58,6 +58,25 @@
             max: 1
       - !type:DoActsBehavior
         acts: ["Destruction"]
+  - type: Damageable
+  - type: TTS
+    voice: 314Zabolotniy
+
+- type: entity
+  id: MachineGunnerGRURadio
+  parent: ScpRadio
+  name: military radio
+  description: Military radio radio. Base 415, please respond.
+  suffix: GRU
+  components:
+  - type: Sprite
+    sprite: _Scp/Objects/Misc/GRU_radio.rsi
+    state: icon
+  - type: ItemToggleActiveSound
+    activeSound:
+      path: /Audio/_Scp/Effects/GRU_MG.ogg
+      params:
+        volume: -12
 
 - type: entity
   id: ScpOfficeRadio
