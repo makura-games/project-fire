@@ -578,6 +578,7 @@
   id: ScpWallMetalHardContainment
   name: metall wall hard containment
   components:
+  - type: Injurable
   - type: Sprite
     sprite: _Scp/Structures/Walls/metall_hard_contaiment.rsi
   - type: Icon

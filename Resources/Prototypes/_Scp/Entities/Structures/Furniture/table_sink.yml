@@ -8,6 +8,7 @@
   description: Wide metal counter with a built-in sink.
   suffix: Decorative
   components:
+  - type: Injurable
   - type: Sprite
     sprite: _Scp/Structures/Furniture/table_sink.rsi
     offset: 0.5,0
