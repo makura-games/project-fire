@@ -23,6 +23,7 @@
     holidays:
       festive:
       - FestiveSeason
+      - NewYear
   - type: GenericVisualizer
     visuals:
       enum.HolidayVisuals.Holiday:
