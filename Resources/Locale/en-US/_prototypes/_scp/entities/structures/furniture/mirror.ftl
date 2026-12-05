@@ -1,3 +1,3 @@
 ent-ScpMirror = golden mirror
-    .desc = A tall antique glided mirror.
+    .desc = A tall antique gilded mirror.
     .suffix = Decorative
