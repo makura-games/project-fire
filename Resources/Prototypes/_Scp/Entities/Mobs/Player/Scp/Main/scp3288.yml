@@ -93,11 +93,16 @@
     damage:
       types:
         Blunt: 60
+        Structural: 80
     attackRate: 0.5
-    range: 2
+    range: 2.5
+  - type: UseDelay
+    delay: 1.5
+  - type: UseDelayOnMeleeHit
   - type: MeleeThrowOnHit
-    speed: 2
-    distance: 0.25
+    speed: 5
+    distance: 2
+    stunTime: 0.1
   - type: TTS
     voice: Dota2Pudge
   - type: GuideHelp
@@ -117,7 +122,7 @@
         shape:
           !type:PhysShapeAabb
           bounds: "-0.25,-0.4,0.25,0.4"
-        density: 500
+        density: 5000
         mask:
         - MobMask
         layer:
