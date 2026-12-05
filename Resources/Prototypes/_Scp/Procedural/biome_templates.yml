@@ -117,3 +117,16 @@
         fractalType: None
       entities:
         - FloorWaterEntity
+
+# Ice
+
+- type: biomeTemplate
+  id: ScpComplexIce
+  layers:
+    - !type:BiomeTileLayer
+      tile: FloorIce
+      threshold: -1.0
+      noise:
+        seed: 0
+        frequency: 0.01
+        fractalType: None
