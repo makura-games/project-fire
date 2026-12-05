@@ -1,0 +1,9 @@
+- type: cargoProduct
+  id: ScpClothing
+  icon:
+    sprite: _Scp/Clothing/Uniforms/uniformSCP/sapient_scp.rsi
+    state: icon
+  product: CrateScpClothing5
+  cost: 2000
+  category: cargoproduct-category-name-science
+  group: market

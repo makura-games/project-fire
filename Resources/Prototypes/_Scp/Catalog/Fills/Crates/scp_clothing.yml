@@ -1,0 +1,18 @@
+- type: entity
+  id: CrateScpClothing5
+  parent: CrateGenericSteel
+  name: SCP clothing crate
+  description: A sealed steel crate containing five uniforms for humanoid SCP objects.
+  components:
+  - type: StorageFill
+    contents:
+      - id: ClothingUniformSapientScp
+        amount: 1
+      - id: ClothingUniformScp2020
+        amount: 1
+      - id: Scp208MilitaryClothing
+        amount: 1
+      - id: Scp208LooseClothing
+        amount: 1
+      - id: Scp2020SpaceClothing
+        amount: 1
