@@ -35,8 +35,9 @@
 
 - type: loadout
   id: ScpLoadoutClothingNeckFoundationStar
-  equipment:
-    neck: ClothingNeckFoundationStar
+  storage:
+    back: 
+    - ClothingNeckFoundationStar
   effects:
   - !type:GroupLoadoutEffect
     proto: ScpHeroClothingTimer
