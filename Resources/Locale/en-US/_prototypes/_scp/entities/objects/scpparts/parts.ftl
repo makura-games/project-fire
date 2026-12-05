@@ -24,3 +24,7 @@ ent-Scp2295Fiber1 = colorful fiber
     .desc = Colorful soft fibers with the smell of medicine and bleach, just like in hospitals.
 ent-ScpUniversalCloth = beige cloth
     .desc = A strange-feeling beige piece of cloth.
+ent-Scp432Meat = clot of meat
+    .desc = Red clot of strange meat.
+ent-Scp432Claw = sharp claw
+    .desc = Large and sharp claw of some animal.

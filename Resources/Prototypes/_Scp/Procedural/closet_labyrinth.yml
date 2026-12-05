@@ -1,0 +1,127 @@
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2a
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 0,0
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2b
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 3,0
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2c
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 6,0
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2d
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 9,0
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2e
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 0,3
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2f
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 3,3
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2g
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 6,3
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2h
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 9,3
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2i
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 0,6
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2j
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 3,6
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2k
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 6,6
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2l
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 9,6
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2m
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 0,9
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2n
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 3,9
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2o
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 6,9
+  tags:
+  - ClosetLabyrinth
+
+- type: dungeonRoom
+  id: ClosetLabyrinth2x2p
+  size: 2,2
+  atlas: /Maps/_Scp/closet_labyrinth.yml
+  offset: 9,9
+  tags:
+  - ClosetLabyrinth
