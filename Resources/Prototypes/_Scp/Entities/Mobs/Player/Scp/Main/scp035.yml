@@ -47,6 +47,7 @@
   categories: [ HideSpawnMenu ] #Must be configured to a King or the AI breaks.
   components:
   - type: Sprite
+    drawdepth: Mobs
     sprite: _Scp/Mobs/scp-035-servant.rsi
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base" ]
@@ -112,17 +113,10 @@
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: rat
+        Base: default
         BaseUnshaded: eyes
       Dead:
         Base: dead
-  - type: Butcherable
-    spawned:
-    - id: FoodMeatRat
-      amount: 1
-  - type: Vocal
-    emoteSounds: Mouse
-    wilhelmProbability: 0.001
   - type: Tag
     tags:
     - CannotSuicide
@@ -130,13 +124,8 @@
   - type: NoSlip
   - type: MobPrice
     price: 500 # rat wealth
-  - type: MobsterAccent
-    isBoss: false
   - type: Speech
     speechVerb: SmallMob
-  - type: GuideHelp
-    guides:
-    - MinorAntagonists
   - type: FireVisuals
     sprite: Mobs/Effects/onfire.rsi
     normalState: Mouse_burning
