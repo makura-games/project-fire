@@ -47,7 +47,6 @@
   categories: [ HideSpawnMenu ] #Must be configured to a King or the AI breaks.
   components:
   - type: Sprite
-    drawdepth: Mobs
     sprite: _Scp/Mobs/scp-035-servant.rsi
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base" ]
