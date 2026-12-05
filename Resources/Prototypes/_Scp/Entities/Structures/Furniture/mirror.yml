@@ -7,7 +7,6 @@
   components:
   - type: Injurable
   - type: Sprite
-#    scale: 2,2
     sprite: _Scp/Structures/Furniture/mirror.rsi
     noRot: true
     snapCardinals: false
