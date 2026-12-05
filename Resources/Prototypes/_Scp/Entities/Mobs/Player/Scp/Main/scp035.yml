@@ -75,19 +75,6 @@
   - type: NpcFactionMember
     factions:
     - SimpleHostile
-  - type: Physics
-    bodyType: KinematicController
-  - type: Fixtures
-    fixtures:
-      fix1:
-        shape:
-          !type:PhysShapeCircle
-          radius: 0.2
-        density: 30 #Bulky by mouse standards...
-        mask:
-        - SmallMobMask
-        layer:
-        - SmallMobLayer
   - type: MobState
   - type: MobThresholds
     thresholds:
@@ -104,12 +91,6 @@
       types:
         Slash: 5
         Piercing: 3
-  - type: Satiation
-    satiations:
-      Hunger:
-        prototype: NormalSatiationHunger
-      Thirst:
-        prototype: NormalSatiationThirst
   - type: DamageStateVisuals
     states:
       Alive:
@@ -117,18 +98,7 @@
         BaseUnshaded: eyes
       Dead:
         Base: dead
-  - type: Tag
-    tags:
-    - CannotSuicide
-    - FootstepSound
   - type: NoSlip
-  - type: MobPrice
-    price: 500 # rat wealth
-  - type: Speech
-    speechVerb: SmallMob
-  - type: FireVisuals
-    sprite: Mobs/Effects/onfire.rsi
-    normalState: Mouse_burning
 
 - type: htnCompound
   id: Scp035ServantCompound
