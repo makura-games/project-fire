@@ -6354,3 +6354,21 @@
     message: Исправлены реагенты
   id: 584
   url: https://github.com/makura-games/project-fire/pull/1224
+- author: MrZero1984
+  time: '2026-11-29T12:40:10.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Бейсбольная бита теперь вновь имеет 15 структурного урона.
+  id: 585
+  url: https://github.com/makura-games/project-fire/pull/1226
+- author: timur
+  time: '2026-11-29T12:43:56.0000000+00:00'
+  changes:
+  - type: Fix
+    message: резисты противоударного шлема КО изменены с 95 колющих, 80 режущих и 80 ушибов на 5 колющих, 20 режущих и 20 ушибов
+  - type: Fix
+    message: убран робастчат, корпоративный закон и новости станции из КПК
+  - type: Fix
+    message: урон боевого режима SCP-173 изменен на 10 ушибов
+  id: 586
+  url: https://github.com/makura-games/project-fire/pull/1227

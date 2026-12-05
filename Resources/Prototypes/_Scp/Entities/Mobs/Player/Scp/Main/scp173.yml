@@ -16,6 +16,19 @@
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base" ]
       state: scp-173
+    - map: ["festive"]
+      state: festive
+      visible: false
+  - type: HolidayVisuals
+    holidays:
+      festive:
+      - FestiveSeason
+      - NewYear
+  - type: GenericVisualizer
+    visuals:
+      enum.HolidayVisuals.Holiday:
+        festive:
+          festive: { visible: true }
   - type: Scp
     name: SCP-173
     class: Euclid
@@ -96,10 +109,7 @@
       collection: MetalThud
     damage:
       types:
-        Heat: 10
-        Shock: 10
-        Cold: 10
-        Caustic: 10
+        Blunt: 10
   - type: PermanentStatusEffects
     statusEffects:
     - TraitStatusEffectMuted
