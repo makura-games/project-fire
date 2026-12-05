@@ -13,7 +13,7 @@
   - type: Inventory
     templateId: scp2020
   - type: RestrictedEquipment
-    targetSlots: INNERCLOTHING
+    targetSlots: [ INNERCLOTHING ]
     whitelist:
       tags:
       - Scp2020Clothing

@@ -10,6 +10,11 @@
   - StripableInventoryBase
   - AppearanceScpHumanoid
   components:
+  - type: RestrictedEquipment
+    targetSlots: [ INNERCLOTHING ]
+    whitelist:
+      tags:
+      - Scp208Clothing
   - type: SlowOnDamage
     speedModifierThresholds:
       200: 0.9
