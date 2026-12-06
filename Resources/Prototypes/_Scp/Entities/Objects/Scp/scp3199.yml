@@ -43,6 +43,7 @@
   - type: MindContainer
   - type: RequireProjectileTarget
   - type: Alerts
+  - type: MobState
 
 - type: entity
   id: Scp3199EggFirst
