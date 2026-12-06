@@ -87,6 +87,11 @@
         prototype: NormalSatiationHunger
       Thirst:
         prototype: NormalSatiationThirst
+  - type: Vocal
+    emoteSounds: MaleHuman
+  - type: Emoting
+  - type: BodyEmotes
+    soundsId: GeneralBodyEmotes
 
 - type: startingGear
   id: Scp527Gear

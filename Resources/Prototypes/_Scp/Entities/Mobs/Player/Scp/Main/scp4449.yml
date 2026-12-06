@@ -88,6 +88,11 @@
     minimumSpeed: 30
   - type: ScpRestriction
     canTakeStaminaDamage: false
+  - type: Vocal
+    emoteSounds: MaleHuman
+  - type: Emoting
+  - type: BodyEmotes
+    soundsId: GeneralBodyEmotes
 
 - type: startingGear
   id: Scp4449Gear
