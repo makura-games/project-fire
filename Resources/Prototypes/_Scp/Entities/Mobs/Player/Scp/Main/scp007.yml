@@ -90,9 +90,6 @@
     - type: WatchingTarget
   - type: Vocal
     emoteSounds: MaleHuman
-  - type: Emoting
-  - type: BodyEmotes
-    soundsId: GeneralBodyEmotes
 
 - type: startingGear
   id: Scp007FormalGear

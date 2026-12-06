@@ -102,9 +102,6 @@
         prototype: NormalSatiationThirst
   - type: Vocal
     emoteSounds: MaleHuman
-  - type: Emoting
-  - type: BodyEmotes
-    soundsId: GeneralBodyEmotes
 
 - type: startingGear
   id: Scp2020FormalGear

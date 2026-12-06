@@ -146,9 +146,6 @@
       path: /Audio/_Scp/Scp208/idle.ogg
   - type: Vocal
     emoteSounds: MaleHuman
-  - type: Emoting
-  - type: BodyEmotes
-    soundsId: GeneralBodyEmotes
 
 - type: entity
   id: Scp208Wall
