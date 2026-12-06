@@ -89,6 +89,13 @@
   - type: ScpRestriction
     canPull: true
     canStandingState: true
+    canCarry: true
+  - type: Carrier
+    interactionRange: 1
+    maxPickupTime: 1
+    minThrowSpeed: 10
+    maxThrowSpeed: 20
+    maxThrowDistance: 6
   - type: Pullable
   - type: Puller
     needsHands: true
