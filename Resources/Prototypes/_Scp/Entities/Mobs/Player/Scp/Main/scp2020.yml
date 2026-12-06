@@ -43,7 +43,7 @@
     class: Euclid
   - type: NpcFactionMember
     factions:
-    - SimpleNeutral
+    - NanoTrasen # чтобы агрессивные сцп избивали
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 5

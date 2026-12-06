@@ -10,6 +10,7 @@
   - StripableInventoryBase
   - AppearanceScpHumanoid
   components:
+  - type: SoundWhileAlive
   - type: RestrictedEquipment
     targetSlots: [ INNERCLOTHING ]
     whitelist:
@@ -42,7 +43,7 @@
     class: Safe
   - type: NpcFactionMember
     factions:
-    - SimpleNeutral
+    - NanoTrasen # чтобы агрессивные сцп избивали
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 5
