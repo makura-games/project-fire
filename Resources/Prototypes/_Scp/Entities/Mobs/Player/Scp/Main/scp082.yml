@@ -89,6 +89,14 @@
   - type: ScpRestriction
     canPull: true
     canStandingState: true
+    canCarry: true
+  - type: Carrier
+    interactionRange: 1.5
+    maxPickupTime: 0.5
+    basePickupTime: 0.3
+    minThrowSpeed: 10
+    maxThrowSpeed: 20
+    maxThrowDistance: 6
   - type: Pullable
   - type: Puller
     needsHands: true
@@ -146,7 +154,7 @@
         shape:
           !type:PhysShapeAabb
           bounds: "-0.25,-0.4,0.25,0.4"
-        density: 1000
+        density: 2000
         mask:
         - MobMask
         layer:

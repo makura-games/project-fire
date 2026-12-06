@@ -43,7 +43,7 @@
     class: Euclid
   - type: NpcFactionMember
     factions:
-    - SimpleNeutral
+    - NanoTrasen # чтобы агрессивные сцп избивали
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 5
@@ -100,6 +100,8 @@
         prototype: NormalSatiationHunger
       Thirst:
         prototype: NormalSatiationThirst
+  - type: Vocal
+    emoteSounds: MaleHuman
 
 - type: startingGear
   id: Scp2020FormalGear

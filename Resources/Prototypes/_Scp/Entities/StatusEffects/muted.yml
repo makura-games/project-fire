@@ -1,0 +1,8 @@
+﻿- type: entity
+  id: ScpMutedStatusEffect
+  parent: StatusEffectBase
+  name: muted
+  components:
+  - type: StatusEffectAlert
+    alert: Muted
+  - type: ScpMutedStatusEffect
