@@ -56,7 +56,7 @@
   - type: Loadout
     prototypes: [ Scp492Gear ]
   - type: Damageable
-    damageModifierSet: Wood
+    damageModifierSet: SCP-492
   - type: Fixtures
     fixtures:
       fix1:
