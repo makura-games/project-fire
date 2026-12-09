@@ -62,12 +62,9 @@
       - !type:GibBehavior { }
       - !type:SpawnEntitiesBehavior
         spawn:
-          Scp3199EggFirst:
-            min: 0
+          FoodMeatHuman:
+            min: 1
             max: 1
-          FoodMeatAnomaly:
-            min: 0
-            max: 2
   - type: Satiation
     satiations:
       Hunger:
@@ -213,7 +210,7 @@
     userPopup: action-popup-lay-egg-user
     othersPopup: action-popup-lay-egg-others
     productionSound:
-      path: /Audio/_Sunrise/FleshCult/flesh_cultist_mutation.ogg
+      path: /Audio/_Sunrise/FleshCult/devour_flesh_cultist.ogg
   - type: SatiationProduction
     delay: 60
     delayMax: 120
