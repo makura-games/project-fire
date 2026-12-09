@@ -1,0 +1,23 @@
+- type: entity
+  id: AppearanceScp999
+  name: scp 999 appearance
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InitialBody
+    organs:
+      Torso: OrganScpTorso
+      Head: OrganScpHead
+      LegLeft: OrganScpLeftLeg
+      LegRight: OrganScpRightLeg
+      FootLeft: OrganScpLeftFoot
+      FootRight: OrganScpRightFoot
+      Brain: OrganHumanBrain
+      Eyes: OrganScpEyes
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganScpHumanoidStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
