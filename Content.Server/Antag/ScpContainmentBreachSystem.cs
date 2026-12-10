@@ -29,15 +29,15 @@ namespace Content.Server._Scp.GameTicking.Rules;
 
 public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpContainmentBreachComponent>
 {
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly EntityLookupSystem _entitylookup = default!;
-    [Dependency] private readonly AlertLevelSystem _alertLevel = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly ApcSystem _apc = default!;
-    [Dependency] private readonly BatterySystem _battery = default!;
-    [Dependency] private readonly IGameTiming _gametiming = default!;
-    [Dependency] private readonly SharedDoorSystem _door = default!;
-    [Dependency] private readonly AccessReaderSystem _accessReader = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private EntityLookupSystem _entitylookup = default!;
+    [Dependency] private AlertLevelSystem _alertLevel = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private ApcSystem _apc = default!;
+    [Dependency] private BatterySystem _battery = default!;
+    [Dependency] private IGameTiming _gametiming = default!;
+    [Dependency] private SharedDoorSystem _door = default!;
+    [Dependency] private AccessReaderSystem _accessReader = default!;
 
     private const string ParentDoor = "BlastDoor";
 
