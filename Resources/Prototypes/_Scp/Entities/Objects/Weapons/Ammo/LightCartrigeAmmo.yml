@@ -1,0 +1,160 @@
+#Bullet/Пуля
+
+- type: entity
+  id: Bullet545TraceAP
+  parent: BulletTrace
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    armorPenetration: 0.69
+    damage:
+      types:
+        Piercing: 11 
+  - type: ProjectilePierce
+    chance: 0.81
+    deviation: 0.05
+    pierceLevel: HardenedMetal
+  - type: ProjectileRicochet
+    chance: 0.48
+  - type: HitscanBasicVisuals
+    bullet:
+      sprite:
+        sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+        state: ap
+
+- type: entity
+  id: Bullet545TraceFMJ
+  parent: BulletTrace
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    armorPenetration: 0.25
+    damage:
+      types:
+        Piercing: 11 
+  - type: ProjectilePierce
+    chance: 0.69
+    deviation: 0.05
+    pierceLevel: Metal
+  - type: ProjectileRicochet
+    chance: 0.80
+  - type: HitscanBasicVisuals
+    bullet:
+      sprite:
+        sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+        state: fmj
+
+- type: entity
+  parent: BaseBulletIncendiary
+  id: Bullet545Incendiary
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 11
+        Heat: 6
+
+- type: entity
+  id: Bullet545TraceSP
+  parent: BulletTrace
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    armorPenetration: -0.15
+    damage:
+      types:
+        Piercing: 17
+  - type: StaminaDamageOnCollide
+    damage: 6
+  - type: ProjectilePierce
+    chance: 0.40
+    deviation: 0.05
+    pierceLevel: Metal
+  - type: ProjectileRicochet
+    chance: 0.30
+  - type: HitscanBasicVisuals
+    bullet:
+      sprite:
+        sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+        state: sp
+
+#Cartridge/Патрон
+
+- type: entity
+  id: BaseCartridge545SP
+  name: Cartridge (5,45)
+  parent: [ BaseCartridge, BaseSecurityContraband ]
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Tag
+    tags:
+    - Cartridge545
+  - type: Sprite
+    sprite: _Scp/Objects/Weapons/Ammo/LightCartrigeAmmo.rsi
+    scale: 0.60, 0.60
+    layers:
+    - state: base
+      map: ["enum.AmmoVisualLayers.Base"]
+  - type: Appearance
+  - type: SpentAmmoVisuals
+
+- type: entity
+  id: Cartridge545SP
+  name: Cartridge (5,45)
+  parent: BaseCartridge545SP
+  components:
+  - type: CartridgeAmmo
+    proto: Bullet545TraceSP
+  - type: Sprite
+    layers:
+      - state: base
+        map: [ "enum.AmmoVisualLayers.Base" ]
+      - state: tip
+        map: [ "enum.AmmoVisualLayers.Tip" ]
+        color: "#3F47DB"
+
+- type: entity
+  id: Cartridge545AP
+  name: Cartridge (5,45 AP)
+  parent: BaseCartridge545SP
+  components:
+  - type: CartridgeAmmo
+    proto: Bullet545TraceAP
+  - type: Sprite
+    layers:
+      - state: base
+        map: [ "enum.AmmoVisualLayers.Base" ]
+      - state: tip
+        map: [ "enum.AmmoVisualLayers.Tip" ]
+        color: "#540000"
+
+- type: entity
+  id: Cartridge545Incendiary
+  name: Cartridge (5,45 Incendiary)
+  parent: BaseCartridge545SP
+  components:
+  - type: CartridgeAmmo
+    proto: Bullet545Incendiary
+  - type: Sprite
+    layers:
+      - state: base
+        map: [ "enum.AmmoVisualLayers.Base" ]
+      - state: tip
+        map: [ "enum.AmmoVisualLayers.Tip" ]
+        color: "#ff6e52"
+
+- type: entity
+  id: Cartridge545FMJ
+  name: Cartridge (5,45 FMJ)
+  parent: BaseCartridge545SP
+  components:
+  - type: CartridgeAmmo
+    proto: Bullet545TraceFMJ
+  - type: Sprite
+    layers:
+      - state: base
+        map: [ "enum.AmmoVisualLayers.Base" ]
+      - state: tip
+        map: [ "enum.AmmoVisualLayers.Tip" ]
+        color: "#B68F0E"
