@@ -117,7 +117,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
                 var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 15f);
                 foreach (var door in entityDoors)
                 {
-                    if (Prototype(door.Owner).ID == parent || !_protoManager.HasParent<EntityPrototype>(Prototype(door.Owner).ID, parent))
+                    if (Prototype(door.Owner).ID == parent || Prototype(door.Owner).Parents?.Contains(ParentDoor) != true))
                         continue;
                         
                     _door.SetState(door.Owner, DoorState.Opening, door.Comp);
