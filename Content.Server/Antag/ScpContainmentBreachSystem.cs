@@ -65,18 +65,11 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             comp1.AlivePlayers = alivePlayers;
         }
 
-        var queryBreach = EntityQueryEnumerator<ScpContainmentBreachComponent, GameRuleComponent>();
-        while (queryBreach.MoveNext(out var uid, out var comp1, out var comp2))
+        if (!component.Breach && _gametiming.CurTime > component.TriggerTime)
         {
-            if (comp1.Breach || !GameTicker.IsGameRuleActive(uid, comp2))
-                continue;
-
-            if (_gametiming.CurTime >  comp1.TriggerTime )
-            {
-                ContainmentBreach();
-                comp1.Breach = true;
-                return;
-            }
+            ContainmentBreach();
+            component.Breach = true;
+            return;
         }
         
         if (comp1.Breach)
