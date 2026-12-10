@@ -39,7 +39,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
 
-    private static readonly HashSet<string> ParentDoors = ["BlastDoor","ScpDoubleBlastDoor"];
+    private static readonly HashSet<string> ParentDoors = ["BlastDoor", "ScpBlastDoor", "ScpDoubleBlastDoor"];
 
     protected override void Started(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
