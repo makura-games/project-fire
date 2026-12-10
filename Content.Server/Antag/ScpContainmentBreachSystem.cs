@@ -44,11 +44,11 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
         component.TriggerTime = _gametiming.CurTime + component.Time;
     }
 
-    protected override void ActiveTick(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, float frameTime)
+    protected override void ActiveTick(EntityUid uuid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, float frameTime)
     {
-        base.ActiveTick(uid, component, gameRule, frameTime);
+        base.ActiveTick(uuid, component, gameRule, frameTime);
         
-        if (comp1.AlivePlayers < comp1.NeedPlayer)
+        if (component.AlivePlayers < component.NeedPlayer)
         {
             var alivePlayers = 0;
             var playerQuery = AllEntityQuery<ActorComponent, MobStateComponent>();
@@ -61,7 +61,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
                 comp1.TriggerTime = _gametiming.CurTime + comp1.Time;
                 return;
             }
-            comp1.AlivePlayers = alivePlayers;
+            component.AlivePlayers = alivePlayers;
         }
 
         if (!component.Breach && _gametiming.CurTime > component.TriggerTime)
@@ -71,7 +71,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             return;
         }
         
-        if (comp1.Breach)
+        if (component.Breach)
         {
             var apc = EntityQueryEnumerator<ApcComponent>();
             while (apc.MoveNext(out var uid, out var comp1))
@@ -112,7 +112,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             ||  comp1.Class == SCPComponent.Classification.Euclid
             ||  comp1.Class == SCPComponent.Classification.Keter)
             {
-                var mapCoord = _transform.GetMapCoordinates(uid);
+                var mapCoords = _transform.GetMapCoordinates(uid);
                 var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 15f);
                 foreach (var door in entityDoors)
                 {
