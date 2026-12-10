@@ -13,12 +13,14 @@ using Robust.Shared.Timing;
 using Robust.Shared.IoC;
 using Robust.Shared.Prototypes;
 
-using Content.Server.AlertLevel;
+using Content.Server.AlertLevel.EntitySystems;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
+using Content.Server.GameTicking.Rules;
+using Content.Shared.GameTicking.Components;
 
 using Content.Shared._Scp.GameTicking.Rules;
-using Content.Shared._Scp.Mobs.Components.ScpComponent;
+using Content.Shared._Scp.Mobs.Components;
 
 
 namespace Content.Server._Scp.GameTicking.Rules;
@@ -62,8 +64,8 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             comp1.AlivePlayers = alivePlayers;
         }
 
-        var query = EntityQueryEnumerator<ScpContainmentBreachComponent, GameRuleComponent>();
-        while (query.MoveNext(out var uid, out var comp1, out var comp2))
+        var queryBreach = EntityQueryEnumerator<ScpContainmentBreachComponent, GameRuleComponent>();
+        while (queryBreach.MoveNext(out var uid, out var comp1, out var comp2))
         {
             if (comp1.Breach || !GameTicker.IsGameRuleActive(uid, comp2))
                 continue;
@@ -79,12 +81,12 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
         if (comp1.Breach)
         {
             var apc = EntityQueryEnumerator<ApcComponent>();
-            while (apcQuery.MoveNext(out var uid, out var comp1))
+            while (apc.MoveNext(out var uid, out var comp1))
                 if (comp1.MainBreakerEnabled)
                     _apc.ApcToggleBreaker(uid, comp1);
 
             var smes = EntityQueryEnumerator<SmesComponent, BatteryComponent>();
-            while (smesQuery.MoveNext(out var uid, out var comp1, out var comp2))
+            while (smes.MoveNext(out var uid, out var comp1, out var comp2))
                 _battery.SetCharge(uid, 0f, comp2);
         }
     }
@@ -93,8 +95,8 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     {
         _audio.PlayGlobal("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg", Filter.Broadcast(), recordReplay: true);
 
-        var query = EntityQueryEnumerator<DoorComponent, AccessReaderComponent, DoorBoltComponent>();
-        while (query.MoveNext(out var uid, out var comp1, out var comp2, out var comp3))
+        var doorQuery = EntityQueryEnumerator<DoorComponent, AccessReaderComponent, DoorBoltComponent>();
+        while (doorQuery.MoveNext(out var uid, out var comp1, out var comp2, out var comp3))
         {
             var alo = comp2.AccessListsOriginal;
 
@@ -110,8 +112,8 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             }
         }
 
-        var query = AllEntityQuery<SCPComponent, ActorComponent>();
-        while (query.MoveNext(out var uid, out var comp1, out var comp2))
+        var hardDoorQuery = AllEntityQuery<SCPComponent, ActorComponent>();
+        while (hardDoorQuery.MoveNext(out var uid, out var comp1, out var comp2))
         {
             if (comp1.Class == SCPComponent.Classification.Safe
             ||  comp1.Class == SCPComponent.Classification.Euclid
@@ -129,11 +131,8 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             }
         }
 
-        var query = EntityQueryEnumerator<StationDataComponent>();
-        while (query.MoveNext(out var uid, out var comp1))
-        {
-            _alertLevel.SetLevel(stationUid, "scpBlack", playSound: true, announce: true, force: true);
-        }
-
+        var stationQuery = EntityQueryEnumerator<StationDataComponent>();
+        while (stationQuery.MoveNext(out var uid, out var comp1))
+            _alertLevel.SetLevel(uid, "scpBlack", playSound: true, announce: true, force: true);
     }
 }
