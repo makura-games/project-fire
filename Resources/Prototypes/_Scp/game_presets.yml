@@ -77,7 +77,7 @@
 - type: gamePreset
   id: ContainmentBreach
   alias:
-  - сontainmentbreach
+  - containmentbreach
   name: scp-title-ContainmentBreach
   showInVote: true
   description: scp-description-ContainmentBreach
