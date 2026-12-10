@@ -102,7 +102,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             if (alo[0].Contains("Safe") || alo[0].Contains("Euclid") || alo[0].Contains("Keter"))
             {
                 _door.SetState(uid, DoorState.Opening, comp1);
-                _accessReader.SetAccessLists((uid, comp2), new List<HashSet<ProtoId<AccessLevelPrototype>>>());
+                _accessReader.SetActive((uid, comp2), false);
                 _door.SetBoltsDown((uid, comp3), false);
             }
         }
