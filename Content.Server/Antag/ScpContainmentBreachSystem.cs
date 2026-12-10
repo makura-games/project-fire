@@ -39,7 +39,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
 
-    private const string ParentDoor = "BlastDoor";
+    private const string ParentDoors = ["BlastDoor","ScpDoubleBlastDoor"];
 
     protected override void Started(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
@@ -119,7 +119,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
                 foreach (var door in entityDoors)
                 {
                     var proto = Prototype(door.Owner);
-                    if (proto == null || proto.ID == ParentDoor || proto.Parents?.Contains(ParentDoor) != true)
+                    if (proto == null || ParentDoors.Contains(proto.ID)  || (proto.Parents != null && ParentDoors.Overlaps(proto.Parents)))
                         continue;
 
                     _door.SetState(door.Owner, DoorState.Opening, door.Comp);
