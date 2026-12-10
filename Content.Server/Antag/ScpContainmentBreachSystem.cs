@@ -102,7 +102,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             if (alo[0].Contains("Safe") || alo[0].Contains("Euclid") || alo[0].Contains("Keter"))
             {
                 _door.SetState(uid, DoorState.Opening, comp1);
-                _accessReader.SetAccesses((uid, comp2), new List<ProtoId<AccessLevelPrototype>>());
+                _accessReader.SetAccessLists((uid, comp2), new List<HashSet<ProtoId<AccessLevelPrototype>>>());
                 _door.SetBoltsDown((uid, comp3), false);
             }
         }
@@ -110,9 +110,9 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
         var hardDoorQuery = AllEntityQuery<ScpComponent, ActorComponent>();
         while (hardDoorQuery.MoveNext(out var uid, out var comp1, out _))
         {
-            if (comp1.Class == ScpComponent.Classification.Safe
-            ||  comp1.Class == ScpComponent.Classification.Euclid
-            ||  comp1.Class == ScpComponent.Classification.Keter)
+            if (comp1.Class == Classification.Safe
+            ||  comp1.Class == Classification.Euclid
+            ||  comp1.Class == Classification.Keter)
             {
                 var mapCoords = _transform.GetMapCoordinates(uid);
                 var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 15f);
