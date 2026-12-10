@@ -5,6 +5,7 @@ using Content.Shared.Doors.Systems;
 using Content.Shared.Station.Components;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
+using Content.Shared.Power.Components;
 
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Audio;
@@ -58,7 +59,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
 
             if (alivePlayers < comp1.NeedPlayer)
             {
-                comp1.TriggerTime = _gametiming.CurTime + comp1.Time;
+                component.TriggerTime = _gametiming.CurTime + comp1.Time;
                 return;
             }
             component.AlivePlayers = alivePlayers;
@@ -105,7 +106,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
             }
         }
 
-        var hardDoorQuery = AllEntityQuery<SCPComponent, ActorComponent>();
+        var hardDoorQuery = AllEntityQuery<ScpComponent, ActorComponent>();
         while (hardDoorQuery.MoveNext(out var uid, out var comp1, out var comp2))
         {
             if (comp1.Class == SCPComponent.Classification.Safe
