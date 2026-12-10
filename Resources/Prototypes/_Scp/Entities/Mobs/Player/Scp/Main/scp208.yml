@@ -43,7 +43,7 @@
     class: Safe
   - type: NpcFactionMember
     factions:
-    - NanoTrasen # чтобы агрессивные сцп избивали
+    - SimpleNeutral
   - type: MovementSpeedModifier
     baseWalkSpeed: 2
     baseSprintSpeed: 5
