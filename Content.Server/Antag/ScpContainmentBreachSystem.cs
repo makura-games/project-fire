@@ -1,4 +1,5 @@
 using Content.Shared.Access.Components;
+using Content.Shared.AlertLevel;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.Station.Components;
@@ -13,7 +14,7 @@ using Robust.Shared.Timing;
 using Robust.Shared.IoC;
 using Robust.Shared.Prototypes;
 
-using Content.Server.AlertLevel.EntitySystems;
+;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.GameTicking.Rules;
@@ -38,15 +39,15 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     [Dependency] private readonly SharedDoorSystem _door = default!;
     private const string parent = "BlastDoor";
 
-    public override void Initialize(ScpContainmentBreachComponent comp1)
+    protected override void Started(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
-        base.Initialize(comp1);
-        comp1.TriggerTime = _gametiming.CurTime + comp1.Time;
+        base.Started(uid, component, gameRule, args);
+        component.TriggerTime = _gametiming.CurTime + component.Time;
     }
 
-    public override void Update(ScpContainmentBreachComponent comp1, float frameTime)
+    protected override void ActiveTick(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, float frameTime)
     {
-        base.Update(comp1, frameTime);
+        base.ActiveTick(uid, component, gameRule, frameTime);
         
         if (comp1.AlivePlayers < comp1.NeedPlayer)
         {
