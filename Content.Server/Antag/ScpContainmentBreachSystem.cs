@@ -14,7 +14,6 @@ using Robust.Shared.Timing;
 using Robust.Shared.IoC;
 using Robust.Shared.Prototypes;
 
-;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.GameTicking.Rules;
