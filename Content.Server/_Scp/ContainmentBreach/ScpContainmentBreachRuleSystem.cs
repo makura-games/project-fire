@@ -25,7 +25,7 @@ using Content.Server.GameTicking.Rules;
 using Content.Shared._Scp.GameTicking.Rules;
 using Content.Shared._Scp.Mobs.Components;
 
-namespace Content.Server._Scp.GameTicking.Rules;
+namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
 public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpContainmentBreachComponent>
 {
@@ -35,7 +35,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private ApcSystem _apc = default!;
     [Dependency] private BatterySystem _battery = default!;
-    [Dependency] private IGameTiming _gametiming = default!;
+    [Dependency] private IGameTiming _timming = default!;
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
 
@@ -44,7 +44,7 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
     protected override void Started(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
-        component.TriggerTime = _gametiming.CurTime + component.Time;
+        component.TriggerTime = _timming.CurTime + component.Time;
     }
 
     protected override void ActiveTick(EntityUid uuid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, float frameTime)
@@ -61,13 +61,13 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
 
             if (alivePlayers < component.NeedPlayer)
             {
-                component.TriggerTime = _gametiming.CurTime + component.Time;
+                component.TriggerTime = _timming.CurTime + component.Time;
                 return;
             }
             component.AlivePlayers = alivePlayers;
         }
 
-        if (!component.Breach && _gametiming.CurTime > component.TriggerTime)
+        if (!component.Breach && _timming.CurTime > component.TriggerTime)
         {
             ContainmentBreach();
             component.Breach = true;

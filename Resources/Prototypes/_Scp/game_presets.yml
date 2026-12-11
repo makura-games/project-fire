@@ -83,7 +83,7 @@
   description: scp-description-ContainmentBreach
   minPlayers: 20
   rules:
-  - ScpModeContainmentBreach
+  - ScpModeContainmentBreachRule
   - ScpMetaGarbageSpawn
   - SendDocumentSafeMode
   - SendDocumentNukeCodes
