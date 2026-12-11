@@ -9,9 +9,6 @@ public sealed partial class ScpContainmentBreachRuleComponent : Component
     [DataField, ViewVariables(VVAccess.ReadWrite)]
     public TimeSpan Time = TimeSpan.FromSeconds(60 * 20);
 
-    [DataField, ViewVariables(VVAccess.ReadWrite)]
-    public int NeedPlayer = 20;
-
     [ViewVariables(VVAccess.ReadWrite)]
     public bool Breach = false;
 
