@@ -5,6 +5,8 @@ using Content.Shared.AlertLevel;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.Station.Components;
+using Content.Shared.Tools.Systems;
+using Content.Shared.Tools.Components;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Power.Components;
@@ -23,6 +25,7 @@ using Content.Server.Power.EntitySystems;
 using Content.Server.GameTicking.Rules;
 
 using Content.Shared._Scp.GameTicking.Rules;
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 using Content.Shared._Scp.Mobs.Components;
 
 namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
@@ -38,6 +41,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     [Dependency] private IGameTiming _timming = default!;
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
+    [Dependency] private WeldableSystem _weldable = default!;
 
     private static readonly HashSet<string> ParentDoors = ["BlastDoor", "ScpBlastDoor", "ScpDoubleBlastDoor"];
 
@@ -101,6 +105,9 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
 
             if (alo[0].Contains("Safe") || alo[0].Contains("Euclid") || alo[0].Contains("Keter"))
             {
+                if (TryComp<WeldableComponent>(uid, out var weldable) && weldable.IsWelded)
+                    _weldable.SetWelded((uid, weldable), false);
+                
                 _door.SetState(uid, DoorState.Opening, comp1);
                 _accessReader.SetActive((uid, comp2), false);
                 _door.SetBoltsDown((uid, comp3), false);
@@ -121,6 +128,9 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                     var proto = Prototype(door.Owner);
                     if (proto == null || ParentDoors.Contains(proto.ID)  || (proto.Parents != null && ParentDoors.Overlaps(proto.Parents)))
                         continue;
+
+                    if (TryComp<WeldableComponent>(uid, out var weldable) && weldable.IsWelded)
+                        _weldable.SetWelded((uid, weldable), false);
 
                     _door.SetState(door.Owner, DoorState.Opening, door.Comp);
                 }
