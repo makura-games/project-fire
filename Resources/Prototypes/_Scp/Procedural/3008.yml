@@ -613,6 +613,24 @@
   - !type:PrototypeDunGen
     proto: 3008Base
 
+- type: entity
+  id: Scp3008ReturnPortal
+  parent: BasePortal
+  suffix: SCP-3008 return portal
+  components:
+  - type: Sprite
+    layers:
+    - state: portal-blue
+  - type: Portal
+    randomTeleport: false
+    canTeleportToOtherMaps: true
+
+- type: entity
+  id: Scp3008StationTeleportTarget
+  components:
+  - type: Transform
+    anchored: true
+
 - type: dungeonConfig
   id: Scp3008Floor
   layers:

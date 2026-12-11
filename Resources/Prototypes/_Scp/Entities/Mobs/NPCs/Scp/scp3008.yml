@@ -73,6 +73,9 @@
     thresholds:
       0: Alive
       150: Dead
+  - type: Tag
+    tags:
+    - IgnorePortals
 
 - type: entity
   id: BasicScp3008

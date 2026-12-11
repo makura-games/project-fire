@@ -90,6 +90,14 @@
   - type: AirlockManEaterRule
 
 - type: entity
+  id: Scp3008BackRoom
+  parent: BaseStationEventZeroDelay
+  components:
+  - type: StationEvent
+    weight: 3
+  - type: Scp3008BackRoomRule
+
+- type: entity
   parent: BaseGameRule
   id: Scp2054X
   components:
