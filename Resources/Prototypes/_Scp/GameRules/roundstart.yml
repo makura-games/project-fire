@@ -90,7 +90,7 @@
         max: -1
 
 - type: entity
-  id: ScpModeContainmentBreachRule
+  id: ScpModeContainmentBreach
   parent: BaseGameRule
   components:
   - type: ScpDifficultyModeRule
@@ -104,7 +104,7 @@
       Keter:
         min: -1
         max: -1
-  - type: ScpContainmentBreach
+  - type: ScpContainmentBreachRule
     time: 1200 # Секунды (20 минут)
     needPlayer: 20
 
