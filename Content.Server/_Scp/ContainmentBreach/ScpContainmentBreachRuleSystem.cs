@@ -38,7 +38,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private ApcSystem _apc = default!;
     [Dependency] private BatterySystem _battery = default!;
-    [Dependency] private IGameTiming _timming = default!;
+    [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
     [Dependency] private WeldableSystem _weldable = default!;
@@ -48,7 +48,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     protected override void Started(EntityUid uid, ScpContainmentBreachRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
-        component.TriggerTime = _timming.CurTime + component.Time;
+        component.TriggerTime = _timing.CurTime + component.Time;
     }
 
     protected override void ActiveTick(EntityUid uuid, ScpContainmentBreachRuleComponent component, GameRuleComponent gameRule, float frameTime)
@@ -65,13 +65,13 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
 
             if (alivePlayers < component.NeedPlayer)
             {
-                component.TriggerTime = _timming.CurTime + component.Time;
+                component.TriggerTime = _timing.CurTime + component.Time;
                 return;
             }
             component.AlivePlayers = alivePlayers;
         }
 
-        if (!component.Breach && _timming.CurTime > component.TriggerTime)
+        if (!component.Breach && _timing.CurTime > component.TriggerTime)
         {
             ContainmentBreach();
             component.Breach = true;
@@ -126,7 +126,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                 foreach (var door in entityDoors)
                 {
                     var proto = Prototype(door.Owner);
-                    if (proto == null || ParentDoors.Contains(proto.ID)  || (proto.Parents != null && ParentDoors.Overlaps(proto.Parents)))
+                    if (proto == null || ParentDoors.Contains(proto.ID) || (proto.Parents != null && ParentDoors.Overlaps(proto.Parents)))
                         continue;
 
                     if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
