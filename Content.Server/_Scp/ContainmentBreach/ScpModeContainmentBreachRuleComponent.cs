@@ -4,7 +4,7 @@ using Robust.Shared.Timing;
 namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
 [RegisterComponent]
-public sealed partial class ScpContainmentBreachRuleComponent : Component
+public sealed partial class ScpModeContainmentBreachRuleComponent : Component
 {
     [DataField, ViewVariables(VVAccess.ReadWrite)]
     public TimeSpan Time = TimeSpan.FromSeconds(60 * 20);

@@ -27,7 +27,7 @@ using Content.Shared._Scp.Mobs.Components;
 
 namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
-public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpContainmentBreachComponent>
+public sealed partial class ScpModeContainmentBreachSystem : GameRuleSystem<ScpModeContainmentBreachRuleComponent>
 {
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private EntityLookupSystem _entitylookup = default!;
@@ -41,13 +41,13 @@ public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpConta
 
     private static readonly HashSet<string> ParentDoors = ["BlastDoor", "ScpBlastDoor", "ScpDoubleBlastDoor"];
 
-    protected override void Started(EntityUid uid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
+    protected override void Started(EntityUid uid, ScpModeContainmentBreachRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
         component.TriggerTime = _timming.CurTime + component.Time;
     }
 
-    protected override void ActiveTick(EntityUid uuid, ScpContainmentBreachComponent component, GameRuleComponent gameRule, float frameTime)
+    protected override void ActiveTick(EntityUid uuid, ScpModeContainmentBreachRuleComponent component, GameRuleComponent gameRule, float frameTime)
     {
         base.ActiveTick(uuid, component, gameRule, frameTime);
 
