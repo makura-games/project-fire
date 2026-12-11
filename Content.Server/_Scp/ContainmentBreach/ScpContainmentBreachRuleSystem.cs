@@ -106,7 +106,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
             if (alo[0].Contains("Safe") || alo[0].Contains("Euclid") || alo[0].Contains("Keter"))
             {
                 if (TryComp<WeldableComponent>(uid, out var weldable) && weldable.IsWelded)
-                    _weldable.SetWeldedState(uid, false);
+                    _weldable.SetWeldedState(uid, false, weldable);
                 
                 _door.SetState(uid, DoorState.Opening, comp1);
                 _accessReader.SetActive((uid, comp2), false);
@@ -130,7 +130,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                         continue;
 
                     if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
-                        _weldable.SetWeldedState(door.Owner, false);
+                        _weldable.SetWeldedState(door.Owner, false, weldable);
 
                     _door.SetState(door.Owner, DoorState.Opening, door.Comp);
                 }
