@@ -1,4 +1,3 @@
-using Content.Shared.Access;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.AlertLevel;
@@ -7,24 +6,19 @@ using Content.Shared.Doors.Systems;
 using Content.Shared.Station.Components;
 using Content.Shared.Tools.Systems;
 using Content.Shared.Tools.Components;
-using Content.Shared.Mobs;
-using Content.Shared.Mobs.Components;
 using Content.Shared.Power.Components;
 using Content.Shared.GameTicking.Components;
 
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Audio;
-using Robust.Shared.GameObjects;
 using Robust.Shared.Player;
 using Robust.Shared.Timing;
 using Robust.Shared.IoC;
-using Robust.Shared.Prototypes;
 
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.GameTicking.Rules;
 
-using Content.Shared._Scp.GameTicking.Rules;
 using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 using Content.Shared._Scp.Mobs.Components;
 
