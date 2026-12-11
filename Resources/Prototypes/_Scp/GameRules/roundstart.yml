@@ -106,7 +106,6 @@
         max: -1
   - type: ScpContainmentBreachRule
     time: 1200 # Секунды (20 минут)
-    needPlayer: 20
 
 - type: entity
   abstract: true

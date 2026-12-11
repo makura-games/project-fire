@@ -55,22 +55,6 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     {
         base.ActiveTick(uuid, component, gameRule, frameTime);
 
-        if (component.AlivePlayers < component.NeedPlayer)
-        {
-            var alivePlayers = 0;
-            var playerQuery = AllEntityQuery<ActorComponent, MobStateComponent>();
-            while (playerQuery.MoveNext(out _, out _, out var comp2))
-                if (comp2.CurrentState == MobState.Alive)
-                    alivePlayers++;
-
-            if (alivePlayers < component.NeedPlayer)
-            {
-                component.TriggerTime = _timing.CurTime + component.Time;
-                return;
-            }
-            component.AlivePlayers = alivePlayers;
-        }
-
         if (!component.Breach && _timing.CurTime > component.TriggerTime)
         {
             ContainmentBreach();

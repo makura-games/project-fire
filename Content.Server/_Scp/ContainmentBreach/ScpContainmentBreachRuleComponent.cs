@@ -16,5 +16,4 @@ public sealed partial class ScpContainmentBreachRuleComponent : Component
     public bool Breach = false;
 
     public TimeSpan  TriggerTime;
-    public int AlivePlayers = 0;
 }
