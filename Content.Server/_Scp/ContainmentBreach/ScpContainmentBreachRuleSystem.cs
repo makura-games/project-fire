@@ -27,7 +27,7 @@ using Content.Shared._Scp.Mobs.Components;
 
 namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
-public sealed partial class ScpContainmentBreachSystem : GameRuleSystem<ScpContainmentBreachRuleComponent>
+public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpContainmentBreachRuleComponent>
 {
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private EntityLookupSystem _entitylookup = default!;
