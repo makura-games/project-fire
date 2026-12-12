@@ -78,14 +78,24 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
             var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 0.5f);
             foreach (var door in entityDoors)
             {
-                if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
-                    _weldable.SetWeldedState(door.Owner, false, weldable);
                 if (_accessReader.GetMainAccessReader(door.Owner, out var access))
                     _accessReader.SetActive(access.Value, false);
-                if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
+
+                if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
+                    _weldable.SetWeldedState(door.Owner, false, weldable);
+
+                if (TryComp<ApcPowerReceiverComponent>(door.Owner, out var power))
+    {               power.NeedsPower = false;
+                if(TryComp<DoorBoltComponent>(door.Owner, out var bolt) && bolt.BoltsDown)
                     _door.SetBoltsDown((door.Owner, bolt), false);
                 
+                door.door.Comp.Partial = false;
                 _door.SetState(door.Owner, DoorState.Opening, door.Comp);
+
+                if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
+                    _door.SetBoltsDown((door.Owner, bolt), true);
+                if (TryComp<ApcPowerReceiverComponent>(door.Owner, out var power))
+    {               power.NeedsPower = true;
             }
         }
 
