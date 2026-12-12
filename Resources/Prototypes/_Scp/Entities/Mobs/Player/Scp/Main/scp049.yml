@@ -110,5 +110,6 @@
     defaultRotation: 0
     horizontalRotation: 90
   - type: tag
-  tags:
-    - StunImmune
+    tags:
+      - StunImmune
+      - SleepingImmune

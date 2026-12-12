@@ -103,6 +103,7 @@
     - FootstepSound
     - DoorBumpOpener
     - StunImmune
+    - SleepingImmune
   - type: MeleeWeapon
     hidden: true
     altDisarm: false

@@ -49,6 +49,12 @@
   id: StatusEffectForcedSleeping
   name: forced sleep
   components:
+  # Tweak-Lunar-Start
+  - type: StatusEffect
+    blacklist:
+      tags:
+      - SleepingImmune
+  # Twek-Lunar-End
   - type: ForcedSleepingStatusEffect
   - type: StunnedStatusEffect
   - type: KnockdownStatusEffect
