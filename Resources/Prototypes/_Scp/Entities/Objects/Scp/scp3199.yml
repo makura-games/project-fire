@@ -7,7 +7,9 @@
     sprite: _Scp/Objects/Scp/scp-3199.rsi
   - type: Item
     size: Normal
-  - type: MutedStatusEffect
+  - type: PermanentStatusEffects
+    statusEffects:
+    - TraitStatusEffectMuted
   - type: MovementSpeedModifier
     baseWalkSpeed: 0
     baseSprintSpeed: 0
@@ -37,6 +39,7 @@
   - type: MindContainer
   - type: RequireProjectileTarget
   - type: Alerts
+  - type: MobState
 
 - type: entity
   id: Scp3199EggFirst
