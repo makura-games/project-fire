@@ -85,7 +85,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                     _weldable.SetWeldedState(door.Owner, false, weldable);
 
                 if (TryComp<ApcPowerReceiverComponent>(door.Owner, out var power))
-    {               power.NeedsPower = false;
+                   power.NeedsPower = false;
                 if(TryComp<DoorBoltComponent>(door.Owner, out var bolt) && bolt.BoltsDown)
                     _door.SetBoltsDown((door.Owner, bolt), false);
                 
@@ -95,7 +95,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                 if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
                     _door.SetBoltsDown((door.Owner, bolt), true);
                 if (TryComp<ApcPowerReceiverComponent>(door.Owner, out var power))
-    {               power.NeedsPower = true;
+                   power.NeedsPower = true;
             }
         }
 
