@@ -37,8 +37,6 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     [Dependency] private AccessReaderSystem _accessReader = default!;
     [Dependency] private WeldableSystem _weldable = default!;
 
-    private static readonly HashSet<string> ParentDoors = ["BlastDoor", "ScpBlastDoor", "ScpDoubleBlastDoor"];
-
     protected override void Started(EntityUid uid, ScpContainmentBreachRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
@@ -73,45 +71,21 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     {
         _audio.PlayGlobal("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg", Filter.Broadcast(), recordReplay: true);
 
-        var doorQuery = EntityQueryEnumerator<DoorComponent, AccessReaderComponent, DoorBoltComponent>();
-        while (doorQuery.MoveNext(out var uid, out var comp1, out var comp2, out var comp3))
+        var markers = EntityQueryEnumerator<ScpOpenDoorComponent>();
+        while (markers.MoveNext(out var uid, out _))
         {
-            var alo = comp2.AccessListsOriginal;
-
-            if (alo == null || alo.Count == 0)
-                continue;
-
-            if (alo[0].Contains("Safe") || alo[0].Contains("Euclid") || alo[0].Contains("Keter"))
+            var mapCoords = _transform.GetMapCoordinates(uid);
+            var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 0.5f);
+            foreach (var door in entityDoors)
             {
-                if (TryComp<WeldableComponent>(uid, out var weldable) && weldable.IsWelded)
-                    _weldable.SetWeldedState(uid, false, weldable);
+                if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
+                    _weldable.SetWeldedState(door.Owner, false, weldable);
+                if (_accessReader.GetMainAccessReader(door.Owner, out var access))
+                    _accessReader.SetActive(access.value, false);
+                if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
+                    _door.SetBoltsDown((door.Owner, bolt), false);
                 
-                _door.SetState(uid, DoorState.Opening, comp1);
-                _accessReader.SetActive((uid, comp2), false);
-                _door.SetBoltsDown((uid, comp3), false);
-            }
-        }
-
-        var hardDoorQuery = AllEntityQuery<ScpComponent, ActorComponent>();
-        while (hardDoorQuery.MoveNext(out var uid, out var comp1, out _))
-        {
-            if (comp1.Class == Classification.Safe
-            ||  comp1.Class == Classification.Euclid
-            ||  comp1.Class == Classification.Keter)
-            {
-                var mapCoords = _transform.GetMapCoordinates(uid);
-                var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 15f);
-                foreach (var door in entityDoors)
-                {
-                    var proto = Prototype(door.Owner);
-                    if (proto == null || ParentDoors.Contains(proto.ID) || (proto.Parents != null && ParentDoors.Overlaps(proto.Parents)))
-                        continue;
-
-                    if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
-                        _weldable.SetWeldedState(door.Owner, false, weldable);
-
-                    _door.SetState(door.Owner, DoorState.Opening, door.Comp);
-                }
+                _door.SetState(door.Owner, DoorState.Opening, door.Comp);
             }
         }
 
