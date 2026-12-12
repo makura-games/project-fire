@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "size":
+  {
+    "x": 32,
+    "y": 32
+},
+"license": "CLA",
+"copyright": "Fire Station, sprited by peper",
+  "states":
+  [
+    { "name": "spawn" },
+    { "name": "take" }
+  ]
+}
