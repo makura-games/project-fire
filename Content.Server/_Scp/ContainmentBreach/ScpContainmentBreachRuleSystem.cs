@@ -81,7 +81,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                 if (TryComp<WeldableComponent>(door.Owner, out var weldable) && weldable.IsWelded)
                     _weldable.SetWeldedState(door.Owner, false, weldable);
                 if (_accessReader.GetMainAccessReader(door.Owner, out var access))
-                    _accessReader.SetActive(access.value, false);
+                    _accessReader.SetActive(access.Value, false);
                 if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
                     _door.SetBoltsDown((door.Owner, bolt), false);
                 
