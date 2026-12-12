@@ -109,3 +109,6 @@
   - type: RotationVisuals
     defaultRotation: 0
     horizontalRotation: 90
+  - type: tag
+  tags:
+    - StunImmune

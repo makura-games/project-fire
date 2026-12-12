@@ -102,6 +102,7 @@
     tags:
     - FootstepSound
     - DoorBumpOpener
+    - StunImmune
   - type: MeleeWeapon
     hidden: true
     altDisarm: false
