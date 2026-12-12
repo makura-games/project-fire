@@ -70,6 +70,9 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
 
         _ = CreateDungeon(uid, component);
 
+        if (component.BackRoomMap == null)
+            return;
+
         if (!_helpers.TryGetRandomStation(out var station))
             return;
 
@@ -87,7 +90,7 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
                 continue;
 
             teleportTriggerComp.LinkedAirlock = airlock;
-            teleportTriggerComp.LinkedMap = component.BackRoomMap;
+            teleportTriggerComp.LinkedMap = component.BackRoomMap.Value;
         }
     }
 
@@ -120,12 +123,14 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
 
         if (!Exists(ent.Comp.LinkedAirlock))
         {
+            Log.Error("Airlock not found");
             QueueDel(ent);
             return;
         }
 
         if (!Exists(ent.Comp.LinkedMap))
         {
+            Log.Error("Map not found");
             QueueDel(ent);
             return;
         }
@@ -150,6 +155,8 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
             return;
 
         var map = _map.CreateMap(out var mapId);
+        component.BackRoomMap = map;
+
         var gravity = EnsureComp<GravityComponent>(map);
         gravity.Enabled = true;
         Dirty(map, gravity);
@@ -175,7 +182,6 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
         ProtoId<DungeonConfigPrototype> toIndex = "3008";
 
         await _dungeon.GenerateDungeonAsync(ProtoMan.Index<DungeonConfigPrototype>(toIndex), map, gridComp, Vector2i.Zero, _random.Next());
-        component.BackRoomMap = map;
 
         Timer.Spawn(PortalActivationDelay, () => ActivateReturnPortals(rule, component), component.TimerCancel.Token);
     }

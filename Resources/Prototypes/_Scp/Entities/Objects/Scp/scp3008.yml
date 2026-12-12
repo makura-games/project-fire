@@ -1,0 +1,45 @@
+- type: entity
+  id: Scp3008ReturnPortal
+  parent: BasePortal
+  suffix: SCP-3008 return portal
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+    - state: portal-blue
+  - type: Portal
+    randomTeleport: false
+    canTeleportToOtherMaps: true
+
+- type: entity
+  id: Scp3008StationTeleportTarget
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Transform
+    anchored: true
+
+- type: entity
+  id: Scp3008TeleportTrigger
+  parent: MarkerBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    layers:
+    - sprite: Markers/cross.rsi
+      state: red
+  - type: Scp3008BackRoomTeleportTrigger
+  - type: Fixtures
+    fixtures:
+      Scp3008CenterFixture:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        hard: false
+        layer:
+        - Impassable
+        mask:
+        - MobMask
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    anchored: true
