@@ -49,12 +49,12 @@
   id: StatusEffectForcedSleeping
   name: forced sleep
   components:
-  # Tweak-Lunar-Start
+  # Fire edit Start
   - type: StatusEffect
     blacklist:
       tags:
       - SleepingImmune
-  # Twek-Lunar-End
+  # Fire edit End
   - type: ForcedSleepingStatusEffect
   - type: StunnedStatusEffect
   - type: KnockdownStatusEffect
