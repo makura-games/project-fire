@@ -26,7 +26,7 @@ public sealed partial class MutedStatusEffectSystem : EntitySystem
             return;
 
         // Still leaves the text so it looks like they are pantomiming a laugh.
-        if (args.Args.Emote.Category.HasFlag(EmoteCategory.Vocal))
+        if (args.Args.Emote.Category.HasFlag(EmoteCategory.Vocal) && ent.Comp.MuteEmotesAudio) // Fire edit
         {
             args.Args = args.Args with { Handled = true };
         }
@@ -37,6 +37,11 @@ public sealed partial class MutedStatusEffectSystem : EntitySystem
         if (args.Args.Handled)
             return;
 
+        // Fire edit start
+        if (!ent.Comp.MuteEmotes)
+            return;
+        // Fire edit end
+
         _popup.PopupEntity(Loc.GetString(ent.Comp.ActionPopup), args.AppliedTo, args.AppliedTo);
         args.Args.Handled = true;
     }
@@ -45,6 +50,11 @@ public sealed partial class MutedStatusEffectSystem : EntitySystem
     {
         if (args.Args.Cancelled)
             return;
+
+        // Fire edit start
+        if (!ent.Comp.MuteSpeak)
+            return;
+        // Fire edit end
 
         var target = args.Args.Uid;
 
