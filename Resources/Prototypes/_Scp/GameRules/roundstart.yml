@@ -291,6 +291,12 @@
     - id: SolarFlare
 
 - type: entityTable
+  id: ScpSpecificEventsTable
+  table: !type:AllSelector
+    children:
+    - id: Scp3008BackRoom
+
+- type: entityTable
   id: ScpAntagEventsTable
   table: !type:AllSelector
     children:
