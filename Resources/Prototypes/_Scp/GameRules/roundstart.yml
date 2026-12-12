@@ -290,7 +290,7 @@
 #    - id: GasLeak
     - id: SolarFlare
 
-- tyoe: entityTable
+- type: entityTable
   id: ScpSpecificEventsTable
   table: !type:AllSelector
     children:

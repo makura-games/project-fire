@@ -172,3 +172,5 @@
     - id: SpawnScp133Paper
     - id: SpawnScp3199Egg
     - id: ScpSmallChaosRaid
+    - !type:NestedSelector
+      tableId: ScpSpecificEventsTable
