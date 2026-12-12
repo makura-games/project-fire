@@ -92,9 +92,9 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                 door.Comp.Partial = false;
                 _door.SetState(door.Owner, DoorState.Opening, door.Comp);
 
-                if(TryComp<DoorBoltComponent>(door.Owner, out var bolt))
+                if(TryComp<DoorBoltComponent>(door.Owner, out bolt))
                     _door.SetBoltsDown((door.Owner, bolt), true);
-                if (TryComp<ApcPowerReceiverComponent>(door.Owner, out var power))
+                if (TryComp<ApcPowerReceiverComponent>(door.Owner, out power))
                    power.NeedsPower = true;
             }
         }
