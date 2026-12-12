@@ -107,17 +107,7 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
         if (component.BackRoomMap == null)
             return;
 
-        var query = EntityQueryEnumerator<ActorComponent, TransformComponent>();
-        while (query.MoveNext(out var playerUid, out _, out var xform))
-        {
-            if (xform.MapID != Transform(component.BackRoomMap.Value).MapID)
-                continue;
-
-            if (!_helpers.TryFindRandomTile(out _, out var _, out var _, out var coords))
-                return;
-
-            _transform.SetCoordinates(playerUid, coords);
-        }
+        ActivateReturnPortals(uid, component, false);
     }
     private void OnTriggerCollide(Entity<Scp3008BackRoomTeleportTriggerComponent> ent, ref StartCollideEvent args)
     {
@@ -194,7 +184,7 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
         Timer.Spawn(PortalActivationDelay, () => ActivateReturnPortals(rule, component), component.TimerCancel.Token);
     }
 
-    private void ActivateReturnPortals(EntityUid rule, Scp3008BackRoomRuleComponent component)
+    private void ActivateReturnPortals(EntityUid rule, Scp3008BackRoomRuleComponent component, bool limitedLifeTime = true)
     {
         if (!CanRun(rule, component) || component.BackRoomMap is not { } map)
             return;
@@ -216,7 +206,8 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
 
         _link.OneWayLink(portal, target);
 
-        Timer.Spawn(PortalLifetime, () => DeactivateReturnPortals(rule, component), component.TimerCancel.Token);
+        if (limitedLifeTime)
+            Timer.Spawn(PortalLifetime, () => DeactivateReturnPortals(rule, component), component.TimerCancel.Token);
     }
 
     private void DeactivateReturnPortals(EntityUid rule, Scp3008BackRoomRuleComponent component)
