@@ -87,6 +87,7 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
                 continue;
 
             teleportTriggerComp.LinkedAirlock = airlock;
+            teleportTriggerComp.LinkedMap = component.BackRoomMap;
         }
     }
 
@@ -123,29 +124,24 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
             return;
         }
 
-        var rules = EntityQueryEnumerator<ActiveGameRuleComponent, Scp3008BackRoomRuleComponent, GameRuleComponent>();
-        while (rules.MoveNext(out var rule, out _, out var component, out _))
+        if (!Exists(ent.Comp.LinkedMap))
         {
-            if (component.BackRoomMap is not { } map)
-                continue;
-
-            if (!Exists(map))
-                continue;
-
-            if (!_random.Prob(ent.Comp.TeleportChance))
-                return;
-
-            var marks = _helpers.GetAll<Scp3008BackRoomMarkComponent>()
-                .Where(mark => Transform(mark.Owner).MapID == Transform(map).MapID)
-                .Select(mark => mark.Owner)
-                .ToList();
-            if (marks.Count == 0)
-                continue;
-
-            var target = _random.Pick(marks);
-            _transform.SetCoordinates(args.OtherEntity, Transform(target).Coordinates);
+            QueueDel(ent);
             return;
         }
+
+        if (!_random.Prob(ent.Comp.TeleportChance))
+            return;
+
+        var marks = _helpers.GetAll<Scp3008BackRoomMarkComponent>()
+            .Where(mark => Transform(mark).MapID == Transform(ent.Comp.LinkedMap.Value).MapID)
+            .Select(mark => mark.Owner)
+            .ToList();
+        if (marks.Count == 0)
+            return;
+
+        var target = _random.Pick(marks);
+        _transform.SetCoordinates(args.OtherEntity, Transform(target).Coordinates);
     }
 
     private async Task CreateDungeon(EntityUid rule, Scp3008BackRoomRuleComponent component)

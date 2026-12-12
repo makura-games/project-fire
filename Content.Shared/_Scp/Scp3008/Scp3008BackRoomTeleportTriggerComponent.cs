@@ -12,5 +12,8 @@ public sealed partial class Scp3008BackRoomTeleportTriggerComponent : Component
     public string CenterFixtureId = "Scp3008CenterFixture";
 
     [ViewVariables]
+    public EntityUid? LinkedMap;
+
+    [ViewVariables]
     public EntityUid? LinkedAirlock;
 }
