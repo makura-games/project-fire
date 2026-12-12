@@ -8,7 +8,7 @@
   components:
   - type: PermanentStatusEffects
     statusEffects:
-    - MutedStatusEffect
+    - TraitStatusEffectMuted
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
