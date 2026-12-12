@@ -323,3 +323,13 @@
     job_id: Scp247
   - type: PreferredSpawn
     preferredSpawnTypes: [ Job ]
+
+- type: entity
+  id: ScpDoorMark
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _Scp/Markers/ScpDoorMark.rsi
+      state: ScpContainmentBreach
+  - type: ScpDoorMark
