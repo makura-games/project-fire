@@ -325,11 +325,11 @@
     preferredSpawnTypes: [ Job ]
 
 - type: entity
-  id: SCPOpenDoor
+  id: ScpDoorMark
   parent: MarkerBase
   components:
   - type: Sprite
     layers:
-    - sprite: _Scp/Markers/SCPOpenDoor.rsi
+    - sprite: _Scp/Markers/ScpDoorMark.rsi
       state: ScpContainmentBreach
-  - type: ScpOpenDoor
+  - type: ScpDoorMark

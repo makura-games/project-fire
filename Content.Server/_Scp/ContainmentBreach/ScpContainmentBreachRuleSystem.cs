@@ -71,7 +71,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     {
         _audio.PlayGlobal("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg", Filter.Broadcast(), recordReplay: true);
 
-        var markers = EntityQueryEnumerator<ScpOpenDoorComponent>();
+        var markers = EntityQueryEnumerator<ScpDoorMarkComponent>();
         while (markers.MoveNext(out var uid, out _))
         {
             var mapCoords = _transform.GetMapCoordinates(uid);
