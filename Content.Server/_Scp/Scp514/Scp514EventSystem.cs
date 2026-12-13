@@ -26,7 +26,7 @@ public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventCo
 
     protected override void Started(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleStartedEvent args)
     {
-        base.Startup(uid, comp1, comp2, args);
+        base.Started(uid, comp1, comp2, args);
         foreach (var session in _playerManager.Sessions)
         {
             if (session.Status != SessionStatus.InGame || session.AttachedEntity is not { } player)
@@ -42,7 +42,7 @@ public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventCo
 
     private void OnPlayerSpawn(PlayerSpawnCompleteEvent comp1)
     {
-        var query = EntityQueryEnumerator<Scp514EventComponent, GameRuleComponent> ();
+        var query = EntityQueryEnumerator<Scp514EventComponent, ActiveGameRuleComponent> ();
         while (query.MoveNext(out var uid, out var comp2, out _))
         {
             if (HasComp<EndedGameRuleComponent>(uid))
