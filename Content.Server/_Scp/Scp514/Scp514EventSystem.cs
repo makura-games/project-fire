@@ -1,7 +1,9 @@
 using Content.Shared.CombatMode.Pacification;
-using Content.Shared.GameTicking.Rules
-using Content.Shared.GameTicking
+using Content.Shared.GameTicking.Components;
+using Content.Shared.GameTicking.Rules;
+using Content.Shared.GameTicking;
 
+using Content.Server.StationEvents.Events;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Rules.Components;
 
@@ -11,21 +13,20 @@ using Robust.Server.Player;
 
 namespace Content.Server._Scp.Scp514;
 
-public sealed partial class Scp514EventSystem : EntitySystem
+public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventComponent>
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
 
     public override void Initialize()
     {
         base.Initialize();
-        SubscribeLocalEvent<Scp514EventComponent, ComponentStartup>(OnStartup);
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawn);
-        SubscribeLocalEvent<Scp514EventComponent, GameRuleEndedEvent>(OnEnded);
         SubscribeLocalEvent<Scp514EventComponent, ComponentShutdown>(OnShutdown);
     }
 
-    private void OnStartup(EntityUid uid, Scp514EventComponent comp1, ComponentStartup comp2)
+    private void Startup(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleStartedEvent args)
     {
+        base.Startup(uid, comp1, comp2, args);
         foreach (var session in _playerManager.Sessions)
         {
             if (session.Status != SessionStatus.InGame || session.AttachedEntity is not { } player)
@@ -34,16 +35,16 @@ public sealed partial class Scp514EventSystem : EntitySystem
             if (!Exists(player))
                 continue;
 
-            if (EnsureComp<PacifiedComponent>(player, out _))
+            if (!EnsureComp<PacifiedComponent>(player, out _))
                 comp1.PacifiedEntity.Add(player);
         }
     }
 
     private void OnPlayerSpawn(PlayerSpawnCompleteEvent comp1)
     {
-        var query = EntityQueryEnumerator<Scp514EventComponent, ActiveGameRuleComponent > ();
+        var query = EntityQueryEnumerator<Scp514EventComponent, ActiveGameRuleComponent> ();
         while (query.MoveNext(out _, out var comp2, out _))
-            if (EnsureComp<PacifiedComponent>(comp1.Mob, out _))
+            if (!EnsureComp<PacifiedComponent>(comp1.Mob, out _))
                 comp2.PacifiedEntity.Add(comp1.Mob);
     }
 
@@ -56,13 +57,14 @@ public sealed partial class Scp514EventSystem : EntitySystem
         comp.PacifiedEntity.Clear();
     }
 
-    private void OnEnded(EntityUid uid, Scp514EventComponent comp, ref GameRuleEndedEvent args)
-    {
-        RemoveComp(comp);
-    }
-
     private void OnShutdown(EntityUid uid, Scp514EventComponent comp1, ComponentShutdown comp2)
     {
+        RemoveComp(comp1);
+    }
+
+    private void Ended(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleEndedEvent args)
+    {
+        base.Ended(uid, comp1, comp2, args);
         RemoveComp(comp1);
     }
 }
