@@ -1,4 +1,5 @@
 using Content.Shared.CombatMode.Pacification;
+using Content.Shared.GameTicking.Rules
 
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Rules.Components;
