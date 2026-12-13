@@ -29,6 +29,7 @@ using Robust.Shared.Physics;
 using Robust.Shared.Physics.Collision.Shapes;
 using Robust.Shared.Physics.Components;
 using Content.Shared.Physics;
+using Content.Shared._Scp.Mobs.Components;
 
 namespace Content.Server._Scp.GameTicking.Rules.Scp3008BackRoom;
 
@@ -118,19 +119,18 @@ public sealed partial class Scp3008BackRoomRuleSystem : GameRuleSystem<Scp3008Ba
         if (args.OurFixtureId != ent.Comp.CenterFixtureId)
             return;
 
-        if (!HasComp<ActorComponent>(args.OtherEntity))
+        if (!HasComp<ActorComponent>(args.OtherEntity) ||
+            HasComp<ScpComponent>(args.OtherEntity))
             return;
 
         if (!Exists(ent.Comp.LinkedAirlock))
         {
-            Log.Error("Airlock not found");
             QueueDel(ent);
             return;
         }
 
         if (!Exists(ent.Comp.LinkedMap))
         {
-            Log.Error("Map not found");
             QueueDel(ent);
             return;
         }

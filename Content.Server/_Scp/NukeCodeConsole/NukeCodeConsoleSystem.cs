@@ -1,5 +1,6 @@
 using Content.Server.Nuke;
 using Content.Shared._Scp.NukeCodeConsole;
+using Content.Shared._Scp.Other.Events;
 using Content.Shared.Audio;
 using Content.Shared.Containers.ItemSlots;
 using Robust.Server.GameObjects;
@@ -31,6 +32,8 @@ public sealed partial class NukeCodeConsoleSystem : EntitySystem
         SubscribeLocalEvent<NukeCodeConsoleComponent, NukeCodeConsoleKeypadMessage>(OnKeypadButtonPressed);
         SubscribeLocalEvent<NukeCodeConsoleComponent, NukeCodeConsoleKeypadClearMessage>(OnClearButtonPressed);
         SubscribeLocalEvent<NukeCodeConsoleComponent, NukeCodeConsoleKeypadEnterMessage>(OnEnterButtonPressed);
+
+        SubscribeLocalEvent<NukeCodeInitializedEvent>(OnNukeCodeInitialized);
     }
 
     private void OnMapInit(Entity<NukeCodeConsoleComponent> ent, ref MapInitEvent args)
@@ -43,14 +46,9 @@ public sealed partial class NukeCodeConsoleSystem : EntitySystem
                 return;
 
             var nukeQuery = EntityQueryEnumerator<NukeComponent>();
-            while (nukeQuery.MoveNext(out var uid, out var comp))
+            while (nukeQuery.MoveNext(out var uid, out _))
             {
-                if (Transform(uid).GridUid != Transform(ent).GridUid)
-                    continue;
-
-                ent.Comp.LinkedNuke = uid;
-                ent.Comp.Code = comp.Code;
-                break;
+                TryLinkNuke(ent.Owner, uid, null, null);
             }
         }
 
@@ -156,6 +154,58 @@ public sealed partial class NukeCodeConsoleSystem : EntitySystem
 
         UpdateStatus(ent);
         UpdateUserInterface(ent);
+    }
+
+    private void OnNukeCodeInitialized(NukeCodeInitializedEvent ev)
+    {
+        var query = EntityQueryEnumerator<NukeCodeConsoleComponent>();
+        while (query.MoveNext(out var uid, out _))
+        {
+            TryLinkNuke(uid, ev.Nuke, null, null);
+        }
+    }
+
+    private void TryLinkNuke(Entity<NukeCodeConsoleComponent?> console, Entity<NukeComponent?> nuke, EntityUid? consoleGridUid, EntityUid? nukeGridUid)
+    {
+        if (!Resolve(console, ref console.Comp))
+            return;
+
+        if (!Resolve(nuke, ref nuke.Comp))
+            return;
+
+        if (!CanLinkNuke(console, nuke, consoleGridUid, nukeGridUid))
+            return;
+
+        console.Comp.Code = nuke.Comp.Code;
+        console.Comp.LinkedNuke = nuke;
+        UpdateUserInterface((console, console.Comp));
+    }
+
+    private bool CanLinkNuke(Entity<NukeCodeConsoleComponent?> console, Entity<NukeComponent?> nuke, EntityUid? consoleGridUid, EntityUid? nukeGridUid)
+    {
+        if (!Resolve(console, ref console.Comp))
+            return false;
+
+        if (!Resolve(nuke, ref nuke.Comp))
+            return false;
+
+        if (consoleGridUid == null)
+            consoleGridUid = Transform(console).GridUid;
+
+        if (nukeGridUid == null)
+            nukeGridUid = Transform(nuke).GridUid;
+
+        if (consoleGridUid != nukeGridUid)
+            return false;
+
+        if (!string.IsNullOrEmpty(console.Comp.Code) ||
+            string.IsNullOrEmpty(nuke.Comp.Code))
+            return false;
+
+        if (console.Comp.CodeLength < nuke.Comp.Code.Length || console.Comp.CodeLength > nuke.Comp.Code.Length)
+            return false;
+
+        return true;
     }
 
     private void UpdateStatus(Entity<NukeCodeConsoleComponent> ent)
