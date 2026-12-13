@@ -70,8 +70,6 @@
     damage:
       types:
         Piercing: 35
-  - type: StaminaDamageOnCollide
-    damage: 15
   - type: ProjectilePierce
     chance: 0.40
     deviation: 0.05
@@ -108,8 +106,6 @@
     deviation: 0.05
   - type: ProjectileRicochet
     chance: 0.30
-  - type: StaminaDamageOnCollide
-    damage: 12
   - type: HitscanBasicVisuals
     muzzleFlash:
       sprite: _Starlight/Objects/Weapons/Guns/Projectiles/projectiles.rsi
@@ -137,8 +133,6 @@
         Piercing: 35
         Blunt: 5
         Slash: 5
-  - type: StaminaDamageOnCollide
-    damage: 22
   - type: ProjectilePierce
     chance: 0.03
     deviation: 0.05
@@ -155,8 +149,6 @@
     damage:
       types:
         Piercing: 25 #- 30%
-  - type: StaminaDamageOnCollide
-    damage: 6
   - type: ProjectilePierce
     chance: 0.69
     deviation: 0.05
@@ -281,8 +273,6 @@
     damage:
       types:
         Piercing: 16
-  - type: StaminaDamageOnCollide
-    damage: 3
   - type: ProjectilePierce
     chance: 0.40
     deviation: 0.2
@@ -305,8 +295,6 @@
       types:
         Piercing: 7
         Blunt: 7
-  - type: StaminaDamageOnCollide
-    damage: 5
   - type: ProjectilePierce
     chance: 0.25
     deviation: 0.2
@@ -330,8 +318,6 @@
         Piercing: 17
         Blunt: 2
         Slash: 2
-  - type: StaminaDamageOnCollide
-    damage: 8
   - type: ProjectilePierce
     chance: 0.03
     deviation: 0.2
@@ -434,8 +420,6 @@
     damage:
       types:
         Piercing: 20
-  - type: StaminaDamageOnCollide
-    damage: 16
   - type: ProjectilePierce
     chance: 0.30
     deviation: 0.15
@@ -459,8 +443,6 @@
         Piercing: 20
         Blunt: 3
         Slash: 3
-  - type: StaminaDamageOnCollide
-    damage: 22
   - type: ProjectilePierce
     chance: 0.02
     deviation: 0.15
@@ -482,8 +464,6 @@
     damage:
       types:
         Piercing: 13 #- 35%
-  - type: StaminaDamageOnCollide
-    damage: 8
   - type: ProjectilePierce
     chance: 0.55
     deviation: 0.15
@@ -506,8 +486,6 @@
     damage:
       types:
         Piercing: 13 #- 35%
-  - type: StaminaDamageOnCollide
-    damage: 8
   - type: ProjectilePierce
     chance: 0.63
     deviation: 0.15
@@ -545,7 +523,7 @@
       types:
         Piercing: 5
   - type: StaminaDamageOnCollide
-    damage: 3
+    damage: 1
   - type: ProjectilePierce
     chance: 0.6
     deviation: 0.05
@@ -565,8 +543,6 @@
     damage:
       types:
         Piercing: 19
-  - type: StaminaDamageOnCollide
-    damage: 6
   - type: ProjectilePierce
     chance: 0.40
     deviation: 0.05
@@ -590,8 +566,7 @@
       types:
         Piercing: 13
         Blunt: 6
-  - type: StaminaDamageOnCollide
-    damage: 8
+
   - type: ProjectilePierce
     chance: 0.20
     deviation: 0.05
@@ -702,8 +677,6 @@
     damage:
       types:
         Piercing: 17
-  - type: StaminaDamageOnCollide
-    damage: 4
   - type: ProjectilePierce
     chance: 0.40
     pierceLevel: Wood
@@ -726,8 +699,6 @@
       types:
         Piercing: 9
         Blunt: 3
-  - type: StaminaDamageOnCollide
-    damage: 3
   - type: ProjectilePierce
     chance: 0.6
     deviation: 0.08
@@ -832,8 +803,6 @@
     damage:
       types:
         Blunt: 10
-  - type: StaminaDamageOnCollide
-    damage: 35
   - type: ProjectilePierce
     chance: 0
   - type: HitscanBasicVisuals
@@ -871,8 +840,6 @@
       types:
         Piercing: 5
         Structural: 5
-  - type: StaminaDamageOnCollide # Sunrise-add
-    damage: 2
   - type: ProjectilePierce
     chance: 0.03
   - type: ProjectileRicochet # Sunrise-edit
@@ -902,8 +869,6 @@
     damage:
       types:
         Blunt: 1
-  - type: StaminaDamageOnCollide # Sunrise-add
-    damage: 1
   - type: ProjectilePierce
     chance: 0
   - type: HitscanBasicVisuals
@@ -933,8 +898,6 @@
       types:
         Piercing: 2
         Slash: 2
-  - type: StaminaDamageOnCollide # Sunrise-add
-    damage: 2
   - type: ProjectilePierce
     chance: 0
   - type: ProjectileRicochet # Sunrise-edit
@@ -965,8 +928,6 @@
       types:
         Radiation: 2
         Piercing: 3
-  - type: StaminaDamageOnCollide # Sunrise-add
-    damage: 2
   - type: ProjectilePierce
     chance: 0.05
     pierceLevel: HardenedMetal
@@ -999,8 +960,6 @@
       types:
         Piercing: 4
         Structural: 4
-  - type: StaminaDamageOnCollide
-    damage: 3
   - type: ProjectilePierce
     chance: 0.7
     pierceLevel: HardenedMetal
@@ -1060,8 +1019,6 @@
       types:
         Piercing: 5
         Structural: 20
-  - type: StaminaDamageOnCollide # Sunrise-add
-    damage: 3
   - type: ProjectilePierce
     chance: 0.03
   - type: HitscanBasicVisuals
