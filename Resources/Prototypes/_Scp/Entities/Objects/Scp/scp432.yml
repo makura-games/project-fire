@@ -1,0 +1,44 @@
+﻿- type: entity
+  id: Scp432
+  parent:
+  - BaseStructure
+  - BaseScpArtifactMinor
+  - ClosetBase
+  name: green steel cabinet
+  description: Green steel two-door cabinet. The flickering of lights can be heard from inside.
+  suffix: SCP-432
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _Scp/Objects/Scp/scp-432.rsi
+    layers:
+    - state: closet
+      map: ["enum.StorageVisualLayers.Base"]
+    - state: closet_door
+      map: ["enum.StorageVisualLayers.Door"]
+    - state: welded
+      visible: false
+      sprite: Structures/Storage/closet.rsi
+      map: ["enum.WeldableLayers.BaseWelded"]
+    - state: paper
+      visible: false
+      sprite: Structures/Storage/closet_labels.rsi
+      map: ["enum.PaperLabelVisuals.Layer"]
+  - type: EntityStorageVisuals
+    stateBaseClosed: closet
+    stateDoorOpen: closet_open
+    stateDoorClosed: closet_door
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    noRot: true
+  - type: Anchorable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Damageable
+  - type: DamageOverlay
+  - type: Scp
+    class: Safe
+  - type: GuideHelp
+    guides:
+    - ScpResearch

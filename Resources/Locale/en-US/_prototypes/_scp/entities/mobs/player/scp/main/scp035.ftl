@@ -1,3 +1,3 @@
-ent-ClothingMaskScp035 = SCP-035 Mask
-ent-MobServant035 = SCP-035 Possessed
-    .desc = A mask that seems to want to make friends.
+ent-ClothingMaskScp035 = porcelain mask
+    .desc = A white porcelain mask. A strange black substance flows from its eye sockets.
+ent-MobServant035 = ???

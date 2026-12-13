@@ -1,0 +1,9 @@
+- type: entity
+  id: Scp3008BackRoomMark
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - sprite: Markers/cross.rsi
+      state: red
+  - type: Scp3008BackRoomMark

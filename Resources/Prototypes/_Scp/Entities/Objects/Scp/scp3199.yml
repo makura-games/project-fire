@@ -3,15 +3,13 @@
   parent: BaseItem
   abstract: true
   components:
-  - type: AutoGhostRole
-    disconnectDelay: 600
-    pollDuration: 900
-    transferDelay: 180
   - type: Sprite
     sprite: _Scp/Objects/Scp/scp-3199.rsi
   - type: Item
     size: Normal
-  - type: MutedStatusEffect
+  - type: PermanentStatusEffects
+    statusEffects:
+    - TraitStatusEffectMuted
   - type: MovementSpeedModifier
     baseWalkSpeed: 0
     baseSprintSpeed: 0
@@ -41,6 +39,7 @@
   - type: MindContainer
   - type: RequireProjectileTarget
   - type: Alerts
+  - type: MobState
 
 - type: entity
   id: Scp3199EggFirst
@@ -67,7 +66,7 @@
   - type: Destructible
     thresholds:
     - trigger: !type:DamageTrigger
-        damage: 300
+        damage: 200
       behaviors:
       - !type:DoActsBehavior
         acts: ["Destruction"]
@@ -86,7 +85,7 @@
   - type: Destructible
     thresholds:
     - trigger: !type:DamageTrigger
-        damage: 300
+        damage: 200
       behaviors:
       - !type:DoActsBehavior
         acts: ["Destruction"]

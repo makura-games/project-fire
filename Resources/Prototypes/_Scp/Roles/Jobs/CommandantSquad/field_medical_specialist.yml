@@ -3,6 +3,7 @@
   name: job-name-field-medical-specialist
   description: job-description-field-medical-specialist
   playTimeTracker: JobFieldMedicalSpecialist
+  setPreference: false # выводим до лучших времен
   requirements:
   - !type:DepartmentTimeRequirement
     department: ExternalAdministrativeZoneSecurityService

@@ -1,0 +1,18 @@
+﻿- type: entity
+  id: ScpChandelier
+  parent: BaseItem
+  name: golden chandelier
+  description: Antique gilded chandelier.
+  suffix: Decorative
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _Scp/Objects/Misc/chandelier.rsi
+    state: icon
+  - type: Tag
+    tags:
+      - Candle
+  - type: PointLight
+    color: "#e39c40"
+    radius: 2.5
+    power: 10

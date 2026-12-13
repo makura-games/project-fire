@@ -39,6 +39,16 @@
     quickEquip: false
     slots:
     - Belt
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NanoTaskCartridge
+#        - id: NewsReaderCartridge оно точно нужно?
+        - id: NavigatorCartridge
+        - id: PhotoCartridge
 
 - type: entity
   id: StorePresetChaosRemoteUplink

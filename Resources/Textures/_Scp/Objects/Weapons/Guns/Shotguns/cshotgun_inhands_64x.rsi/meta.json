@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "license": "CLA",
+    "copyright": "Made by peper for SCP: Project Fire",
+    "size": {
+        "x": 64,
+        "y": 64
+    },
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "bolt-open"
+        }
+    ]
+}
