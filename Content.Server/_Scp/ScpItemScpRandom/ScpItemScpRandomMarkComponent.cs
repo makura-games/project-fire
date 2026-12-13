@@ -1,4 +1,3 @@
-
 using Content.Shared._Scp.Mobs.Components;
 using Robust.Shared.Prototypes;
 
@@ -7,7 +6,7 @@ namespace Content.Server._Scp.ScpItemScpRandom;
 [RegisterComponent]
 public sealed partial class ScpItemScpRandomMarkComponent : Component
 {
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables]
     public float CurrentSpawnChance;
 
     [DataField(required: true)]
