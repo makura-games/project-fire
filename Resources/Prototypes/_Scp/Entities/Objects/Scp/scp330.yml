@@ -65,7 +65,7 @@
 
 # Миска SCP-330
 - type: entity
-  id: Scp330Bowl
+  id: Scp330
   parent:
   - BaseItemScp
   name: candy bowl
