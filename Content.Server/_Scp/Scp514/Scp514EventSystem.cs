@@ -15,7 +15,7 @@ namespace Content.Server._Scp.Scp514;
 
 public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventComponent>
 {
-    [Dependency] private readonly IPlayerManager _playerManager = default!;
+    [Dependency] private IPlayerManager _playerManager = default!;
 
     public override void Initialize()
     {
