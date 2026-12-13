@@ -24,7 +24,7 @@ public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventCo
         SubscribeLocalEvent<Scp514EventComponent, ComponentShutdown>(OnShutdown);
     }
 
-    private void Startup(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleStartedEvent args)
+    protected override void Startup(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleStartedEvent args)
     {
         base.Startup(uid, comp1, comp2, args);
         foreach (var session in _playerManager.Sessions)
@@ -43,9 +43,14 @@ public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventCo
     private void OnPlayerSpawn(PlayerSpawnCompleteEvent comp1)
     {
         var query = EntityQueryEnumerator<Scp514EventComponent, ActiveGameRuleComponent> ();
-        while (query.MoveNext(out _, out var comp2, out _))
+        while (query.MoveNext(out uid, out var comp2, out _))
+        {
+            if (HasComp<EndedGameRuleComponent>(uid))
+                continue;
+
             if (!EnsureComp<PacifiedComponent>(comp1.Mob, out _))
                 comp2.PacifiedEntity.Add(comp1.Mob);
+        }
     }
 
     private void RemoveComp(Scp514EventComponent comp)
@@ -62,7 +67,7 @@ public sealed partial class Scp514EventSystem : StationEventSystem<Scp514EventCo
         RemoveComp(comp1);
     }
 
-    private void Ended(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleEndedEvent args)
+    protected override void Ended(EntityUid uid, Scp514EventComponent comp1, GameRuleComponent comp2, GameRuleEndedEvent args)
     {
         base.Ended(uid, comp1, comp2, args);
         RemoveComp(comp1);
