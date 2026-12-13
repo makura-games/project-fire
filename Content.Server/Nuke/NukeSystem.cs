@@ -25,7 +25,7 @@ using Robust.Shared.Timing;
 using Content.Server.Doors.Systems; // Fire edit
 using Content.Shared.Doors.Components; // Fire edit
 using Content.Shared.Access.Components; // Fire edit
-using Content.Shared._Scp.Other.Components;
+using Content.Shared._Scp.Other.Components; // Fire edit
 using Content.Shared._Scp.Other.Events; // Fire edit
 
 namespace Content.Server.Nuke;
