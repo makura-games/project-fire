@@ -1,15 +1,24 @@
+using Content.Shared.CombatMode.Pacification;
+
+using Content.Server.GameTicking;
+using Content.Server.GameTicking.Rules.Components;
+
+using Robust.Shared.Enums;
+
 using Robust.Server.Player;
 
 namespace Content.Server._Scp.Scp514;
 
-public sealed class Scp514EventSystem : EntitySystem
+public sealed partial class Scp514EventSystem : EntitySystem
 {
-    [Dependency] private IPlayerManager _playerManager = default!;
+    [Dependency] private readonly IPlayerManager _playerManager = default!;
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<Scp514EventComponent, ComponentStartup>(OnStartup);
+        SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawn);
+        SubscribeLocalEvent<Scp514EventComponent, GameRuleEndedEvent>(OnEnded);
         SubscribeLocalEvent<Scp514EventComponent, ComponentShutdown>(OnShutdown);
     }
 
@@ -17,7 +26,10 @@ public sealed class Scp514EventSystem : EntitySystem
     {
         foreach (var session in _playerManager.Sessions)
         {
-            if (!session.IsAlive || session.AttachedEntity is not { } player)
+            if (session.Status != SessionStatus.InGame || session.AttachedEntity is not { } player)
+                continue;
+
+            if (!Exists(player))
                 continue;
 
             if (EnsureComp<PacifiedComponent>(player, out _))
@@ -25,12 +37,30 @@ public sealed class Scp514EventSystem : EntitySystem
         }
     }
 
-    private void OnShutdown(EntityUid uid, Scp514EventComponent comp1, ComponentShutdown comp2)
+    private void OnPlayerSpawn(PlayerSpawnCompleteEvent comp1)
     {
-        foreach (var player in comp1.PacifiedEntity)
-            if (Alive(player))
+        var query = EntityQueryEnumerator<Scp514EventComponent, ActiveGameRuleComponent > ();
+        while (query.MoveNext(out _, out var comp2, out _))
+            if (EnsureComp<PacifiedComponent>(comp1.Mob, out _))
+                comp2.PacifiedEntity.Add(comp1.Mob);
+    }
+
+    private void RemoveComp(Scp514EventComponent comp)
+    {
+        foreach (var player in comp.PacifiedEntity)
+            if (!TerminatingOrDeleted(player))
                 RemComp<PacifiedComponent>(player);
 
-        comp1.PacifiedEntity.Clear();
+        comp.PacifiedEntity.Clear();
+    }
+
+    private void OnEnded(EntityUid uid, Scp514EventComponent comp, ref GameRuleEndedEvent args)
+    {
+        RemoveComp(comp);
+    }
+
+    private void OnShutdown(EntityUid uid, Scp514EventComponent comp1, ComponentShutdown comp2)
+    {
+        RemoveComp(comp1);
     }
 }
