@@ -6,9 +6,6 @@ namespace Content.Server._Scp.ScpItemScpRandom;
 [RegisterComponent]
 public sealed partial class ScpItemScpRandomMarkComponent : Component
 {
-    [ViewVariables]
-    public float CurrentSpawnChance;
-
     [DataField(required: true)]
     public List<EntProtoId<ScpComponent>> ScpProtoIds = new();
 
