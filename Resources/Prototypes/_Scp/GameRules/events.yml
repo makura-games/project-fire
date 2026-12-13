@@ -149,6 +149,23 @@
         min: 3
         max: 3
 
+- type: entity
+  id: MigrationScp514
+  parent: BaseStationEventShortDelay
+  components:
+  - type: StationEvent
+    weight: 5
+    duration: 300
+    startAnnouncementColor: Green
+    startAnnouncement: station-event-migration-scp-514-start
+    startAudio:
+      path: /Audio/Misc/bluealert.ogg
+    endAnnouncementColor: Green
+    endAnnouncement: station-event-migration-scp-514-end 
+    endAudio:
+      path: /Audio/Misc/bluealert.ogg
+  - type: Scp514Event
+
 - type: entityTable
   id: ScpVanillaEventsTable
   table: !type:AllSelector
@@ -171,6 +188,7 @@
     - id: AirlockManEater
     - id: SpawnScp133Paper
     - id: SpawnScp3199Egg
+    - id: MigrationScp514
     - id: ScpSmallChaosRaid
     - !type:NestedSelector
       tableId: ScpSpecificEventsTable
