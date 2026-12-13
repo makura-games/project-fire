@@ -23,13 +23,17 @@ public sealed partial class ScpItemScpRandomSystem : EntitySystem
     private void OnMapInit(Entity<ScpItemScpRandomMarkComponent> ent, ref MapInitEvent args)
     {
         if (_scpProtoIds == null)
+        {
             _scpProtoIds = ent.Comp.ScpProtoIds;
+            ent.Comp.CurrentSpawnChance = _random.Pick(ent.Comp.SpawnChances);
+        }
 
         var targetScpProtoId = _random.Pick(_scpProtoIds);
         var targetPosterProtoId = $"Poster{targetScpProtoId}";
         _scpProtoIds.Remove(targetScpProtoId);
 
-        if (!ProtoMan.HasIndex(targetScpProtoId))
+        if (!ProtoMan.HasIndex(targetScpProtoId) ||
+            !_random.Prob(ent.Comp.CurrentSpawnChance))
         {
             QueueDel(ent);
             return;
