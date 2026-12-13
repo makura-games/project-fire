@@ -1,19 +1,10 @@
-using Robust.Shared.Player;
-using Robust.Shared.Timing;
-using Robust.Shared.Audio;
-
 using Robust.Server.Player;
-using Content.Server.Chat.Systems;
-using Content.Server.GameTicking;
 
 namespace Content.Server._Scp.Scp514;
 
 public sealed class Scp514EventSystem : EntitySystem
 {
     [Dependency] private IPlayerManager _playerManager = default!;
-    [Dependency] private IGameTiming _timing = default!;
-    [Dependency] private SharedAudioSystem _audio = default!;
-    [Dependency] private ChatSystem _chatSystem = default!;
 
     public override void Initialize()
     {
@@ -26,7 +17,7 @@ public sealed class Scp514EventSystem : EntitySystem
     {
         foreach (var session in _playerManager.Sessions)
         {
-            if (!session.IsAlive || session.AttachedEntity is not { } mob)
+            if (!session.IsAlive || session.AttachedEntity is not { } player)
                 continue;
 
             if (EnsureComp<PacifiedComponent>(player, out _))
