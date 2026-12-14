@@ -172,4 +172,7 @@
 - type: startingGear
   id: Scp208Gear
   equipment:
-    neck: KeyCardHospitalIntern
+    id: KeyCardHospitalIntern
+    jumpsuit: Scp208LooseClothing
+    shoes: ClothingShoesBootsLaceup
+    pocket1: ScpMedicalPDA

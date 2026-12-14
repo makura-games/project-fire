@@ -42,16 +42,3 @@
   - type: Tag
     tags:
     - Scp500
-
-- type: entity
-  parent: Solution
-  id: SolutionScpScpEntitiesObjectsScpScp50011Food
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: food
-    solution:
-      maxVol: 2
-      reagents:
-      - ReagentId: Scp500Reagent
-        Quantity: 1

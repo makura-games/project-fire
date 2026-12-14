@@ -68,12 +68,10 @@
     size: Small
   - type: Solution
     solution:
-      maxVol: 120
+      maxVol: 30
       reagents:
-      - ReagentId: Water
-        Quantity: 60
-      - ReagentId: Omnizine
-        Quantity: 10
+      - ReagentId: DirtyWater
+        Quantity: 1
   - type: SolutionRegeneration
     generated:
       reagents:
