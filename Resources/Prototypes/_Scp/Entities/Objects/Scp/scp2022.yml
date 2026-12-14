@@ -29,7 +29,7 @@
   parent:
   - PillCanister
   - BaseItemScp
-  id: PillCanisterScp2022
+  id: Scp2022
   name: pill box
   description: The packaging promises relief from depression and the energy of the world's finest resorts.
   suffix: SCP-2022

@@ -23,7 +23,7 @@
   parent:
   - PillCanister
   - BaseItemScp
-  id: PillCanisterScp500
+  id: Scp500
   suffix: SCP-500
   components:
   - type: Sprite

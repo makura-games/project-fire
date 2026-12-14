@@ -2,7 +2,7 @@
   parent:
   - BaseItemScp
   - DrinkColaBottleFull
-  id: Scp207Bottle
+  id: Scp207
   suffix: SCP-207
   components:
   - type: Solution

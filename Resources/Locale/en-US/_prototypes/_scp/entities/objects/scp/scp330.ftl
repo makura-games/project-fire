@@ -11,6 +11,6 @@ ent-Scp330CandyYellow = yellow mysterious candy
     .desc = { ent-BaseScp330Candy.desc }
 ent-Scp330CandyPink = pink mysterious candy
     .desc = { ent-BaseScp330Candy.desc }
-ent-Scp330Bowl = candy bowl
+ent-Scp330 = candy bowl
     .desc = A note is attached to the bowl that reads: 'Take no more than two, please!'
     .suffix = SCP-330
