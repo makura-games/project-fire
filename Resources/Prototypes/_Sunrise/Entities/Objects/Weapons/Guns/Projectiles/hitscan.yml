@@ -75,10 +75,10 @@
       types:
         Piercing: 25
         Structural: 3
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 15
-# Fire-tweak-end
+# Fire edit end
   - type: ProjectilePierce
     chance: 0.40
     deviation: 0.05
@@ -116,10 +116,10 @@
       types:
         Piercing: 15 #- 40%
         Structural: 1
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 10
-# Fire-tweak-end
+# Fire edit end
   - type: ProjectilePierce
     chance: 0.8
     deviation: 0.05
@@ -211,10 +211,10 @@
     damage:
       types:
         Piercing: 15 #- 40%
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 8
-# Fire-tweak-end
+# Fire edit end
   - type: ProjectilePierce
     chance: 0.9
     deviation: 0.05
@@ -278,10 +278,10 @@
   parent: BulletTrace
   categories: [ HideSpawnMenu ]
   components:
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 20
-# Fire-tweak-end
+# Fire edit end
   - type: Projectile
     armorPenetration: -0.99
     damage:
@@ -313,10 +313,10 @@
   parent: BulletTrace
   categories: [ HideSpawnMenu ]
   components:
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 8.5
-# Fire-tweak-end
+# Fire edit end
   - type: Projectile
     armorPenetration: -0.99
     damage:
@@ -396,10 +396,10 @@
     chance: 0.05
   - type: ProjectileRicochet
     chance: 0.5
-# Fire-tweak-start
+# Fire edit start
 #  - type: StaminaDamageOnCollide
 #    damage: 6
-# Fire-tweak-end
+# Fire edit end
   - type: ProjectileSpread
     proto: PelletShotgunImprovisedSpreadTraceLarge
     count: 24
