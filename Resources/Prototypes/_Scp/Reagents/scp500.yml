@@ -32,3 +32,16 @@
             Asphyxiation: -999
             Bloodloss: -999
             Shock: -999
+            Caustic: -999
+      - !type:ModifyBleed
+        conditions:
+        - !type:ReagentCondition
+          reagent: Scp500Reagent
+          min: 1
+        amount: -100
+      - !type:ModifyBloodLevel
+        conditions:
+        - !type:ReagentCondition
+          reagent: Scp500Reagent
+          min: 1
+        amount: 100
