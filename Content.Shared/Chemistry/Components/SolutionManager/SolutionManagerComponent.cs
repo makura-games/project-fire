@@ -26,7 +26,7 @@ public sealed partial class SolutionManagerComponent : Component
     /// A cache of solutions currently attached to this entity.
     /// </summary>
     [ViewVariables]
-    [Access(typeof(SharedSolutionContainerSystem), Other = AccessPermissions.Read)] // Fire edit
+    [Access(typeof(SharedSolutionContainerSystem), Other = AccessPermissions.ReadWriteExecute)] // Fire edit
     public Dictionary<string, Entity<SolutionComponent>> Solutions = new ();
 
     /// <summary>
