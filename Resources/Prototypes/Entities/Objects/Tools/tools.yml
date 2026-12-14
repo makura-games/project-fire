@@ -384,6 +384,7 @@
     #- TripleGlassAirlockBasic
     #- TripleGlassAirlock
     - ScpDoubleGlassAirlock
+    #- ScpDoubleGlassAirlockBasic
     # Fire edit end
   - type: LimitedCharges
     maxCharges: 30
