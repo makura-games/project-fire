@@ -5,7 +5,7 @@ using Robust.Shared.GameStates;
 namespace Content.Shared._Scp.Scp427;
 
 [RegisterComponent]
-[AutoGenerateComponentPause, AutoGenerateComponentState, NetworkedComponent]
+[AutoGenerateComponentState, NetworkedComponent]
 public sealed partial class Scp427ActiveClothingComponent : Component
 {
     /// <summary>
