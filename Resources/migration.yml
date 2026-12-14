@@ -1341,6 +1341,32 @@ CrateServicePrinterDocRestock: null
 
 # Fire added start
 
+PaperContainerScp133: Scp133
+PillCanisterScp2022: Scp2022
+PillCanisterScp500: Scp500
+Scp207Bottle: Scp207
+Scp330Bowl: Scp330
+
+PosterSCP005: PosterScp005
+PosterSCP035: PosterScp035
+PosterSCP049: PosterScp049
+PosterSCP082: PosterScp082
+PosterSCP096: PosterScp096
+PosterSCP106: PosterScp106
+PosterSCP127: PosterScp127
+PosterSCP131: PosterScp131
+PosterSCP1508: PosterScp1508
+PosterSCP1589: PosterScp1589
+PosterSCP173: PosterScp173
+PosterSCP2295: PosterScp2295
+PosterSCP247: PosterScp247
+PosterSCP2908: PosterScp2908
+PosterSCP457: PosterScp457
+PosterSCP500: PosterScp500
+PosterSCP939: PosterScp939
+PosterSCP999: PosterScp999
+PosterSCP101: PosterScp101
+
 # SCP 079 временно вырезан до нормальной доработки
 Scp079Held: null
 PlayerScp079Empty: null

@@ -18,6 +18,6 @@ ent-Scp330CandyPink = розовая { ent-BaseScp330Candy }
     .desc = { ent-BaseScp330Candy.desc }
     .suffix = { ent-BaseScp330Candy.suffix }
 
-ent-Scp330Bowl = миска с конфетами
+ent-Scp330 = миска с конфетами
     .desc = На миске приклеена записка: «Берите только две, пожалуйста!»
     .suffix = SCP-330
