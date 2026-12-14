@@ -57,17 +57,6 @@
     stock: 1
 
 - type: listing
-  id: ChaosSpyUplinkSyndieBreachingHammer
-  productEntity: SyndieBreachingHammer
-  cost:
-    SupplyPoint: 6
-  categories:
-  - ChaosSpyWeapon
-  conditions:
-  - !type:ListingLimitedStockCondition
-    stock: 1
-
-- type: listing
   id: ChaosSpyUplinkWeaponAJ100
   productEntity: WeaponAJ100
   cost:
