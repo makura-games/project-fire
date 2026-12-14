@@ -26,7 +26,6 @@ public sealed partial class Scp427ActiveClothingComponent : Component
     /// <summary>
     /// The time when the next regeneration will occur.
     /// </summary>
-    [ViewVariables]
-    [AutoPausedField, AutoNetworkedField]
+    [ViewVariables, AutoNetworkedField]
     public TimeSpan NextRegenTime = TimeSpan.FromSeconds(0);
 }
