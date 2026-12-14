@@ -40,6 +40,7 @@ public sealed partial class Scp427ActiveClothingSystem : EntitySystem
                 continue;
 
             comp.NextRegenTime = _timing.CurTime + comp.Duration;
+            Dirty(uid, comp);
 
             TryAddToSolution(uid, comp);
             TryAddToSolutionManager(uid, comp);

@@ -29,10 +29,4 @@ public sealed partial class Scp427ActiveClothingComponent : Component
     [ViewVariables]
     [AutoPausedField, AutoNetworkedField]
     public TimeSpan NextRegenTime = TimeSpan.FromSeconds(0);
-
-    public void ChangeGenerated(ReagentQuantity reagent)
-    {
-        Generated.RemoveAllSolution();
-        Generated.AddReagent(reagent);
-    }
 }
