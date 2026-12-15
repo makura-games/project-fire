@@ -1,0 +1,143 @@
+﻿- type: entity
+  parent:
+  - BaseSimpleMob
+  - MobCombat
+  - BaseSlicingRefinable
+  - BaseScp
+  id: Scp432Monster
+  suffix: SCP-432-1
+  name: ???
+  components:
+  - type: ToolRefinable
+    refineResult:
+    - id: Scp432Meat
+      amount: 3
+    - id: Scp432Claw
+      amount: 2
+  - type: PermanentStatusEffects
+    statusEffects:
+    - TraitStatusEffectMuted
+  - type: KillGlobalSound
+    sound:
+      collection: DistanceKillHuman
+      params:
+        volume: -10
+        variation: 0.125
+    originWhitelist:
+      components:
+      - Scp
+    chance: 0.9
+  - type: NightVision
+  - type: Climbing
+  - type: Damageable
+    damageModifierSet: FleshMob
+  - type: HTN
+    rootTask:
+      task: ScpWanderCombatCompound
+    blackboard:
+      NavClimb: !type:Bool
+        true
+      NavInteract: !type:Bool
+        true
+      NavPry: !type:Bool
+        true
+      NavSmash: !type:Bool
+        true
+      IdleRange: !type:Single
+        99
+      MinimumIdleTime: !type:Single
+        0
+      MaximumIdleTime: !type:Single
+        0
+      VisionRadius: !type:Single
+        9
+      AggroVisionRadius: !type:Single
+        10
+  - type: NpcFactionMember
+    factions:
+    - SCPs
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - CannotSuicide
+    - FootstepSound
+  - type: Sprite
+    drawdepth: Mobs
+    sprite: _Scp/Mobs/Scp/scp-432.rsi
+    layers:
+    - state: basic
+      map: [ "enum.DamageStateVisualLayers.Base" ]
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: basic
+      Dead:
+        Base: dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3
+  - type: MobState
+    allowedStates:
+    - Alive
+    - Dead
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      1500: Dead
+  - type: Appearance
+  - type: CombatMode
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
+    angle: 0
+    animation: WeaponArcClaw
+    damage:
+      types:
+        Blunt: 20
+        Slash: 30
+        Structural: 50
+    attackRate: 1.5
+  - type: Scp
+    class: Keter
+  - type: FearSource
+    uponSeenState: None
+    uponComeCloser: Anxiety
+    grainShaderStrength:
+      min: 0
+      max: 300
+    vignetteShaderStrength:
+      min: 0
+      max: 100
+  - type: PassiveDamage
+    allowedStates:
+    - Alive
+    damage:
+      types:
+        Blunt: -0.2
+        Slash: -0.2
+        Piercing: -0.2
+  - type: BloodSplatterer
+    amount: 2, 6
+    distance: 2, 25
+    probability: 1
+    bloodLineProbability: 0.4
+    pierceLevel: HardenedMetal
+  - type: FootprintEmitter
+    leftBareFootState:
+    - footprint-left-bare-lizard
+    rightBareFootState:
+    - footprint-right-bare-lizard
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepScp939
+      params:
+        pitch: 0.2
+  - type: EmitSoundRandomly
+    sound:
+      path: /Audio/_Scp/Ambience/Music/Fear/ost3.ogg
+      params:
+        maxDistance: 12
+        volume: -10
+  - type: ComplexInteraction
+  - type: SoundWhileAlive

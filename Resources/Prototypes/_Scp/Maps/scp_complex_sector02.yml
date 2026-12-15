@@ -20,14 +20,17 @@
         - type: StationJobs
           availableJobs:
             # SCP
+            Scp007: [ 1, 1 ]
             Scp049: [ 1, 1 ]
             Scp082: [ 1, 1 ]
             Scp096: [ 1, 1 ]
             Scp939: [ 1, 1 ]
             Scp173: [ 1, 1 ]
             # Scp106: [ 0, 0 ] # Под него нету камеры на секторе
+            Scp208: [ 1, 1 ]
             Scp247: [ 1, 1 ]
             Scp457: [ 1, 1 ]
+            Scp527: [ 1, 1 ]
             Scp999: [ 1, 1 ]
             # Администрация
             Director: [ 1, 1 ]
@@ -55,7 +58,7 @@
             SeniorExternalAdministrativeZoneOfficer: [ 1, 1 ]
             ExternalAdministrativeZoneOfficer: [ 6, 6 ]
             JuniorExternalAdministrativeZoneOfficer: [ 5, -1 ]
-            FieldMedicalSpecialist: [ 2, 2 ]
+            # FieldMedicalSpecialist: [ 2, 2 ] # выводим до лучших времен
             # Научная служба
             LeadResearcher: [ 1, 1 ]
             AnomarchologyResearcher: [ 8, 10 ]

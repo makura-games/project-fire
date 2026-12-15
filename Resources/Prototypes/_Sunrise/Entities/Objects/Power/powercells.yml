@@ -3,7 +3,7 @@
   description: A rechargeable standardized power cell. This one looks like a rare and powerful Syndicate combat variant.
   id: PowerCellSyndicate
   suffix: Full
-  parent: BasePowerCell
+  parent: PowerCellHyper
   components:
   - type: Sprite
     layers:
@@ -12,9 +12,6 @@
     - map: [ "enum.PowerCellVisualLayers.Unshaded" ]
       state: fo2microreactor # o2 Fire edit
       shader: unshaded
-  - type: Battery
-    maxCharge: 3600
-    startingCharge: 3600
   - type: EmpImmune
   # Fire edit start
   - type: GenericVisualizer
@@ -31,7 +28,7 @@
   description: A rechargeable standardized power cell. This one looks like a rare and powerful NanoTrasen combat variant.
   id: PowerCellNanoTrasen
   suffix: Full
-  parent: BasePowerCell
+  parent: PowerCellHyper
   components:
   - type: Sprite
     layers:
@@ -40,9 +37,6 @@
     - map: [ "enum.PowerCellVisualLayers.Unshaded" ]
       state: fo2microreactor # o2 Fire edit
       shader: unshaded
-  - type: Battery
-    maxCharge: 3600
-    startingCharge: 3600
   - type: EmpImmune
   # Fire edit start
   - type: GenericVisualizer

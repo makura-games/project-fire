@@ -56,7 +56,7 @@
   - type: SpawnInEntityStorageRule
     probability: 0.08
     entities:
-    - id: PaperContainerScp133
+    - id: Scp133
   - type: SpawnInPlayerInventoryRule
     probability: 0.1
     sound:
@@ -72,6 +72,10 @@
   components:
   - type: StationEvent
     weight: 2
+    startAnnouncementColor: Green
+    startAnnouncement: station-event-spawn-scp-3199-egg
+    startAudio:
+      path: /Audio/Misc/bluealert.ogg
   - type: SpawnInEntityStorageRule
     probability: 0.005
     entities:
@@ -84,6 +88,14 @@
   - type: StationEvent
     weight: 2
   - type: AirlockManEaterRule
+
+- type: entity
+  id: Scp3008BackRoom
+  parent: BaseStationEventZeroDelay
+  components:
+  - type: StationEvent
+    weight: 3
+  - type: Scp3008BackRoomRule
 
 - type: entity
   parent: BaseGameRule
@@ -160,3 +172,5 @@
     - id: SpawnScp133Paper
     - id: SpawnScp3199Egg
     - id: ScpSmallChaosRaid
+    - !type:NestedSelector
+      tableId: ScpSpecificEventsTable

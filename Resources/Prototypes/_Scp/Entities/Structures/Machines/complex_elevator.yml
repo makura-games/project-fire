@@ -152,10 +152,6 @@
   - type: InteractionOutline
   - type: UseDelay
     delay: 7
-  - type: Sprite
-    drawdepth: SmallObjects
-    sprite: Structures/Wallmounts/switch.rsi
-    state: on
   - type: WallMount
     arc: 180
   - type: ElevatorButton

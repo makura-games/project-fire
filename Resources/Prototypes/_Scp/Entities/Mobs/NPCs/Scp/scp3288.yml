@@ -150,6 +150,8 @@
         settings: short
       job: Scp3288Servant
     - type: GhostTakeoverAvailable
+    - type: Loadout
+      prototypes: [ Scp3288ServantGear ]
 
 - type: startingGear
   id: Scp3288KnightGear
@@ -157,3 +159,8 @@
     belt: ClothingBeltSheathFilledScp3288
   inhand:
     - ScpWoodenBuckler
+
+- type: startingGear
+  id: Scp3288ServantGear
+  inhand:
+    - FrenchHornInstrument

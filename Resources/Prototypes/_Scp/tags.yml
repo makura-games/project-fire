@@ -5,6 +5,12 @@
   id: BackroomsMineshaft
 
 - type: Tag
+  id: IkeaRooms
+
+- type: Tag
+  id: ClosetLabyrinth
+
+- type: Tag
   id: ShuttleChair
 
 - type: Tag
@@ -95,6 +101,9 @@
   id: Scp173Shard
 
 - type: Tag
+  id: ScpDirtLump
+
+- type: Tag
   id: Scp019GlassShard
 
 - type: Tag
@@ -105,6 +114,12 @@
 
 - type: Tag
   id: Scp2295Fiber
+
+- type: Tag
+  id: Scp432Meat
+
+- type: Tag
+  id: Scp432Claw
 
 - type: Tag
   id: ReinforcedMaskScp096
@@ -134,6 +149,9 @@
   id: Scp018
 
 - type: Tag
+  id: Scp019Sapient
+
+- type: Tag
   id: Scp101
 
 - type: Tag
@@ -158,6 +176,9 @@
   id: Scp714
 
 - type: Tag
+  id: Scp2020
+
+- type: Tag
   id: Scp2022
 
 - type: Tag
@@ -179,6 +200,9 @@
   id: LavenderFlower
 
 - type: Tag
+  id: Scp007
+
+- type: Tag
   id: ScpCageDoor173
 
 - type: Tag
@@ -186,6 +210,12 @@
 
 - type: Tag
   id: Scp082Clothing
+
+- type: Tag
+  id: Scp208Clothing
+
+- type: Tag
+  id: Scp2020Clothing
 
 - type: Tag
   id: ScpSocks

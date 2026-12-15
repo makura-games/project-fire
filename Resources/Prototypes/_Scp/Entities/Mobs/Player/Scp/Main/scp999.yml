@@ -1,8 +1,11 @@
 ﻿- type: entity
   id: Scp999
   suffix: SCP-999
-  parent: BaseScpFriendly
+  parent: 
+  - BaseScpFriendly
+  - AppearanceScp999
   components:
+  - type: Body
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
@@ -13,6 +16,19 @@
     layers:
     - state: default
       map: [ "enum.DamageStateVisualLayers.Base", "enum.Scp999States.Default", "movement" ]
+    - state: festive
+      map: ["festive"]
+      visible: false
+  - type: HolidayVisuals
+    holidays:
+      festive:
+      - FestiveSeason
+      - NewYear
+  - type: GenericVisualizer
+    visuals:
+      enum.HolidayVisuals.Holiday:
+        festive:
+          festive: { visible: true }
   - type: Item
     size: Huge
     sprite: _Scp/Mobs/Scp/scp-999.rsi
@@ -38,7 +54,9 @@
     class: Safe
   - type: ScpRestriction
     canBePulled: true
+    canBeDisarmed: true
     canMobCollide: true
+    canPull: true
   - type: Scp999
     states:
       Default: default
@@ -59,7 +77,7 @@
         shape:
           !type:PhysShapeCircle
           radius: 0.25
-        density: 80
+        density: 1
         mask:
         - SmallMobMask
         layer:
@@ -72,7 +90,7 @@
         - None
         layer:
         - None
-        density: 1000
+        density: 1
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -199,6 +217,23 @@
         1
   - type: InputMover
   - type: MobMover
+  - type: ComplexInteraction
+  - type: Hands
+    hands:
+      main:
+        location: Middle
+        whitelist:
+          components:
+          - Edible
+          tags:
+          - Payload
+        blacklist:
+          components:
+          - Clothing
+    sortedHands:
+    - main
+    activeHandId: main
+  - type: Pacified
 
 - type: speechSounds
   id: Scp999Speech

@@ -42,9 +42,10 @@
   components:
   - type: RandomPlanet
     data:
-    - biome: ScpComplexWater
+    - biome: ScpComplexIce
       weather:
-      - ScpWeatherSunny
+      - WeatherSnowfallMedium
+      - WeatherSnowfallLight
 
 - type: entity
   id: ScpComplexStandard

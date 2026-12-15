@@ -19,4 +19,16 @@ public sealed partial class MutedStatusEffectComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public LocId ActionPopup = "speech-muted";
+
+    // Fire edit start
+    [DataField, AutoNetworkedField]
+    public bool MuteSpeak = true;
+
+    [DataField, AutoNetworkedField]
+    public bool MuteEmotes = true;
+
+    [DataField, AutoNetworkedField]
+    public bool MuteEmotesAudio = true;
+
+    // Fire edit end
 }

@@ -6156,3 +6156,401 @@
     message: Сделан апстрим с Санрайза
   id: 566
   url: https://github.com/makura-games/project-fire/pull/1211
+- author: timur
+  time: '2026-11-15T21:48:24.0000000+00:00'
+  changes:
+  - type: Fix
+    message: На спрайт коричневого свитера SCP-082 добавлены туфли
+  id: 567
+  url: https://github.com/makura-games/project-fire/pull/1209
+- author: timur
+  time: '2026-11-15T21:50:26.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен золотой трон и паланкин для SCP-082 и SCP-3288
+  id: 568
+  url: https://github.com/makura-games/project-fire/pull/1201
+- author: timur
+  time: '2026-11-15T21:52:16.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена рука SCP-999
+  id: 569
+  url: https://github.com/makura-games/project-fire/pull/1195
+- author: timur
+  time: '2026-11-15T21:56:22.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Удален спавн ржавых стен в начале раунда
+  id: 570
+  url: https://github.com/makura-games/project-fire/pull/1197
+- author: timur
+  time: '2026-11-15T21:58:46.0000000+00:00'
+  changes:
+  - type: Add
+    message: Теперь появление яиц SCP-3199 в учреждении сопровождается объявлением
+  id: 571
+  url: https://github.com/makura-games/project-fire/pull/1198
+- author: timur
+  time: '2026-11-15T22:00:08.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Исправлен баг с невозможностью надеть SCP-035
+  id: 572
+  url: https://github.com/makura-games/project-fire/pull/1200
+- author: MrZero1984
+  time: '2026-11-15T22:03:04.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлены плюши
+  - type: Add
+    message: Добавлена автоматическая винтовка ОЦ-14 "Гроза".
+  - type: Add
+    message: ГРУ-П теперь при спавне имеют "Грозу".
+  - type: Tweak
+    message: Сержант ГРУ-П теперь имеет при себе лишь облегченный бронежилет.
+  - type: Fix
+    message: Офицерский Берет теперь доступен и для ОСН в персонализации.
+  id: 573
+  url: https://github.com/makura-games/project-fire/pull/1206
+- author: timur
+  time: '2026-11-17T09:08:54.0000000+00:00'
+  changes:
+  - type: Fix
+    message: исправлена невозможность сломать SCP-059
+  - type: Fix
+    message: исправлена невозможность сломать шкафчики со замком
+  - type: Fix
+    message: исправлен баг со странным вращением комодов
+  id: 574
+  url: https://github.com/makura-games/project-fire/pull/1215
+- author: Data_deleted
+  time: '2026-11-17T09:10:41.0000000+00:00'
+  changes:
+  - type: Fix
+    message: Пофикшены шлема
+  id: 575
+  url: https://github.com/makura-games/project-fire/pull/1212
+- author: timur
+  time: '2026-11-17T09:13:58.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена декорация винтажного радио
+  - type: Tweak
+    message: Душ теперь можно переключить через клик на спрайт
+  id: 576
+  url: https://github.com/makura-games/project-fire/pull/1173
+  media:
+  - url: https://github.com/user-attachments/assets/1df1520c-f203-4083-adac-e47529988a39
+    description: Скриншот-20260927-004313
+- author: timur
+  time: '2026-11-17T09:12:52.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлена генерация SCP-3008
+  id: 577
+  url: https://github.com/makura-games/project-fire/pull/1196
+  media:
+  - url: https://github.com/user-attachments/assets/acd1c9b4-ef74-4255-8381-be37bac61871
+    description: Скриншот-20261025-012247
+  - url: https://github.com/user-attachments/assets/2f5f9f8c-af01-4e6f-883f-ff790cddb2c7
+    description: Скриншот-20261025-012339
+  - url: https://github.com/user-attachments/assets/95a339b0-4bd6-4a51-b1ea-e0ff4bf3b69d
+    description: Скриншот-20261025-012408
+- author: Wardex
+  time: '2026-11-17T10:56:02.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена консоль ядерной авторизации
+  - type: Add
+    message: Добавлен ключ ядерной авторизации
+  - type: Add
+    message: Коды ядерной авторизации теперь отправляются на факс Директора Учреждения при режиме "Безопасный" и выше
+  id: 578
+  url: https://github.com/makura-games/project-fire/pull/1216
+- author: Wardex
+  time: '2026-11-18T12:22:20.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Актуализировано карты: Compact, Standard, Modular, Sector-02'
+  id: 579
+  url: https://github.com/makura-games/project-fire/pull/1219
+- author: timur
+  time: '2026-11-18T12:23:29.0000000+00:00'
+  changes:
+  - type: Remove
+    message: убран генокрад из выбора антагонистов в лобби
+  - type: Tweak
+    message: исправлен баг с невозможностью сломать бронированную дверь
+  id: 580
+  url: https://github.com/makura-games/project-fire/pull/1220
+- author: Data_deleted
+  time: '2026-11-18T15:10:09.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Мехи удалены из исследований(покойтесь с миром)
+  - type: Remove
+    message: Удален узел на движение объекта.
+  - type: Tweak
+    message: Крафт самодельного ресивера был заменен обычным ресивером
+  - type: Tweak
+    message: Добавлен ящик с рандомным оружием(AR18M AR18 M4A1 AK103 M16A4)
+  - type: Tweak
+    message: Добавлено 2 магазина к десерт иглу в шкаф директора учреждения
+  - type: Tweak
+    message: В гарнитуру комитета по этике выданы все основные каналы
+  - type: Tweak
+    message: Вновь изменен крафт рельсатрона, теперь окончательно. (1000 металла, 500 стекла, 30 урана, 30 серебра, 30 золота, связи с тем, что он стал менее мощным)
+  - type: Fix
+    message: Исправлено время открытие пандоры 173
+  id: 581
+  url: https://github.com/makura-games/project-fire/pull/1199
+- author: MrZero1984
+  time: '2026-11-23T14:12:55.0000000+00:00'
+  changes:
+  - type: Add
+    message: Рейдеры повстанцев хаоса получили в своё распоряжение хорватскую винтовку VHS.
+  - type: Add
+    message: Добавлен плюш ANAN1Mа.
+  - type: Tweak
+    message: Спрайт М4 был изменён.
+  - type: Fix
+    message: Боевой дробовик теперь имеет локализацию.
+  id: 582
+  url: https://github.com/makura-games/project-fire/pull/1217
+- author: timur
+  time: '2026-11-23T14:12:06.0000000+00:00'
+  changes:
+  - type: Fix
+    message: исправлен баг с бесплодными SCP-3199
+  - type: Fix
+    message: исправлен баг с невозможностью засунуть батарейку в шлем обскура
+  - type: Fix
+    message: исправлен баг с возможностью разговаривать немым SCP
+  - type: Fix
+    message: убран дубликат научного департамента в лобби
+  - type: Fix
+    message: исправлен баг с невозможностью распотрошить SCP-019-2
+  - type: Fix
+    message: исправлен баг с невозможностью приклеить SCP-133 к стене
+  - type: Fix
+    message: исправлен баг с невозможностью уничтожить камень
+  id: 583
+  url: https://github.com/makura-games/project-fire/pull/1222
+- author: Wardex
+  time: '2026-11-28T15:07:20.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Вырезаны картриджы КЗ и РобастЧата
+  - type: Tweak
+    message: 'Актуализированы карты: Compact, Standard, Modular, TransitHub, Scp106Backrooms, ChaosPlanet, ShuttleChaosPlanet'
+  - type: Fix
+    message: Исправлено зрение
+  - type: Fix
+    message: Теперь после выхода из 096 в агре все игроки не будут невидимыми
+  - type: Fix
+    message: Scp106 более не должен становиться невидимым
+  - type: Fix
+    message: Исправлены реагенты
+  id: 584
+  url: https://github.com/makura-games/project-fire/pull/1224
+- author: MrZero1984
+  time: '2026-11-29T12:40:10.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Бейсбольная бита теперь вновь имеет 15 структурного урона.
+  id: 585
+  url: https://github.com/makura-games/project-fire/pull/1226
+- author: timur
+  time: '2026-11-29T12:43:56.0000000+00:00'
+  changes:
+  - type: Fix
+    message: резисты противоударного шлема КО изменены с 95 колющих, 80 режущих и 80 ушибов на 5 колющих, 20 режущих и 20 ушибов
+  - type: Fix
+    message: убран робастчат, корпоративный закон и новости станции из КПК
+  - type: Fix
+    message: урон боевого режима SCP-173 изменен на 10 ушибов
+  id: 586
+  url: https://github.com/makura-games/project-fire/pull/1227
+- author: timur
+  time: '2026-12-05T16:06:28.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен SCP-007
+  - type: Add
+    message: Добавлен SCP-208
+  - type: Add
+    message: Добавлен SCP-492
+  - type: Add
+    message: Добавлен SCP-527
+  - type: Add
+    message: Добавлен SCP-2020
+  - type: Add
+    message: Добавлен SCP-4449
+  id: 587
+  url: https://github.com/makura-games/project-fire/pull/1064
+  media:
+  - url: https://github.com/user-attachments/assets/6c6c0e43-dd4e-4e8b-a7d1-013a128d8a45
+    description: Скриншот-20260817-154640
+- author: timur
+  time: '2026-12-05T13:25:48.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена генерация SCP-432
+  id: 588
+  url: https://github.com/makura-games/project-fire/pull/1229
+  media:
+  - url: https://github.com/user-attachments/assets/4c837661-6e1c-4c2b-817e-a68b40db8919
+    description: Скриншот-20261130-195504
+  - url: https://github.com/user-attachments/assets/af3e44c7-9dfa-4668-b082-04a16ce96676
+    description: Скриншот-20261130-195528
+- author: timur
+  time: '2026-12-03T11:09:15.0000000+00:00'
+  changes:
+  - type: Remove
+    message: Роль амнестезиолога выведена из перечня профессий
+  id: 589
+  url: https://github.com/makura-games/project-fire/pull/1230
+- author: timur
+  time: '2026-12-05T12:41:34.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлены две новые музыки для винтажного радио
+  - type: Add
+    message: добавлено офисное радио, которое играет музыку как в лифтах
+  id: 590
+  url: https://github.com/makura-games/project-fire/pull/1233
+  media:
+  - url: https://github.com/user-attachments/assets/eba5edcb-66a3-416a-831a-dbe4fc97ef59
+    description: Скриншот-20261205-130659
+- author: timur
+  time: '2026-12-05T12:40:42.0000000+00:00'
+  changes:
+  - type: Add
+    message: теперь на новый год SCP-173 и SCP-999 получают колпак Санты Клауса
+  - type: Tweak
+    message: теперь на секторе-02 зима
+  id: 591
+  url: https://github.com/makura-games/project-fire/pull/1234
+  media:
+  - url: https://github.com/user-attachments/assets/e503f6f8-51cf-4f17-ae7f-7cf16751efad
+    description: Скриншот-20261205-140509
+  - url: https://github.com/user-attachments/assets/e0603670-18e1-47e9-aee4-bb4ab34e0c8e
+    description: Скриншот-20261205-145949
+- author: timur
+  time: '2026-12-05T15:21:18.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлена декорация золотого зеркала и канделябра
+  - type: Tweak
+    message: теперь слуга SCP-3288 спавнится с валторной
+  - type: Tweak
+    message: SCP-3288-альфа теперь имеет спрайт с четырьмя сторонами
+  - type: Tweak
+    message: SCP-3288-альфа добавлен структурный урон в 80 единиц
+  - type: Tweak
+    message: SCP-3288-альфа теперь отталкивает ударом в 2 раза дальше
+  - type: Fix
+    message: исправлены баги с невозможностью сломать многие структуры
+  id: 592
+  url: https://github.com/makura-games/project-fire/pull/1235
+  media:
+  - url: https://github.com/user-attachments/assets/3d0277fc-ddd2-4917-87bf-90005f721072
+    description: Скриншот-20261205-175039
+- author: timur
+  time: '2026-12-05T15:19:41.0000000+00:00'
+  changes:
+  - type: Fix
+    message: из спрайта маски SCP-035 убраны две дырки
+  - type: Fix
+    message: куклы SCP-035 теперь не могут проходить сквозь шлюзы и гермозатворы
+  id: 593
+  url: https://github.com/makura-games/project-fire/pull/1236
+- author: timur
+  time: '2026-12-12T17:34:58.0000000+00:00'
+  changes:
+  - type: Add
+    message: теперь SCP-082 может поднимать и бросать людей
+  - type: Tweak
+    message: теперь агрессивные существа бьют человекоподобных SCP (007, 2020, 527)
+  - type: Tweak
+    message: теперь у эмоутов гуманоидных SCP есть звуки
+  - type: Fix
+    message: теперь яйца SCP-3199 не могут говорить
+  - type: Fix
+    message: теперь SCP-3199 не могут трогать кнопки консоли
+  - type: Fix
+    message: исправлены хитбоксы SCP-492 и SCP-4449
+  - type: Fix
+    message: исправлено отсутствие звуков эмоутов SCP-106 и SCP-2295
+  id: 594
+  url: https://github.com/makura-games/project-fire/pull/1237
+- author: timur
+  time: '2026-12-10T18:37:07.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: теперь детёныши SCP-3199 при смерти не могут выдать яйцо
+  - type: Tweak
+    message: теперь детёныши SCP-3199 при смерти дают меньше мяса
+  - type: Tweak
+    message: ХП всех стадий яиц SCP-3199 уменьшено на 100 единиц (с 300 на 200)
+  - type: Fix
+    message: SCP-999 теперь снова может есть и пить
+  id: 595
+  url: https://github.com/makura-games/project-fire/pull/1239
+- author: timur
+  time: '2026-12-10T18:36:10.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: респрайт боевого дробовика
+  id: 596
+  url: https://github.com/makura-games/project-fire/pull/1240
+- author: Wardex
+  time: '2026-12-12T18:23:17.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлен геймрул измерения 3008 (Scp3008BackRoom)
+  - type: Add
+    message: Добавлена возможность попасть в измерение Scp-3008 при прохождении через шлюз с шансом 0,1%
+  - type: Add
+    message: Добавлена возможность сбежать из измерения Scp-3008
+  id: 597
+  url: https://github.com/makura-games/project-fire/pull/1243
+- author: Wardex
+  time: '2026-12-12T18:28:19.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Актуализированы карты: Compact, Standard, Modular, Sector-02'
+  id: 598
+  url: https://github.com/makura-games/project-fire/pull/1246
+- author: timur
+  time: '2026-12-14T10:47:09.0000000+00:00'
+  changes:
+  - type: Add
+    message: неразумные SCP-019-2 теперь следуют за разумными SCP-019-2
+  - type: Fix
+    message: исправлено отображение документов в руках
+  - type: Fix
+    message: SCP-208 и SCP-492 выданы КПК
+  - type: Fix
+    message: исправлена смесь SCP-109
+  - type: Fix
+    message: исправлен интерфейс РСУ
+  id: 599
+  url: https://github.com/makura-games/project-fire/pull/1249
+- author: Wardex
+  time: '2026-12-14T10:46:54.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена рандомизация спавна предметных объектов SCP, каждый последующий раунд имеет свой шанс спавна
+  id: 600
+  url: https://github.com/makura-games/project-fire/pull/1251
+- author: Wardex
+  time: '2026-12-14T10:51:35.0000000+00:00'
+  changes:
+  - type: Fix
+    message: SCP-427 теперь работает правильно
+  - type: Fix
+    message: Прыбытие эвакуационного шаттла исправлено
+  id: 601
+  url: https://github.com/makura-games/project-fire/pull/1252

@@ -2,7 +2,7 @@
   id: Scp012
   parent: BaseItemScp
   suffix: SCP-012
-  name: ???
+  name: musical manuscript
   description: A musical manuscript titled “On Mount Golgotha.” It appears to be unfinished.
   components:
   - type: Sprite

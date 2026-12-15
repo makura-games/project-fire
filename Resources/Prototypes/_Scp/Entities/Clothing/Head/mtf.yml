@@ -7,6 +7,9 @@
   components:
   - type: Sprite
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf.rsi
+    layers:
+    - state: icon
+      map: [ "unfoldedLayer" ]
   - type: Clothing
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf.rsi
 
@@ -95,7 +98,7 @@
   - type: FoldableClothing
     foldedEquippedPrefix: up
     foldedHeldPrefix: up
-  # TODO 
+  # TODO
   # Убрать костыль и добавить функционал ПНВ.
 
 - type: entity
@@ -133,6 +136,9 @@
   components:
   - type: Sprite
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf_heavy.rsi
+    layers:
+    - state: icon
+      map: [ "unfoldedLayer" ]
   - type: Clothing
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf_heavy.rsi
   - type: Tag
@@ -140,7 +146,7 @@
     - FullCovered
 
 - type: entity
-  parent: ClothingHeadHelmetBasic
+  parent: ClothingHeadHelmetMerc
   id: ClothingHelmetMtfMilitary
   name: military helmet
   description: A combat model of a tactical helmet. They are supplied specifically for private military companies.

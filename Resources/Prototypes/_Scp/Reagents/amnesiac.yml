@@ -42,6 +42,10 @@
         - !type:ScpCondition
           inverted: true
   metabolisms:
+    Digestion:
+      metabolismRate: 5
+      metabolites:
+        AmnesiacA: 1
     Bloodstream:
       effects:
       - !type:PopupMessage
@@ -85,6 +89,10 @@
   color: "#383e28"
   physicalDesc: reagent-physical-desc-viscous
   metabolisms:
+    Digestion:
+      metabolismRate: 5
+      metabolites:
+        AmnesiacB: 1
     Bloodstream:
       effects:
       - !type:PopupMessage
@@ -128,6 +136,10 @@
   color: "#383e28"
   physicalDesc: reagent-physical-desc-viscous
   metabolisms:
+    Digestion:
+      metabolismRate: 5
+      metabolites:
+        AmnesiacC: 1
     Bloodstream:
       effects:
       - !type:PopupMessage
@@ -191,6 +203,10 @@
   color: "#383e28"
   physicalDesc: reagent-physical-desc-viscous
   metabolisms:
+    Digestion:
+      metabolismRate: 5
+      metabolites:
+        AmnesiacD: 1
     Bloodstream:
       effects:
       - !type:PopupMessage
@@ -254,6 +270,10 @@
   color: "#383e28"
   physicalDesc: reagent-physical-desc-exotic-smelling
   metabolisms:
+    Digestion:
+      metabolismRate: 5
+      metabolites:
+        RawAmnesiac: 1
     Bloodstream:
       effects:
       - !type:ModifyStatusEffect

@@ -1,0 +1,12 @@
+﻿- type: soundCollection
+  id: VintageRadio
+  files:
+  - /Audio/_Scp/Effects/VintageRadio/vintage_song.ogg
+  - /Audio/_Scp/Effects/VintageRadio/the_house_is_haunted.ogg
+  - /Audio/_Scp/Effects/VintageRadio/one_dozen_roses.ogg
+
+- type: soundCollection
+  id: OfficeRadio
+  files:
+  - /Audio/_Scp/Effects/OfficeRadio/elevator.ogg
+  - /Audio/_Scp/Effects/OfficeRadio/channel_3.ogg

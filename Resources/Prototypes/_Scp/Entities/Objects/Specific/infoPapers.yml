@@ -21,7 +21,6 @@
     backgroundPatchMargin: 16.0, 16.0, 16.0, 16.0
     contentMargin: 16.0, 16.0, 16.0, 16.0
 
-
 - type: entity
   parent: [BasePaper, BaseImportantItemContraband]
   id: UnreadableDocument
@@ -32,7 +31,8 @@
     - state: secret_documents
   - type: StealTarget
     stealGroup: ScpInfoPapers
-
+  - type: Item
+    sprite: Objects/Misc/bureaucracy.rsi
 
 - type: entity
   parent: [UnreadableDocument, PaperScpLogo]
@@ -40,6 +40,8 @@
   id: BaseDocumentInfo
   categories: [ HideSpawnMenu ]
   components:
+  - type: Item
+    sprite: Objects/Misc/bureaucracy.rsi
   - type: Sprite
     sprite: _Scp/Objects/Misc/bureaucracy.rsi
     layers:

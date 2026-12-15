@@ -5,6 +5,7 @@
   description: A small metal trash bin. Designed to dispose of waste.
   suffix: Decorative
   components:
+  - type: Injurable
   - type: Sprite
     drawdepth: SmallObjects
     noRot: true

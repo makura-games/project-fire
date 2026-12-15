@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: Scp939
   suffix: SCP-939
   parent:
@@ -23,6 +23,8 @@
   - type: Scp
     class: Keter
   - type: Scp939
+  - type: Injurable
+    damageContainer: StructuralBiological
   - type: MeleeWeapon
     altDisarm: false
     soundHit:
@@ -66,7 +68,9 @@
   - type: Buckle
   - type: FlashImmunity
     enabled: false # переопределение родитесколько иммунитета
-  - type: MutedStatusEffect
+  - type: PermanentStatusEffects
+    statusEffects:
+    - TraitStatusEffectMuted
   - type: Strippable
   - type: Stripping
   - type: ScpPossibilities

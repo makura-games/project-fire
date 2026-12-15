@@ -10,11 +10,9 @@
     state: paper
   - type: Sticky
     whitelist:
-      tags:
-      - Wall
-      - Window
       components:
       - Airlock
+      - Wall
     stickDelay: 2
     canUnstick: false
     stickPopupStart: stick-popup-start-scp133
@@ -26,7 +24,7 @@
 
 - type: entity
   parent: BaseStorageItem
-  id: PaperContainerScp133
+  id: Scp133
   name: container
   description: Container.
   suffix: SCP-133

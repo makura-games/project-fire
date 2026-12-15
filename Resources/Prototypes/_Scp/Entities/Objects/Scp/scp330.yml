@@ -1,4 +1,4 @@
-﻿# Сама конфета
+# Сама конфета
 - type: entity
   parent: FoodInjectableBase
   id: BaseScp330Candy
@@ -11,13 +11,12 @@
     sprite: _Scp/Objects/Scp/scp-330.rsi
     state: candy_blue
   - type: Scp330Candy
-  - type: SolutionContainerManager
-    solutions:
-      food:
-        maxVol: 10
-        reagents:
-        - ReagentId: Scp330Nothing
-          Quantity: 10
+  - type: Solution
+    solution:
+      maxVol: 10
+      reagents:
+      - ReagentId: Scp330Nothing
+        Quantity: 10
   - type: Scp
     class: Safe
   - type: Tag
@@ -66,7 +65,7 @@
 
 # Миска SCP-330
 - type: entity
-  id: Scp330Bowl
+  id: Scp330
   parent:
   - BaseItemScp
   name: candy bowl

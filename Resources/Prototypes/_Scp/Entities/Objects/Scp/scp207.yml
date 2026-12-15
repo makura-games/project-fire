@@ -1,16 +1,16 @@
-﻿- type: entity
+- type: entity
   parent:
   - BaseItemScp
   - DrinkColaBottleFull
-  id: Scp207Bottle
+  id: Scp207
   suffix: SCP-207
   components:
-  - type: SolutionContainerManager
-    solutions:
-      drink:
-        reagents:
-        - ReagentId: Scp207Reagent
-          Quantity: 100
+  - type: Solution
+    solution:
+      maxVol: 120
+      reagents:
+      - ReagentId: Scp207Reagent
+        Quantity: 120
   - type: Scp
     class: Safe
   - type: Item
