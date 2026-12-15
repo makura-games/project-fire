@@ -325,11 +325,49 @@
     preferredSpawnTypes: [ Job ]
 
 - type: entity
+  name: ScpItemScpRandomMark
+  id: ScpItemScpRandomMark
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _Scp/Objects/Scp/scp-005.rsi
+      state: icon
+  - type: ScpItemScpRandomMark
+    scpProtoIds:
+    - Scp2908
+    - Scp2398
+    - Scp2022
+    - Scp714
+    - Scp500
+    - Scp427
+    - Scp330
+    - Scp207
+    - Scp133
+    - Scp127
+    - Scp124
+    - Scp005
+
+- type: entity
+  name: ScpItemScpRandomPosterMark
+  id: ScpItemScpRandomPosterMark
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _Scp/Structures/Wallmounts/scp-posters.rsi
+      state: scp005
+      scale: 0.5, 0.5
+  - type: ScpItemScpRandomPosterMark
+
+- type: entity
   id: ScpDoorMark
   parent: MarkerBase
   components:
   - type: Sprite
     layers:
-    - sprite: _Scp/Markers/ScpDoorMark.rsi
+    - sprite: _Scp/Markers/ScpDoorMark.rsiExpand commentComment on line R333Resolved
       state: ScpContainmentBreach
   - type: ScpDoorMark

@@ -1,5 +1,6 @@
 - type: entity
   id: DiseaseDiagnoser
+  categories: [ HideSpawnMenu ] # Fire edit
   parent: [ BaseMachinePowered, SmallConstructibleMachine, BaseSmallConstructibleMachineDestructible ]
   name: Disease Diagnoser Delta Extreme
   description: A machine that analyzes disease samples.

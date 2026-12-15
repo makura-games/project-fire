@@ -13,8 +13,35 @@
         messages: ["reagent-effect-scp500"]
         probability: 1
         type: Local
-      - !type:Rejuvenate
+      - !type:HealthChange
         conditions:
         - !type:ReagentCondition
           reagent: Scp500Reagent
           min: 1
+        damage:
+          types:
+            Blunt: -999
+            Slash: -999
+            Mangleness: -999
+            Radiation: -999
+            Cellular: -999
+            Poison: -999
+            Piercing: -999
+            Heat: -999
+            Cold: -999
+            Asphyxiation: -999
+            Bloodloss: -999
+            Shock: -999
+            Caustic: -999
+      - !type:ModifyBleed
+        conditions:
+        - !type:ReagentCondition
+          reagent: Scp500Reagent
+          min: 1
+        amount: -100
+      - !type:ModifyBloodLevel
+        conditions:
+        - !type:ReagentCondition
+          reagent: Scp500Reagent
+          min: 1
+        amount: 100

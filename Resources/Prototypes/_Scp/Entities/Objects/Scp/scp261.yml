@@ -88,7 +88,7 @@
   - type: RandomSpawner
     rarePrototypes:
     - Scp330CandyRed
-    - Scp207Bottle
+    - Scp207
     - DrinkChangelingStingCan
     - FoodMeatAnomaly
     - FoodExtradimensionalOrange

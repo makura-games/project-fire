@@ -52,6 +52,21 @@
     Shock: 0.0
 
 - type: damageModifierSet
+  id: SCP-492
+  coefficients:
+    Blunt: 0.9
+    Slash: 1.0
+    Piercing: 1.1
+    Cold: 0.0
+    Caustic: 0.0
+    Heat: 1.5
+    Poison: 0.0
+    Cellular: 0.0
+    Radiation: 0.0
+    Mangleness: 0.0
+    Shock: 0.0
+
+- type: damageModifierSet
   id: SCP-059
   coefficients:
     Blunt: 1.3

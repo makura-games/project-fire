@@ -17,7 +17,7 @@
     size: Normal
   - type: ClothingAddComponents
     components:
-    - type: SolutionRegeneration
+    - type: Scp427ActiveClothing
       solution: bloodstream
       generated:
         reagents:

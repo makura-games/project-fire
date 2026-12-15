@@ -65,7 +65,7 @@
 
 # Миска SCP-330
 - type: entity
-  id: Scp330Bowl
+  id: Scp330
   parent:
   - BaseItemScp
   name: candy bowl
@@ -120,16 +120,3 @@
     - id: Scp330CandyGreen
     - id: Scp330CandyYellow
     - id: Scp330CandyPink
-
-- type: entity
-  parent: Solution
-  id: SolutionScpScpEntitiesObjectsScpScp33014Food
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: food
-    solution:
-      maxVol: 10
-      reagents:
-      - ReagentId: Scp330Nothing
-        Quantity: 10
