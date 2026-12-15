@@ -368,6 +368,6 @@
   components:
   - type: Sprite
     layers:
-    - sprite: _Scp/Markers/ScpDoorMark.rsiExpand commentComment on line R333Resolved
+    - sprite: _Scp/Markers/ScpDoorMark.rsi
       state: ScpContainmentBreach
   - type: ScpDoorMark
