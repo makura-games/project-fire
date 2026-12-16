@@ -7,4 +7,4 @@
     Keter: { min: 20, max: 200 }
     Thaumiel: { min: 20, max: 200 }
     ScpChaosRaid: { min: 25, max: 200 }
-    ScpChaosSpy: { min: 25, max: 200 }
+    # ScpChaosSpy: { min: 25, max: 200 }
