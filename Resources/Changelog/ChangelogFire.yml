@@ -6597,3 +6597,20 @@
   media:
   - url: https://github.com/user-attachments/assets/355aec23-4b1c-44d0-ac94-7df0443db990
     description: image
+- author: timur
+  time: '2026-12-16T17:34:15.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: теперь SCP-049 может поднимать на руки других существ
+  - type: Tweak
+    message: теперь SCP-049 можно заковать в наручники
+  - type: Tweak
+    message: теперь SCP-049 имеет колесо эмоций
+  - type: Tweak
+    message: теперь речь SCP-049 прерывается при получении урона
+  - type: Fix
+    message: исправлена масса разумных гуманоидных SCP
+  - type: Fix
+    message: исправлен поворот спрайта SCP-049 в крите
+  id: 606
+  url: https://github.com/makura-games/project-fire/pull/1259
