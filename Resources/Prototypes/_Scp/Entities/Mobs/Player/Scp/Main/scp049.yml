@@ -21,6 +21,11 @@
     layers:
     - state: SCP-049
       map: [ "enum.DamageStateVisualLayers.Base" ]
+    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      color: "#ffffff"
+      visible: false
   - type: DamageStateVisuals
     states:
       Alive:
@@ -32,11 +37,30 @@
   - type: Scp
     class: Euclid
   - type: Scp049
+  - type: CanFall
+  - type: StatusEffects
+    allowed:
+    - Electrocution
+    - RatvarianLanguage
+    - PressureImmunity
+    - Muted
+    - TemporaryBlindness
+    - Pacified
+    - Flashed
+    - RadiationProtection
+    - Adrenaline
+    - LoveEffect
+    - Flip
+  - type: Climbing
+  - type: DamageForceSay
+  - type: Crawler
   - type: ScpRestriction
     canBeDisarmed: true
-    canStandingState: true
+    canBePulled: true
     canPull: true
+    canStandingState: true
     canMobCollide: true
+    canCarry: true
   - type: ScpShow049Hud
   - type: ScpPossibilities
     canEjectPilotFromVehicle: false
@@ -109,3 +133,28 @@
   - type: RotationVisuals
     defaultRotation: 0
     horizontalRotation: 90
+  - type: Paws
+    screamInterval: 3
+    thresholdDamage: 5
+    coughInterval: 5
+    emotesTakeDamage:
+    - Pain
+  - type: Cuffable
+  - type: Emoting
+  - type: Carrier
+  - type: BodyEmotes
+    soundsId: GeneralBodyEmotes
+  - type: Vocal
+#    emoteSounds: MaleHuman не подходит для него
+  - type: Fixtures
+    fixtures: # TODO: This needs a second fixture just for mob collisions.
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 185
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
