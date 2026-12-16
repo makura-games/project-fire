@@ -279,3 +279,4 @@
     cooldown: 3
     angle: -90
     radians: 0.75
+  - type: Injurable

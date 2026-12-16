@@ -23,7 +23,7 @@ public abstract partial class SharedScp096System
 
     private void InitializeFace()
     {
-        SubscribeLocalEvent<Scp096FaceComponent, DamageChangedEvent>(OnFaceDamageChanged);
+        SubscribeLocalEvent<Scp096FaceComponent, DamageDealtEvent>(OnFaceDamageChanged);
         SubscribeLocalEvent<Scp096FaceComponent, MobStateChangedEvent>(OnFaceMobStateChanged);
         SubscribeLocalEvent<Scp096FaceComponent, AccessibleOverrideEvent>(OnFaceAccessible);
         SubscribeLocalEvent<Scp096FaceComponent, InRangeOverrideEvent>(OnFaceInRange);
@@ -37,7 +37,7 @@ public abstract partial class SharedScp096System
     /// <summary>
     /// Метод, обрабатывающий полное исцеление лица для перехода в стандартное состояние.
     /// </summary>
-    private void OnFaceDamageChanged(Entity<Scp096FaceComponent> ent, ref DamageChangedEvent args)
+    private void OnFaceDamageChanged(Entity<Scp096FaceComponent> ent, ref DamageDealtEvent args)
     {
         if (TryGetScp096FromFace(ent, out var owner))
             ActualizeAlert(owner.Value);
