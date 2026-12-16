@@ -45,7 +45,8 @@ public sealed partial class Scp939Component : Component
             { "Asphyxiation", -20f },
             { "Poison", -20f },
             { "Radiation", -20f },
-            { "Cellular", -20f}
+            { "Cellular", -20f},
+            { "Structural", -20f } // Почему-то он собирает структуральный урон, когда в него стреляют...
         }
     };
 
