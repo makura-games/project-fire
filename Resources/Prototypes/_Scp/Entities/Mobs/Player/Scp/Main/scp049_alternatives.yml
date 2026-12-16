@@ -8,6 +8,11 @@
     layers:
     - state: icon
       map: [ "enum.DamageStateVisualLayers.Base" ]
+    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      color: "#ffffff"
+      visible: false
   - type: DamageStateVisuals
     states:
       Alive:
@@ -26,6 +31,11 @@
     layers:
     - state: icon
       map: [ "enum.DamageStateVisualLayers.Base" ]
+    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      color: "#ffffff"
+      visible: false
   - type: DamageStateVisuals
     states:
       Alive:
@@ -44,6 +54,11 @@
     layers:
     - state: icon
       map: [ "enum.DamageStateVisualLayers.Base" ]
+    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
+      sprite: Objects/Misc/handcuffs.rsi
+      state: body-overlay-2
+      color: "#ffffff"
+      visible: false
   - type: DamageStateVisuals
     states:
       Alive:
