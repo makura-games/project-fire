@@ -6,11 +6,15 @@ namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 [RegisterComponent]
 public sealed partial class ScpContainmentBreachRuleComponent : Component
 {
-    [DataField, ViewVariables(VVAccess.ReadWrite)]
-    public TimeSpan Time = TimeSpan.FromSeconds(60 * 20);
+    [DataField]
+    public TimeSpan DelayTime = TimeSpan.FromSeconds(60 * 20);
 
-    [ViewVariables(VVAccess.ReadWrite)]
-    public bool Breach = false;
+    [DataField]
+    public SoundSpecifier ToggleSound = new SoundPathSpecifier("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg");
 
+    [ViewVariables]
+    public bool IsBreached = false;
+
+    [ViewVariables]
     public TimeSpan  TriggerTime;
 }

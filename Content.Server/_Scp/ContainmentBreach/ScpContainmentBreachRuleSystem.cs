@@ -1,3 +1,6 @@
+using Content.Server.Power.Components;
+using Content.Server.Power.EntitySystems;
+using Content.Server.GameTicking.Rules;
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.AlertLevel;
@@ -8,19 +11,13 @@ using Content.Shared.Tools.Systems;
 using Content.Shared.Tools.Components;
 using Content.Shared.Power.Components;
 using Content.Shared.GameTicking.Components;
-
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
+using Content.Shared._Scp.Mobs.Components;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Audio;
 using Robust.Shared.Player;
 using Robust.Shared.Timing;
 using Robust.Shared.IoC;
-
-using Content.Server.Power.Components;
-using Content.Server.Power.EntitySystems;
-using Content.Server.GameTicking.Rules;
-
-using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
-using Content.Shared._Scp.Mobs.Components;
 
 namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
@@ -40,21 +37,21 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     protected override void Started(EntityUid uid, ScpContainmentBreachRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {
         base.Started(uid, component, gameRule, args);
-        component.TriggerTime = _timing.CurTime + component.Time;
+        component.TriggerTime = _timing.CurTime + component.DelayTime;
     }
 
     protected override void ActiveTick(EntityUid uuid, ScpContainmentBreachRuleComponent component, GameRuleComponent gameRule, float frameTime)
     {
         base.ActiveTick(uuid, component, gameRule, frameTime);
 
-        if (!component.Breach && _timing.CurTime > component.TriggerTime)
+        if (!component.IsBreached && _timing.CurTime > component.TriggerTime)
         {
-            ContainmentBreach();
-            component.Breach = true;
+            ContainmentBreach(component);
+            component.IsBreached = true;
             return;
         }
 
-        if (component.Breach)
+        if (component.IsBreached)
         {
             var apc = EntityQueryEnumerator<ApcComponent>();
             while (apc.MoveNext(out var uid, out var comp1))
@@ -67,9 +64,9 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
         }
     }
 
-    private void ContainmentBreach()
+    private void ContainmentBreach(ScpContainmentBreachRuleComponent component)
     {
-        _audio.PlayGlobal("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg", Filter.Broadcast(), recordReplay: true);
+        _audio.PlayGlobal(component.ToggleSound, Filter.Broadcast(), recordReplay: true);
 
         var markers = EntityQueryEnumerator<ScpDoorMarkComponent>();
         while (markers.MoveNext(out var uid, out _))
@@ -89,8 +86,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                 if(TryComp<DoorBoltComponent>(door.Owner, out var bolt) && bolt.BoltsDown)
                     _door.SetBoltsDown((door.Owner, bolt), false);
                 
-                door.Comp.Partial = false;
-                _door.SetState(door.Owner, DoorState.Opening, door.Comp);
+                _door.TryOpen(door.Owner, door.Comp);
 
                 if (TryComp<DoorBoltComponent>(door.Owner, out bolt))
                     _door.SetBoltsDown((door.Owner, bolt), true);
