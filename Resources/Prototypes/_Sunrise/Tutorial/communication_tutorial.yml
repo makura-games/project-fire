@@ -377,6 +377,13 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: TelecomExempt
+  # Fire edit start
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyEngineeringTechnicalService
+      - EncryptionKeyCommon
+  # Fire edit end
 
 - type: entity
   parent: MessengerServer
