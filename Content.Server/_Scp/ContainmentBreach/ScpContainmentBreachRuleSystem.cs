@@ -24,7 +24,7 @@ namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
 public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpContainmentBreachRuleComponent>
 {
     [Dependency] private SharedTransformSystem _transform = default!;
-    [Dependency] private EntityLookupSystem _entitylookup = default!;
+    [Dependency] private EntityLookupSystem _entityLookup = default!;
     [Dependency] private AlertLevelSystem _alertLevel = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private ApcSystem _apc = default!;

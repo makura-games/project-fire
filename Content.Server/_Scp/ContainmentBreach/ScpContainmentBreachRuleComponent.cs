@@ -1,5 +1,6 @@
 using Robust.Shared.GameObjects;
 using Robust.Shared.Timing;
+using Robust.Shared.Audio;
 
 namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 
