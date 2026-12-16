@@ -58,6 +58,9 @@
             max: 1
       - !type:DoActsBehavior
         acts: ["Destruction"]
+  - type: Damageable
+  - type: TTS
+    voice: 314Zabolotniy
 
 - type: entity
   id: ScpOfficeRadio

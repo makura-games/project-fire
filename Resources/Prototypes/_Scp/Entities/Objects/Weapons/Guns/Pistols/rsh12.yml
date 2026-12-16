@@ -41,6 +41,7 @@
     whitelist:
       tags:
       - CartridgeRifleHeavy127MMM
+      - SpeedLoader127
     proto: CartridgeRifleHeavy127mm
     capacity: 5
     chambers: [ True, True, True, True, True ]

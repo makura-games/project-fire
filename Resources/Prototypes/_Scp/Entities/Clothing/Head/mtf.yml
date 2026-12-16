@@ -76,7 +76,7 @@
       - type: NightVision
 
 - type: entity
-  parent: [ClothingHeadHelmetBasic, BaseFoldable]
+  parent: [ClothingHeadHelmetBasic, BaseFoldable, BaseNightVisionDevice, PowerCellSlotSmallItem, ClothingEyesGlassesSunglasses]
   id: ClothingHelmetMtfTacticalNVG
   name: tactical helmet with nvg
   description: A reinforced protective headgear set. Its design provides resistance against ballistic and other damaging factors. NVG included.
@@ -98,6 +98,39 @@
   - type: FoldableClothing
     foldedEquippedPrefix: up
     foldedHeldPrefix: up
+  - type: ItemToggle
+    predictable: false
+    onUse: false
+    canActivateInhand: false
+    soundActivate:
+      path: /Audio/_Sunrise/Items/Goggles/activate.ogg
+    soundDeactivate:
+      path: /Audio/_Sunrise/Items/Goggles/deactivate.ogg
+    soundFailToActivate:
+      path: /Audio/Machines/button.ogg
+  - type: PowerCellSlot
+    cellSlotId: cell_slot
+  - type: ContainerContainer
+    containers:
+      cell_slot: !type:ContainerSlot
+  - type: ItemSlots
+    slots:
+      cell_slot:
+        name: power-cell-slot-component-slot-name-default
+        startingItem: PowerCellSmall
+  - type: ToggleCellDraw
+  - type: PowerCellDraw
+    drawRate: 3.5
+    useCharge: 20
+  - type: ComponentToggler
+    parent: true
+    components:
+      - type: NightVision
+  - type: ClothingAddComponents
+    components:
+    - type: Scp035MindProtection
+    - type: Scp012Protection
+    - type: Scp247Protection
   # TODO
   # Убрать костыль и добавить функционал ПНВ.
 

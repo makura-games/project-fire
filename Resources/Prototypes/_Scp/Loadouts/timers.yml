@@ -189,3 +189,26 @@
       !type:RoleTimeRequirement
       role: JobScientificServiceDirector
       time: 72000 # 20 hrs
+
+- type: loadoutEffectGroup
+  id: ScpHeroClothingTimer
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:DepartmentTimeRequirement
+      department: HeavyContainmentSecurityService
+      time: 720000 # 200 часов
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:DepartmentTimeRequirement
+      department: ExternalAdministrativeZoneSecurityService
+      time: 720000 # 200 часов
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:DepartmentTimeRequirement
+      department: ScientificService
+      time: 270000 # 75 часов
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:OverallPlaytimeRequirement
+      time: 1800000 # 500 часов

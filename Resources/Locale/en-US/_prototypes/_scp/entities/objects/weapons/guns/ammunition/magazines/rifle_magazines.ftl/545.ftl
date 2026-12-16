@@ -1,0 +1,13 @@
+ent-BaseMagazine545 = magazine (5,45)
+    .desc = It uses 5,45x39mm cartridges.
+ent-Magazine545big = drum magazine (5.45)
+    .desc = A drum magazine holding 95 rounds of 5,45x39 caliber.
+ent-Magazine545FMJ = magazine (5,45 FMJ)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545AP = magazine (5,45 AP)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545Incendiary = magazine (5,45 Incendiary)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545Empty = magazine (5,45 any)
+    .desc = { ent-BaseMagazine545.desc }
+    .suffix = Empty
