@@ -28,7 +28,6 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
     [Dependency] private AlertLevelSystem _alertLevel = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private ApcSystem _apc = default!;
-    [Dependency] private BatterySystem _battery = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedDoorSystem _door = default!;
     [Dependency] private AccessReaderSystem _accessReader = default!;
@@ -50,24 +49,10 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
             component.IsBreached = true;
             return;
         }
-
-        if (component.IsBreached)
-        {
-            var apc = EntityQueryEnumerator<ApcComponent>();
-            while (apc.MoveNext(out var uid, out var comp1))
-                if (comp1.MainBreakerEnabled)
-                    _apc.ApcToggleBreaker(uid, comp1);
-
-            var smes = EntityQueryEnumerator<PowerNetworkBatteryComponent, BatteryComponent>();
-            while (smes.MoveNext(out var uid, out _, out var comp2))
-                _battery.SetCharge((uid, comp2), 0f);
-        }
     }
 
     private void ContainmentBreach(ScpContainmentBreachRuleComponent component)
     {
-        _audio.PlayGlobal(component.ToggleSound, Filter.Broadcast(), recordReplay: true);
-
         var markers = EntityQueryEnumerator<ScpDoorMarkComponent>();
         while (markers.MoveNext(out var uid, out _))
         {
@@ -94,6 +79,16 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
                    power.NeedsPower = true;
             }
         }
+
+        var apc = EntityQueryEnumerator<ApcComponent>();
+            while (apc.MoveNext(out var uid, out var comp1))
+                if (comp1.MainBreakerEnabled)
+                {
+                    comp1.MainBreakerEnabled = false;
+                    _apc.UpdateUIState(uid, comp1);
+                }
+
+        _audio.PlayGlobal(component.ToggleSound, Filter.Broadcast(), recordReplay: true);
 
         var stationQuery = EntityQueryEnumerator<StationDataComponent>();
         while (stationQuery.MoveNext(out var uid, out _))

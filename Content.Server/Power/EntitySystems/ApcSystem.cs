@@ -1,3 +1,6 @@
+// Fire edit start
+using System.Linq;
+// Fire edit end
 using Content.Server.Popups;
 using Content.Server.Power.Components;
 using Content.Server.Power.Pow3r;
@@ -162,6 +165,19 @@ public sealed partial class ApcSystem : EntitySystem
             ApcToggleBreaker(ent, ent.Comp);
         }
     }
+
+    // Fire edit start
+    [SubscribeLocalEvent]
+    private void OnCheckBlackOut(EntityUid uid, ApcComponent component, ComponentStartup args)
+    {
+        var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
+        if (rule != null && rule.IsBreached)
+        {
+            component.MainBreakerEnabled = false;
+            UpdateUIState(uid, component);
+        }
+    }
+    // Fire edit end
     #endregion Event Handlers
 
     #region Public API
@@ -179,6 +195,10 @@ public sealed partial class ApcSystem : EntitySystem
 
         // Fire edit start
         if (HasComp<MalfunctionApcComponent>(uid))
+            return;
+        
+        var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
+        if (rule != null && rule.IsBreached)
             return;
         // Fire edit end
 
