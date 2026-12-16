@@ -107,8 +107,10 @@
     damage:
       types:
         Heat: 0
-  - type: StaminaDamageOnCollide
-    damage: 33
+# Fire edit start
+#  - type: StaminaDamageOnCollide
+#    damage: 33
+# Fire edit end
   - type: HitscanCrawlerTargetEffects
     knockdownDuration: 0.5s
   - type: HitscanBasicRaycast
@@ -152,8 +154,10 @@
     knockdownDuration: 3
   - type: HitscanReflect
     reflectiveType: None
-  - type: StaminaDamageOnCollide
-    damage: 40
+# Fire edit start
+#  - type: StaminaDamageOnCollide
+#    damage: 40
+# Fire edit end
   - type: HitscanBasicVisuals
     bullet:
       sprite:
