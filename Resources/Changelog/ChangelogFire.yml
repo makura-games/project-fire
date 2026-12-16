@@ -6554,3 +6554,19 @@
     message: Прыбытие эвакуационного шаттла исправлено
   id: 601
   url: https://github.com/makura-games/project-fire/pull/1252
+- author: Wardex, John Desolator
+  time: '2026-12-15T20:04:12.0000000+00:00'
+  changes:
+  - type: Add
+    message: Сделана полноценная система амнезиаков с информационными окнами о применяемых эффектах
+  id: 602
+  url: https://github.com/makura-games/project-fire/pull/1256
+- author: Wardex
+  time: '2026-12-15T20:04:39.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Предметные объекты в ЛЗС и ТЗС теперь имеют свой собственный шанс спавна
+  - type: Tweak
+    message: Scp330 теперь имеет свой шанс спавна
+  id: 603
+  url: https://github.com/makura-games/project-fire/pull/1257
