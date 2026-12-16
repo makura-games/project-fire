@@ -1,8 +1,11 @@
 ﻿- type: entity
   id: Scp999
   suffix: SCP-999
-  parent: BaseScpFriendly
+  parent: 
+  - BaseScpFriendly
+  - AppearanceScp999
   components:
+  - type: Body
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900

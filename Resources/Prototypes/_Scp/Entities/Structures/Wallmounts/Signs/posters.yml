@@ -629,7 +629,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP005
+  id: PosterScp005
   name: SCP-005 poster
   description: Information poster for SCP-005.
   components:
@@ -638,7 +638,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP007
+  id: PosterScp007
   name: SCP-007 poster
   description: Information poster for SCP-007.
   components:
@@ -674,7 +674,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP035
+  id: PosterScp035
   name: SCP-035 poster
   description: Information poster for SCP-035.
   components:
@@ -683,7 +683,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP049
+  id: PosterScp049
   name: SCP-049 poster
   description: Information poster for SCP-049.
   components:
@@ -692,7 +692,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP059
+  id: PosterScp059
   name: SCP-059 poster
   description: Information poster for SCP-059.
   components:
@@ -701,7 +701,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP082
+  id: PosterScp082
   name: SCP-082 poster
   description: Information poster for SCP-082.
   components:
@@ -710,7 +710,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP096
+  id: PosterScp096
   name: SCP-096 poster
   description: Information poster for SCP-096.
   components:
@@ -719,7 +719,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP101
+  id: PosterScp101
   name: SCP-101 poster
   description: Information poster for SCP-101.
   components:
@@ -728,7 +728,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP106
+  id: PosterScp106
   name: SCP-106 poster
   description: Information poster for SCP-106.
   components:
@@ -737,7 +737,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP109
+  id: PosterScp109
   name: SCP-109 poster
   description: Information poster for SCP-109.
   components:
@@ -746,7 +746,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP124
+  id: PosterScp124
   name: SCP-124 poster
   description: Information poster for SCP-124.
   components:
@@ -755,7 +755,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP127
+  id: PosterScp127
   name: SCP-127 poster
   description: Information poster for SCP-127.
   components:
@@ -764,7 +764,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP131
+  id: PosterScp131
   name: SCP-131 poster
   description: Information poster for SCP-131.
   components:
@@ -773,7 +773,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP173
+  id: PosterScp173
   name: SCP-173 poster
   description: Information poster for SCP-173.
   components:
@@ -800,7 +800,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP247
+  id: PosterScp247
   name: SCP-247 poster
   description: Information poster for SCP-247.
   components:
@@ -809,7 +809,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP268
+  id: PosterScp268
   name: SCP-268 poster
   description: Information poster for SCP-268.
   components:
@@ -827,7 +827,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP427
+  id: PosterScp427
   name: SCP-427 poster
   description: Information poster for SCP-427.
   components:
@@ -836,7 +836,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP457
+  id: PosterScp457
   name: SCP-457 poster
   description: Information poster for SCP-457.
   components:
@@ -845,7 +845,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP492
+  id: PosterScp492
   name: SCP-492 poster
   description: Information poster for SCP-492.
   components:
@@ -854,7 +854,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP500
+  id: PosterScp500
   name: SCP-500 poster
   description: Information poster for SCP-500.
   components:
@@ -863,7 +863,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP527
+  id: PosterScp527
   name: SCP-527 poster
   description: Information poster for SCP-527.
   components:
@@ -872,7 +872,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP969
+  id: PosterScp969
   name: SCP-969 poster
   description: Information poster for SCP-969.
   components:
@@ -881,7 +881,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP714
+  id: PosterScp714
   name: SCP-714 poster
   description: Information poster for SCP-714.
   components:
@@ -890,7 +890,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP999
+  id: PosterScp999
   name: SCP-999 poster
   description: Information poster for SCP-999.
   components:
@@ -899,7 +899,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP939
+  id: PosterScp939
   name: SCP-939 poster
   description: Information poster for SCP-939.
   components:
@@ -908,7 +908,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP612
+  id: PosterScp612
   name: SCP-612 poster
   description: Information poster for SCP-612.
   components:
@@ -917,7 +917,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP1508
+  id: PosterScp1508
   name: SCP-1508 poster
   description: Information poster for SCP-1508.
   components:
@@ -926,7 +926,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP1589
+  id: PosterScp1589
   name: SCP-1589 poster
   description: Information poster for SCP-1589.
   components:
@@ -935,7 +935,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP2020
+  id: PosterScp2020
   name: SCP-2020 poster
   description: Information poster for SCP-2020.
   components:
@@ -944,7 +944,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP2022
+  id: PosterScp2022
   name: SCP-2022 poster
   description: Information poster for SCP-2022.
   components:
@@ -953,7 +953,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP2295
+  id: PosterScp2295
   name: SCP-2295 poster
   description: Information poster for SCP-2295.
   components:
@@ -962,7 +962,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP2908
+  id: PosterScp2908
   name: SCP-2908 poster
   description: Information poster for SCP-2908.
   components:
@@ -971,7 +971,7 @@
 
 - type: entity
   parent: PosterScpContainmentRoomBase
-  id: PosterSCP4449
+  id: PosterScp4449
   name: SCP-4449 poster
   description: Information poster for SCP-4449.
   components:

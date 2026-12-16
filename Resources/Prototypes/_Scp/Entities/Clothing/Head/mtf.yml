@@ -7,6 +7,9 @@
   components:
   - type: Sprite
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf.rsi
+    layers:
+    - state: icon
+      map: [ "unfoldedLayer" ]
   - type: Clothing
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf.rsi
 
@@ -133,6 +136,9 @@
   components:
   - type: Sprite
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf_heavy.rsi
+    layers:
+    - state: icon
+      map: [ "unfoldedLayer" ]
   - type: Clothing
     sprite: _Scp/Clothing/Head/Helmets/MTF/mtf_heavy.rsi
   - type: Tag

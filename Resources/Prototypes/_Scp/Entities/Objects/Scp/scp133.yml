@@ -24,7 +24,7 @@
 
 - type: entity
   parent: BaseStorageItem
-  id: PaperContainerScp133
+  id: Scp133
   name: container
   description: Container.
   suffix: SCP-133

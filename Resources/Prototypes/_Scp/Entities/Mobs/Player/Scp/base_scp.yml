@@ -237,6 +237,7 @@
     canStandingState: true
     canMobCollide: true
     canTakeStaminaDamage: true
+    canCarry: true
   - type: RotationVisuals
     defaultRotation: 90
     horizontalRotation: 90
@@ -258,4 +259,4 @@
   - type: DamageForceSay
   - type: Blindable
   - type: Stamina
-  
+  - type: Carrier

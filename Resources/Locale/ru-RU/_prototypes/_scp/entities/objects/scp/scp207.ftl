@@ -1,2 +1,2 @@
-ent-Scp207Bottle = { ent-DrinkColaBottleFull }
+ent-Scp207 = { ent-DrinkColaBottleFull }
     .desc = Стеклянная бутылка с сильно изношенной, но узнаваемой этикеткой популярной марки газированного напитка

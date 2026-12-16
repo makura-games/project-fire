@@ -10,6 +10,7 @@
   - StripableInventoryBase
   - AppearanceScpHumanoid
   components:
+  - type: SoundWhileAlive
   - type: RestrictedEquipment
     targetSlots: [ INNERCLOTHING ]
     whitelist:
@@ -143,6 +144,8 @@
     range: 3
     sound:
       path: /Audio/_Scp/Scp208/idle.ogg
+  - type: Vocal
+    emoteSounds: MaleHuman
 
 - type: entity
   id: Scp208Wall
@@ -169,4 +172,7 @@
 - type: startingGear
   id: Scp208Gear
   equipment:
-    neck: KeyCardHospitalIntern
+    id: KeyCardHospitalIntern
+    jumpsuit: Scp208LooseClothing
+    shoes: ClothingShoesBootsLaceup
+    pocket1: ScpMedicalPDA

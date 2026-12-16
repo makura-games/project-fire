@@ -9,14 +9,14 @@
     size: Large
     shape:
     - 0,0,3,0
-    sprite: _Scp/Objects/Weapons/Guns/Shotguns/cshotgun_inhands_64x.rsi
+    sprite: _Scp/Objects/Weapons/Guns/Shotguns/cshotgun.rsi
   - type: Gun
     spread: 20
     projectileSpeed: 25
   - type: GunSpreadModifier
     spread: 1.2
   - type: Sprite
-    sprite: _Scp/Objects/Weapons/Guns/Shotguns/cshotgun.rsi
+    sprite: _Scp/Objects/Weapons/Guns/Shotguns/cshotgun_inhands_64x.rsi
   - type: Clothing
     sprite: _Scp/Objects/Weapons/Guns/Shotguns/cshotgun.rsi
   - type: GunRequiresWield

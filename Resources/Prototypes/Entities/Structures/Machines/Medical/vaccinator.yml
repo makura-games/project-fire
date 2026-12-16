@@ -1,5 +1,6 @@
 - type: entity
   id: Vaccinator
+  categories: [ HideSpawnMenu ] # Fire edit
   parent: [ BaseMachinePowered, BaseMachineDestructible ]
   name: vaccinator
   description: A machine that creates vaccines.
