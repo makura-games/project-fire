@@ -72,7 +72,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
         while (markers.MoveNext(out var uid, out _))
         {
             var mapCoords = _transform.GetMapCoordinates(uid);
-            var entityDoors = _entitylookup.GetEntitiesInRange<DoorComponent>(mapCoords, 0.5f);
+            var entityDoors = _entityLookup.GetEntitiesInRange<DoorComponent>(mapCoords, 0.5f);
             foreach (var door in entityDoors)
             {
                 if (_accessReader.GetMainAccessReader(door.Owner, out var access))
