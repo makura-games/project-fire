@@ -7,3 +7,18 @@
   components:
   - type: Action
     useDelay: 20
+
+- type: entity
+  parent: BaseAction
+  id: ActionScp3199LayEgg
+  name: Lay egg
+  description: Uses hunger to lay an egg.
+  components:
+  - type: Action
+    useDelay: 60
+  - type: Sprite
+    sprite: _Scp/Actions/scp-3199.rsi
+    layers:
+    - state: lay_egg
+  - type: InstantAction
+    event: !type:EntityProductionActionEvent

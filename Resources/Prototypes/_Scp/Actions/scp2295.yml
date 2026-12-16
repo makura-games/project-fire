@@ -9,11 +9,29 @@
     itemIconStyle: BigAction
     raiseOnUser: true
   - type: Sprite
-    sprite: _Scp/Objects/Research/research_material.rsi
+    sprite: _Scp/Actions/scp-2295.rsi
     layers:
     - map: [ "enum.ActionVisuals.Icon" ]
-      state: scp2295-fiber
+      state: spawn
   - type: InstantAction
     event: !type:InstantSpawnSpellEvent
       prototype: Scp2295Fiber1
       posData: !type:TargetCasterPos
+
+- type: entity
+  parent: BaseAction
+  id: ActionScp2295Take
+  name: get things
+  description: You open your mouth, inside which you can put the things you need.
+  components:
+  - type: Action
+    itemIconStyle: BigAction
+    priority: -20
+    useDelay: 1
+  - type: Sprite
+    sprite: _Scp/Actions/scp-2295.rsi
+    layers:
+    - map: [ "enum.ActionVisuals.Icon" ]
+      state: take
+  - type: InstantAction
+    event: !type:OpenStorageImplantEvent

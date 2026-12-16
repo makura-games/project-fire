@@ -9,6 +9,7 @@
   - StripableInventoryBase
   - AppearanceScpHands
   components:
+  - type: Scp4449
   - type: Hands
     showInHands: false
   - type: TTS

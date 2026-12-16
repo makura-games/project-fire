@@ -224,4 +224,4 @@
       - id: PuddleBlood
   - type: ActionGrant
     actions:
-    - ActionAnimalLayEgg
+    - ActionScp3199LayEgg
