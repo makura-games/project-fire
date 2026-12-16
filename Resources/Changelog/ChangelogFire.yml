@@ -6614,3 +6614,14 @@
     message: исправлен поворот спрайта SCP-049 в крите
   id: 606
   url: https://github.com/makura-games/project-fire/pull/1259
+- author: Wardex
+  time: '2026-12-16T17:44:52.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Временно отключён режим ШПХ до полноценной починки
+  - type: Fix
+    message: Починена регенерация SCP-939
+  - type: Fix
+    message: Исправлен туториал с гарнитурой департамента
+  id: 607
+  url: https://github.com/makura-games/project-fire/pull/1258
