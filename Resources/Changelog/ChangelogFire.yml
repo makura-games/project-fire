@@ -6570,3 +6570,10 @@
     message: Scp330 теперь имеет свой шанс спавна
   id: 603
   url: https://github.com/makura-games/project-fire/pull/1257
+- author: Lunar
+  time: '2026-12-16T08:39:32.0000000+00:00'
+  changes:
+  - type: Add
+    message: Пули больше не наносят урон по стамине.
+  id: 604
+  url: https://github.com/makura-games/project-fire/pull/1248
