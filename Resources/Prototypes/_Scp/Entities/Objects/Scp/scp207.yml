@@ -2,7 +2,7 @@
   parent:
   - BaseItemScp
   - DrinkColaBottleFull
-  id: Scp207Bottle
+  id: Scp207
   suffix: SCP-207
   components:
   - type: Solution
@@ -10,7 +10,7 @@
       maxVol: 120
       reagents:
       - ReagentId: Scp207Reagent
-        Quantity: 100
+        Quantity: 120
   - type: Scp
     class: Safe
   - type: Item
@@ -18,16 +18,3 @@
   - type: GuideHelp
     guides:
     - ScpResearch
-
-- type: entity
-  parent: Solution
-  id: SolutionScpScpEntitiesObjectsScpScp2078Drink
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: drink
-    solution:
-      maxVol: 120
-      reagents:
-      - ReagentId: Scp207Reagent
-        Quantity: 100

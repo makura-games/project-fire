@@ -10,3 +10,7 @@ ent-WeaponRifleGroza = OTs-14 «Groza»
     .desc = The Russian assault small‑arms and grenade launcher complex, developed by TsKB SOO in 1993. It is designed for use in various combat conditions, including close combat and counter‑terrorism operations. Due to its specific design, it can accept magazines of 7.62 and 9×19 caliber.
 ent-WeaponRifleVHS = VHS
     .desc = A Croatian bullpup-style assault rifle compliant with NATO standards.
+ent-WeaponRifleAK12 = AK-12
+    .desc = A fundamentally new Kalashnikov assault rifle, introduced in 2012, which incorporates the general design and technical solutions of its predecessors. It is quite accurate and well regarded by the military.
+ent-WeaponAKS74U = AKS-74U
+    .desc = A shortened Kalashnikov assault rifle chambered for the 5.45×39mm cartridge, developed in the late 1970s for vehicle crews and security personnel. Commonly referred to as the "Ukorot".

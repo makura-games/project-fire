@@ -18,7 +18,7 @@
     solution:
       maxVol: 10
       reagents:
-      - ReagentId: Omnizine
+      - ReagentId: Scp2022Reagent
         Quantity: 10
   - type: Tag
     tags:
@@ -29,7 +29,7 @@
   parent:
   - PillCanister
   - BaseItemScp
-  id: PillCanisterScp2022
+  id: Scp2022
   name: pill box
   description: The packaging promises relief from depression and the energy of the world's finest resorts.
   suffix: SCP-2022
@@ -52,16 +52,3 @@
   - type: Tag
     tags:
     - Scp2022
-
-- type: entity
-  parent: Solution
-  id: SolutionScpScpEntitiesObjectsScpScp202217Food
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: food
-    solution:
-      maxVol: 10
-      reagents:
-      - ReagentId: Scp2022Reagent
-        Quantity: 10

@@ -84,6 +84,7 @@
     jumpsuit: UniformSecurityShortsRed
     belt: ClothingBeltStorageWaistbag
     bra: ClothingBraTshirtBlack
+    pocket1: ScpServicePDA
 
 - type: startingGear
   id: Scp492FormalGear

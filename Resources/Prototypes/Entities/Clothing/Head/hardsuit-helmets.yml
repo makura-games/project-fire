@@ -144,7 +144,7 @@
   description: Armored hardsuit helmet for security needs.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/security.rsi
+    sprite: _Sunrise/Clothing/Head/Hardsuits/security.rsi # Sunrise-Edit
   - type: PointLight
     color: "#ffeead"
   - type: PressureProtection
@@ -161,6 +161,7 @@
   - type: Tag
     tags:
     - WhitelistChameleon
+    - NoPaint # Sunrise-Edit
 
 #Brigmedic Hardsuit
 - type: entity
@@ -195,9 +196,9 @@
   description: A modified riot helmet. Oddly comfortable.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/security-warden.rsi
+    sprite: _Sunrise/Clothing/Head/Hardsuits/security-warden.rsi # Sunrise-Edit
   - type: PointLight
-    color: cyan # Sunrise-Edit - сохраняем цвет фонаря шлема.
+    color: "#ffeead"
   - type: PressureProtection
     highPressureMultiplier: 0.525
     lowPressureMultiplier: 1000
@@ -296,7 +297,7 @@
   description: Security hardsuit helmet with the latest top secret NT-HUD software. Belongs to the HoS.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hardsuits/security-red.rsi
+    sprite: _Sunrise/Clothing/Head/Hardsuits/security-red.rsi # Sunrise-Edit
   - type: PointLight
     color: "#ffeead"
   - type: PressureProtection
@@ -355,18 +356,6 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-  # Sunrise added start - сохраняем праздничный вариант спрайта.
-  - type: HolidayVisuals
-    holidays:
-      festive:
-      - WinterPresents
-  - type: HolidayRsiSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndicate_santa.rsi
-  - type: HolidayClothingSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndicate_santa.rsi
-  # Sunrise added end
 
 #Blood-red Medic Hardsuit
 - type: entity
@@ -391,18 +380,6 @@
         Slash: 0.9
         Piercing: 0.9
         Heat: 0.9
-  # Sunrise added start - сохраняем праздничный вариант спрайта.
-  - type: HolidayVisuals
-    holidays:
-      festive:
-      - WinterPresents
-  - type: HolidayRsiSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndiemedic_santa.rsi
-  - type: HolidayClothingSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndiemedic_santa.rsi
-  # Sunrise added end
 
 #Syndicate Elite Hardsuit
 - type: entity
@@ -432,18 +409,6 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-  # Sunrise added start - сохраняем праздничный вариант спрайта.
-  - type: HolidayVisuals
-    holidays:
-      festive:
-      - WinterPresents
-  - type: HolidayRsiSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndieelite_santa.rsi
-  - type: HolidayClothingSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndieelite_santa.rsi
-  # Sunrise added end
 
 #Syndicate Commander Hardsuit
 - type: entity
@@ -471,18 +436,6 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-  # Sunrise added start - сохраняем праздничный вариант спрайта.
-  - type: HolidayVisuals
-    holidays:
-      festive:
-      - WinterPresents
-  - type: HolidayRsiSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndiecommander_santa.rsi
-  - type: HolidayClothingSwap
-    sprite:
-      festive: _Sunrise/Clothing/Head/Hardsuits/syndiecommander_santa.rsi
-  # Sunrise added end
 
 #Cybersun Juggernaut Hardsuit
 - type: entity

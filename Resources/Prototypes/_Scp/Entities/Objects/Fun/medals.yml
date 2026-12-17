@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingNeckMedalBase
+  id: ClothingNeckFoundationStar
+  name: Foundation Star medal
+  description: The highest honor an SCP Foundation employee can receive. It is awarded for outstanding feats and the saving of human lives.
+  components:
+  - type: Sprite
+    sprite: _Scp/Clothing/Neck/MedalFoundStar.rsi
+  - type: Clothing
+    sprite: _Scp/Clothing/Neck/MedalFoundStar.rsi

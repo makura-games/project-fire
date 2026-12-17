@@ -1,0 +1,13 @@
+ent-BaseMagazine545 = магазин (5,45)
+    .desc = Использует патроны калибра 5,45x39.
+ent-Magazine545big = барабанный магазин (5,45)
+    .desc = Барабанный магазин на 95 патронов калибра 5,45x39.
+ent-Magazine545FMJ = магазин (5,45 ПС)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545AP = магазин (5,45 БП)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545Incendiary = магазин (5,45 зажигательные)
+    .desc = { ent-BaseMagazine545.desc }
+ent-Magazine545Empty = магазин (5,45 любые)
+    .desc = { ent-BaseMagazine545.desc }
+    .suffix = Пустой

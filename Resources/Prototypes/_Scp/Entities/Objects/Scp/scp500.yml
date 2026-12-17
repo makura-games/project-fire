@@ -23,7 +23,7 @@
   parent:
   - PillCanister
   - BaseItemScp
-  id: PillCanisterScp500
+  id: Scp500
   suffix: SCP-500
   components:
   - type: Sprite
@@ -42,16 +42,3 @@
   - type: Tag
     tags:
     - Scp500
-
-- type: entity
-  parent: Solution
-  id: SolutionScpScpEntitiesObjectsScpScp50011Food
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Solution
-    id: food
-    solution:
-      maxVol: 2
-      reagents:
-      - ReagentId: Scp500Reagent
-        Quantity: 1
