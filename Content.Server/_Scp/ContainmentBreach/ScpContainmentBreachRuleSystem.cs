@@ -49,6 +49,9 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
             component.IsBreached = true;
             return;
         }
+
+        if(!componnt.EnableAPC && _timing.CurTime > component.TriggerTime)
+            component.EnableAPC = true;
     }
 
     private void ContainmentBreach(ScpContainmentBreachRuleComponent component)
@@ -94,4 +97,6 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
         while (stationQuery.MoveNext(out var uid, out _))
             _alertLevel.SetLevel(uid, "scpBlack", playSound: true, announce: true, force: true);
     }
+
+    component.TriggerTime = _timing.CurTime + component.DelayTimeAPC;
 }

@@ -8,13 +8,19 @@ namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 public sealed partial class ScpContainmentBreachRuleComponent : Component
 {
     [DataField]
-    public TimeSpan DelayTime = TimeSpan.FromSeconds(60 * 20);
+    public TimeSpan DelayTime = TimeSpan.FromSeconds(1200);
+
+    [DataField]
+    public TimeSpan DelayTimeAPC = TimeSpan.FromSeconds(600);
 
     [DataField]
     public SoundSpecifier ToggleSound = new SoundPathSpecifier("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg");
 
     [ViewVariables]
     public bool IsBreached = false;
+    
+    [ViewVariables]
+    public bool EnableAPC = false;
 
     [ViewVariables]
     public TimeSpan  TriggerTime;

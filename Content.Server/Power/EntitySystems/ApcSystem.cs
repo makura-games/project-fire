@@ -4,7 +4,10 @@ using System.Linq;
 using Content.Server.Popups;
 using Content.Server.Power.Components;
 using Content.Server.Power.Pow3r;
+// Fire edit start
 using Content.Shared._Scp.Other.Blackout;
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
+// Fire edit end
 using Content.Shared.Access.Systems;
 using Content.Shared.Administration.Logs;
 using Content.Shared.APC;
@@ -171,7 +174,7 @@ public sealed partial class ApcSystem : EntitySystem
     private void OnCheckBlackOut(EntityUid uid, ApcComponent component, ComponentStartup args)
     {
         var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
-        if (rule != null && rule.IsBreached)
+        if (rule != null && !rule.EnableAPC)
         {
             component.MainBreakerEnabled = false;
             UpdateUIState(uid, component);
@@ -198,7 +201,7 @@ public sealed partial class ApcSystem : EntitySystem
             return;
         
         var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
-        if (rule != null && rule.IsBreached)
+        if (rule != null && !rule.IsBreached)
             return;
         // Fire edit end
 
