@@ -1,6 +1,3 @@
-// Fire edit start
-using System.Linq;
-// Fire edit end
 using Content.Server.Popups;
 using Content.Server.Power.Components;
 using Content.Server.Power.Pow3r;
@@ -113,6 +110,19 @@ public sealed partial class ApcSystem : EntitySystem
         // We cannot update immediately, as various network/battery state is not valid yet.
         // Defer until the next tick.
         ent.Comp.NeedStateUpdate = true;
+
+        // Fire edit start
+        var query = EntityQueryEnumerator<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>();
+        while (query.MoveNext(out _, out var rule, out _))
+        {
+            if (rule.IsBreached && !rule.EnableAPC)
+            {
+                ent.Comp.MainBreakerEnabled = false;
+                if (TryComp<PowerNetworkBatteryComponent>(ent.Owner, out var battery))
+                    battery.CanDischarge = false;
+            }
+        }
+        // Fire edit end
     }
 
     [SubscribeLocalEvent]
@@ -169,19 +179,6 @@ public sealed partial class ApcSystem : EntitySystem
             ApcToggleBreaker(ent, ent.Comp);
         }
     }
-
-    // Fire edit start
-    [SubscribeLocalEvent]
-    private void OnCheckBlackOut(EntityUid uid, ApcComponent component, ComponentStartup args)
-    {
-        var rule = EntityQuery<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>().FirstOrDefault();
-        if (rule != null && rule.IsBreached && !rule.EnableAPC)
-        {
-            component.MainBreakerEnabled = false;
-            UpdateUIState(uid, component);
-        }
-    }
-    // Fire edit end
     #endregion Event Handlers
 
     #region Public API
@@ -200,10 +197,13 @@ public sealed partial class ApcSystem : EntitySystem
         // Fire edit start
         if (HasComp<MalfunctionApcComponent>(uid))
             return;
+        // Fire edit end
         
-        var rule = EntityQuery<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>().FirstOrDefault();
-        if (rule != null && rule.IsBreached && !rule.EnableAPC)
-            return;
+        // Fire edit start
+        var query = EntityQueryEnumerator<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>();
+        while (query.MoveNext(out _, out var rule, out _))
+            if (rule.IsBreached && !rule.EnableAPC)
+                return;
         // Fire edit end
 
         apc.MainBreakerEnabled = !apc.MainBreakerEnabled;
