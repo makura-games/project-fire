@@ -174,7 +174,7 @@ public sealed partial class ApcSystem : EntitySystem
     private void OnCheckBlackOut(EntityUid uid, ApcComponent component, ComponentStartup args)
     {
         var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
-        if (rule != null && !rule.EnableAPC)
+        if (rule != null && rule.IsBreached && !rule.EnableAPC)
         {
             component.MainBreakerEnabled = false;
             UpdateUIState(uid, component);
@@ -201,7 +201,7 @@ public sealed partial class ApcSystem : EntitySystem
             return;
         
         var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
-        if (rule != null && !rule.EnableAPC)
+        if (rule != null && rule.IsBreached && !rule.EnableAPC)
             return;
         // Fire edit end
 
