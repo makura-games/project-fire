@@ -201,7 +201,7 @@ public sealed partial class ApcSystem : EntitySystem
             return;
         
         var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
-        if (rule != null && !rule.IsBreached)
+        if (rule != null && !rule.EnableAPC)
             return;
         // Fire edit end
 
