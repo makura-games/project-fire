@@ -173,7 +173,7 @@ public sealed partial class ApcSystem : EntitySystem
     [SubscribeLocalEvent]
     private void OnCheckBlackOut(EntityUid uid, ApcComponent component, ComponentStartup args)
     {
-        var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
+        var rule = EntityQuery<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>().FirstOrDefault();
         if (rule != null && rule.IsBreached && !rule.EnableAPC)
         {
             component.MainBreakerEnabled = false;
@@ -200,7 +200,7 @@ public sealed partial class ApcSystem : EntitySystem
         if (HasComp<MalfunctionApcComponent>(uid))
             return;
         
-        var rule = EntityQuery<ScpContainmentBreachRuleComponent>().FirstOrDefault();
+        var rule = EntityQuery<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>().FirstOrDefault();
         if (rule != null && rule.IsBreached && !rule.EnableAPC)
             return;
         // Fire edit end
