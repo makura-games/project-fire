@@ -5,6 +5,7 @@ using Content.Server.Popups;
 using Content.Server.Power.Components;
 using Content.Server.Power.Pow3r;
 // Fire edit start
+using Content.Shared.GameTicking.Components;
 using Content.Shared._Scp.Other.Blackout;
 using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
 // Fire edit end
