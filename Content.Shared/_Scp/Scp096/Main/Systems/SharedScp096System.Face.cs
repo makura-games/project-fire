@@ -7,6 +7,7 @@ using Content.Shared.Damage.Systems;
 using Content.Shared.FixedPoint;
 using Content.Shared.Interaction;
 using Content.Shared.Mobs;
+using Content.Shared.Prying.Components;
 using Content.Shared.Rounding;
 using JetBrains.Annotations;
 
@@ -62,12 +63,20 @@ public abstract partial class SharedScp096System
             case MobState.Dead:
             case MobState.Critical:
                 EnsureComp<ActiveScp096WithoutFaceComponent>(ent.Comp.FaceOwner.Value);
+
+                // Включаем возможность открывать шлюзы Alt + клик
+                if (TryComp<PryingComponent>(ent.Comp.FaceOwner.Value, out var prying))
+                    prying.Enabled = true;
                 break;
             case MobState.Invalid:
             case MobState.Alive:
                 // Используем RemCompDeferred, чтобы избежать конфликта с уже запланированным удалением
                 // (например, при воскрешении через OnRejuvenate)
                 RemCompDeferred<ActiveScp096WithoutFaceComponent>(ent.Comp.FaceOwner.Value);
+
+                // Отключаем возможность открывать шлюзы Alt + клик
+                if (TryComp<PryingComponent>(ent.Comp.FaceOwner.Value, out var prying1))
+                    prying1.Enabled = false;
                 break;
         }
     }
