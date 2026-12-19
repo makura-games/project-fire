@@ -2,7 +2,7 @@ using Robust.Shared.GameObjects;
 using Robust.Shared.Timing;
 using Robust.Shared.Audio;
 
-namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
+namespace Content.Shared._Scp.GameTicking.Rules.ContainmentBreachRuleSystem;
 
 [RegisterComponent]
 public sealed partial class ScpContainmentBreachRuleComponent : Component

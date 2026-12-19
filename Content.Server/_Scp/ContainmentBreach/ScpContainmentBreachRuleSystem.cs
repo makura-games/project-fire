@@ -11,7 +11,7 @@ using Content.Shared.Tools.Systems;
 using Content.Shared.Tools.Components;
 using Content.Shared.Power.Components;
 using Content.Shared.GameTicking.Components;
-using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachRuleSystem;
 using Content.Shared._Scp.Mobs.Components;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Audio;
@@ -19,7 +19,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Timing;
 using Robust.Shared.IoC;
 
-namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachSystem;
+namespace Content.Server._Scp.GameTicking.Rules.ContainmentBreachRuleSystem;
 
 public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpContainmentBreachRuleComponent>
 {
