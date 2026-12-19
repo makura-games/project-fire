@@ -4,7 +4,7 @@ using Content.Server.Power.Pow3r;
 // Fire edit start
 using Content.Shared.GameTicking.Components;
 using Content.Shared._Scp.Other.Blackout;
-using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachSystem;
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachRuleSystem;
 // Fire edit end
 using Content.Shared.Access.Systems;
 using Content.Shared.Administration.Logs;
