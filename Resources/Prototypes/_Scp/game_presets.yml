@@ -75,6 +75,22 @@
   - FreeScpRule
 
 - type: gamePreset
+  id: ContainmentBreach
+  alias:
+  - containmentbreach
+  name: scp-title-ContainmentBreach
+  showInVote: true
+  description: scp-description-ContainmentBreach
+  minPlayers: 20
+  rules:
+  - ScpModeContainmentBreach
+  - ScpMetaGarbageSpawn
+  - SendDocumentSafeMode
+  - SendDocumentNukeCodes
+  - BasicFoundationEventScheduler
+  - FreeScpRule
+
+- type: gamePreset
   id: ScpChaosRaid
   alias:
   - chaosRaid

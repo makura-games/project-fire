@@ -399,3 +399,13 @@
       state: scp005
       scale: 0.5, 0.5
   - type: ScpItemScpRandomPosterMark
+
+- type: entity
+  id: ScpDoorMark
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - sprite: _Scp/Markers/ScpDoorMark.rsi
+      state: ScpContainmentBreach
+  - type: ScpDoorMark
