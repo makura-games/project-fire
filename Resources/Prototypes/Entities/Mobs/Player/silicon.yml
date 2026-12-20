@@ -523,6 +523,12 @@
     mindRoles:
     - MindRoleGhostRoleSilicon
     job: StationAi
+  # Fire edit start
+  - type: NightVision
+    relayOverlay: false
+    lightingColor: "#007FFF"
+    action: null
+  # Fire edit end 
 
 # Hologram projection that the AI's eye tracks.
 - type: entity
@@ -558,12 +564,6 @@
       shader: unshaded
       map: ["base"]
   - type: CameraActiveOnCollideCollider
-  # Fire edit start
-  - type: NightVision
-    relayOverlay: false
-    lightingColor: "#007FFF"
-    action: null
-  # Fire edit end 
 
 # The holographic representation of the AI that is projected from a holopad.
 - type: entity
