@@ -16,6 +16,9 @@ public sealed partial class ScpContainmentBreachRuleComponent : Component
     [DataField]
     public SoundSpecifier ToggleSound = new SoundPathSpecifier("/Audio/_Scp/Effects/Blackout/lever_toggled.ogg");
 
+    [DataField]
+    public SoundSpecifier BreachMusic = new SoundPathSpecifier("/Audio/_Scp/Misc/SCPCBMenuTheme.ogg");
+
     [ViewVariables]
     public bool IsBreached = false;
     

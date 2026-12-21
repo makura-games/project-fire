@@ -88,14 +88,18 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
         }
 
         var apc = EntityQueryEnumerator<ApcComponent>();
-            while (apc.MoveNext(out var uid, out var comp1))
-                if (comp1.MainBreakerEnabled)
+            while (apc.MoveNext(out var uid, out var comp))
+                if (comp.MainBreakerEnabled)
                 {
-                    comp1.MainBreakerEnabled = false;
-                    _apc.UpdateUIState(uid, comp1);
+                    comp.MainBreakerEnabled = false;
+                    if (TryComp<PowerNetworkBatteryComponent>(uid, out var battery))
+                        battery.CanDischarge = false;
+                    _apc.UpdateApcState(uid, comp);
+                    _apc.UpdateUIState(uid, comp);
                 }
 
         _audio.PlayGlobal(component.ToggleSound, Filter.Broadcast(), recordReplay: true);
+        _audio.PlayGlobal(component.BreachMusic, Filter.Broadcast(), recordReplay: true, AudioParams.Default.WithLoop(true).WithVolume(-4f));
 
         var stationQuery = EntityQueryEnumerator<StationDataComponent>();
         while (stationQuery.MoveNext(out var uid, out _))
