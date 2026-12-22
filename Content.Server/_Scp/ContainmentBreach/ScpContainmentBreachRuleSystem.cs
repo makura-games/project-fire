@@ -140,7 +140,7 @@ public sealed partial class ScpContainmentBreachRuleSystem : GameRuleSystem<ScpC
             filterSCP, 
             ChatChannel.Server, 
             Loc.GetString(component.BreachMessageSCP), 
-            $"[color=green][bold]{Loc.GetString(component.BreachMessageSCP)}[bold][/color]", 
+            $"[color=green][bold]{Loc.GetString(component.BreachMessageSCP)}[/bold][/color]", 
             EntityUid.Invalid, false, true,
             null, null, 0f);
 
