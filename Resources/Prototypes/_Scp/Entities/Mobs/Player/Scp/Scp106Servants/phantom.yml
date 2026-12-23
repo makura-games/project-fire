@@ -100,7 +100,7 @@
         layer:
         - MobLayer
   - type: MovementIgnoreGravity
-  - type: FootprintEmitter
+  - type: FootprintEmitter # оно прикольно размазывает жижу
     walkStepInterval: 1
     leftBareFootState:
     - dragging-1
