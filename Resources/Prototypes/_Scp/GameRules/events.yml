@@ -153,6 +153,10 @@
   id: MigrationScp514
   parent: BaseStationEventShortDelay
   components:
+  - type: GameRule
+    delay:
+      min:  0
+      max:  0
   - type: StationEvent
     weight: 5
     duration: 300
