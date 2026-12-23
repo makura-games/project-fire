@@ -90,4 +90,28 @@
         - GhostImpassable
         layer:
         - GhostImpassable
+      stepSensor:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        hard: false
+        mask:
+        - SlipLayer
+        layer:
+        - MobLayer
   - type: MovementIgnoreGravity
+  - type: FootprintEmitter
+    walkStepInterval: 1
+    leftBareFootState:
+    - dragging-1
+    - dragging-2
+    rightBareFootState:
+    - dragging-1
+    - dragging-2
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepScp106
+  - type: SpeedModifierContactCapClothing
+  - type: TriggerOnSpawn
+  - type: SpawnOnTrigger
+    proto: PuddleScp106Reagent100
