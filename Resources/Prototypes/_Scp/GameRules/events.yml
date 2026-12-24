@@ -151,12 +151,10 @@
 
 - type: entity
   id: MigrationScp514
-  parent: BaseStationEventShortDelay
+  #parent: BaseStationEventZeroDelay - Там есть задержка 10-30 секунд. 
+  abstract: true
   components:
   - type: GameRule
-    delay:
-      min:  0
-      max:  0
   - type: StationEvent
     weight: 5
     duration: 300
