@@ -6646,3 +6646,12 @@
     message: Для SCP-096 добавлена возможность открывать шлюзы с помощью Alt + клик
   id: 610
   url: https://github.com/makura-games/project-fire/pull/1265
+- author: timur
+  time: '2026-12-24T13:32:25.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: теперь вместо гиба костоломка телепортирует в измерение SCP-106
+  - type: Tweak
+    message: при телепортации SCP-106 теперь спавнит мелкую лужу
+  id: 611
+  url: https://github.com/makura-games/project-fire/pull/1268
