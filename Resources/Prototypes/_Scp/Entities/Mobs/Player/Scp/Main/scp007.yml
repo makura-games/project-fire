@@ -70,6 +70,7 @@
     - CannotSuicide
     - DoorBumpOpener
     - Scp007
+    - NoPaint
   - type: Body
   - type: Paws
     screamInterval: 3
@@ -90,6 +91,8 @@
     - type: WatchingTarget
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: politeScp
 
 - type: startingGear
   id: Scp007FormalGear

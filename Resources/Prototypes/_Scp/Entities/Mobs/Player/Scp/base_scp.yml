@@ -161,6 +161,7 @@
     - FootstepSound
     - CannotSuicide
     - DoorBumpOpener
+    - NoPaint
 
 - type: entity # Для агрессивных (опасных) SCP
   abstract: true

@@ -158,3 +158,5 @@
         - MobMask
         layer:
         - MobLayer
+  - type: ReplacementAccent
+    accent: politeScp

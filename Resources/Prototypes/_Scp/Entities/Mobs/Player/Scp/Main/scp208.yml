@@ -146,6 +146,8 @@
       path: /Audio/_Scp/Scp208/idle.ogg
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: politeScp
 
 - type: entity
   id: Scp208Wall
@@ -176,3 +178,4 @@
     jumpsuit: Scp208LooseClothing
     shoes: ClothingShoesBootsLaceup
     pocket1: ScpMedicalPDA
+    socks: ClothingKneeWhite
