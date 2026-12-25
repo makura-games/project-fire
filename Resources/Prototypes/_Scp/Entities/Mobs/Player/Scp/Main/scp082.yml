@@ -110,6 +110,7 @@
     tags:
     - FootstepSound
     - DoorBumpOpener
+    - NoPaint
   - type: MeleeWeapon
     hidden: true
     altDisarm: false
