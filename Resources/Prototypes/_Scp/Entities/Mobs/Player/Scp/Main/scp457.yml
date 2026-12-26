@@ -6,6 +6,7 @@
   - BaseMob
   - MobDamageable
   - MobCombat
+  - MobAtmosStandard
   components:
   - type: AmbientSound
     range: 6
