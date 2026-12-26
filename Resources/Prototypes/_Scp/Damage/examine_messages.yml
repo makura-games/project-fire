@@ -74,6 +74,14 @@
     prefix: scp-wall-scp096-containment-damaged-engineering-
     count: 6
 
+# Шлюзы, обычные люди
+
+- type: localizedDataset
+  id: ScpAirlockMessages
+  values:
+    prefix: scp-airlock-damaged-
+    count: 6
+
 # SCP
 
 - type: localizedDataset

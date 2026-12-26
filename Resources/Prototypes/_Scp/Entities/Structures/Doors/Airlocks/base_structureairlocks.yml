@@ -1,6 +1,8 @@
 ﻿- type: entity
   id: ScpAirlock
   parent: Airlock
+  placement:
+    mode: SnapgridCenter
   components:
   - type: Sprite
     sprite: _Scp/Structures/Doors/Airlocks/Standard/basic.rsi
@@ -16,8 +18,9 @@
       path: /Audio/_Scp/Objects/Machines/Airlocks/deny.ogg
   - type: Paintable
     group: ScpAirlockStandard
-  placement:
-    mode: SnapgridCenter
+  - type: ScpExaminableDamage
+    mode: Structure
+    generalMessages: ScpAirlockMessages
 
 - type: entity
   id: ScpAirlockGlass
