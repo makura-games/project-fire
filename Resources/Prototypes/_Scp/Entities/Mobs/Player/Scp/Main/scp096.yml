@@ -121,10 +121,10 @@
   - type: Hands
     showInHands: false
     disableExplosionRecursion: true
-  - type: ScpHoldable
-    holderHandsRequired: 2
-    holderWalkModifier: 0.25
-    holderSprintModifier: 0.25
+#  - type: ScpHoldable ВРЕМЕННО УДАЛЕНО. Почему то из за этого компонента скромника нельзя тащить даже с мешком
+#    holderHandsRequired: 2
+#    holderWalkModifier: 0.25
+#    holderSprintModifier: 0.25
   - type: GhostPanelAntagonistMarker
     name: ghost-panel-antagonist-scp-name
     description: ghost-panel-antagonist-scp-description
