@@ -166,7 +166,7 @@
     prototypes: [ Scp082Gear ]
   - type: StandingState
   - type: RotationVisuals
-    defaultRotation: 0
+    defaultRotation: 90
     horizontalRotation: 90
 
 - type: startingGear

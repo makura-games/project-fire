@@ -50,6 +50,7 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: Injurable
   - type: Sprite
     sprite: Structures/Specific/Anomalies/shadow_anom.rsi
     scale: 1.5, 1.5

@@ -204,6 +204,7 @@
   parent: BaseScpFriendly
   id: BaseScpFriendlySapient
   components:
+  - type: EmoteAnimation
   - type: Fixtures
     fixtures:
       fix1:
@@ -217,6 +218,7 @@
         layer:
         - MobLayer
   - type: CanJump
+    isOnlyEmotion: false
   - type: CanFall
   - type: Pullable
   - type: Puller
@@ -273,3 +275,11 @@
   - type: Blindable
   - type: Stamina
   - type: Carrier
+  - type: MeleeWeapon
+    soundHit:
+      collection: Punch
+    angle: 30
+    animation: WeaponArcFist
+    damage:
+      types:
+        Blunt: 5

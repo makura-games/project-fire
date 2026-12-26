@@ -28,7 +28,12 @@
   blacklist:
     components:
     # Fire added start
-    - Scp
+    #- Scp чтобы гуманоидные могли прыгать
+    - KillGlobalSound
+    - Scp999
+    - Scp082
+    - Scp247
+    - Scp096
     # Fire added end
     - Ghost
     - Flip
@@ -48,7 +53,11 @@
   blacklist:
     components:
     # Fire added start
-    - Scp
+    #- Scp чтобы гуманоидные могли танцевать
+    - KillGlobalSound
+    - Scp082
+    - Scp247
+    - Scp096
     # Fire added end
     - Ghost
     - Flip

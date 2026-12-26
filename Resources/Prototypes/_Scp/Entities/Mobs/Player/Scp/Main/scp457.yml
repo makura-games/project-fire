@@ -7,7 +7,9 @@
   - MobDamageable
   - MobCombat
   - MobAtmosStandard
+  - AppearanceScp457
   components:
+  - type: Body
   - type: AmbientSound
     range: 6
     volume: -3

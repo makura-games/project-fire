@@ -85,7 +85,7 @@
         tags:
         - Window
         - Windoor
-#        - Directional ломает кабели
+        - Directional
         - SecureWindoor
         - SecurePlasmaWindoor
         - SecureUraniumWindoor
