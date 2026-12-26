@@ -3,7 +3,9 @@
   suffix: SCP-457
   parent:
   - BaseScp
-  - SimpleSpaceMobBase
+  - BaseMob
+  - MobDamageable
+  - MobCombat
   components:
   - type: AmbientSound
     range: 6
@@ -56,14 +58,23 @@
         - MobMask
         layer:
         - MobLayer
+      ignition:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.55
+        hard: false
+        mask:
+        - MobMask
+        layer:
+        - SlipLayer
   - type: Tag
     tags:
       - CannotSuicide
       - FootstepSound
       - DoorBumpOpener
   - type: MovementSpeedModifier
-    baseWalkSpeed: 2
-    baseSprintSpeed: 3
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 3.5
   - type: GhostPanelAntagonistMarker
     name: ghost-panel-antagonist-scp-minor-name
     description: ghost-panel-antagonist-scp-minor-description
@@ -155,6 +166,17 @@
     guides:
     - ScpResearch
     - ScpFear
+  - type: DamageOnInteract
+    damage:
+      types:
+        Heat: 2
+    popupText: powered-light-component-burn-hand
+  - type: SpeedModifierContactCapClothing
+  - type: TriggerOnCollide
+    fixtureID: ignition
+  - type: FireStackOnTrigger
+    fireStacks: 3
+    targetUser: true
 
 - type: entity
   id: Scp457Flame
@@ -198,4 +220,3 @@
     energy: 4.5
     color: "#ff8484"
     castShadows: false
-  - type: SpeedModifierContactCapClothing
