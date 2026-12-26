@@ -6655,3 +6655,61 @@
     message: при телепортации SCP-106 теперь спавнит мелкую лужу
   id: 611
   url: https://github.com/makura-games/project-fire/pull/1268
+- author: timur
+  time: '2026-12-26T16:12:47.0000000+00:00'
+  changes:
+  - type: Add
+    message: SCP-4449 добавлен особый японский акцент
+  - type: Add
+    message: SCP-208, SCP-2020, SCP-527, SCP-007 теперь могут моргать и умирать от SCP-173 и SCP-096
+  - type: Add
+    message: SCP-208, SCP-2020, SCP-527, SCP-049, SCP-492 добавлен вежливый акцент
+  - type: Add
+    message: SCP-4449, SCP-208, SCP-2020 сделаны нормальные слоты инвентаря
+  - type: Add
+    message: Теперь при прикосновении к SCP-457 без перчаток человек получает урон
+  - type: Add
+    message: Теперь SCP-457 поджигает сталкивающихся с ним существ
+  - type: Tweak
+    message: скорость передвижения SCP-457 увеличена на 0.5 единиц
+  - type: Tweak
+    message: Множитель регенерации SCP-457 увеличен с 2 до 5
+  - type: Tweak
+    message: скорость бега SCP-4449 увеличена на 0.3 единицы
+  - type: Tweak
+    message: способность воспламенения тайла SCP-457 теперь создает 3 пламени перед SCP-457
+  - type: Tweak
+    message: SCP-999 теперь может брать только еду и игрушки
+  - type: Tweak
+    message: SCP-457 теперь получает на 1 единицу меньше урона от воды
+  - type: Fix
+    message: многих SCP теперь нельзя покрасить
+  - type: Fix
+    message: SCP-457 теперь снова может пить топливо
+  - type: Fix
+    message: исправлен неверный спрайт удара гуманоидных SCP
+  - type: Fix
+    message: исправлен поворот спрайта SCP-082 при смерти
+  - type: Fix
+    message: гуманоидные SCP теперь могут прыгать и танцевать как обычные люди
+  - type: Fix
+    message: SCP теперь снова могут включать и выключать ночное зрение
+  - type: Fix
+    message: исправлен баг с невозможностью тащить SCP-096 с мешком на голове
+  id: 612
+  url: https://github.com/makura-games/project-fire/pull/1269
+  media:
+  - url: https://github.com/user-attachments/assets/288117f9-2685-4075-95cf-f6ae01312257
+    description: Скриншот-20261225-164001
+- author: timur
+  time: '2026-12-26T16:13:36.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлен крафт деревянной кирки
+  - type: Add
+    message: теперь шлюзы можно рассмотреть на наличие урона
+  id: 613
+  url: https://github.com/makura-games/project-fire/pull/1270
+  media:
+  - url: https://github.com/user-attachments/assets/e3d9ab54-dd9a-4199-9289-b5559353c99c
+    description: Скриншот-20261225-193316
