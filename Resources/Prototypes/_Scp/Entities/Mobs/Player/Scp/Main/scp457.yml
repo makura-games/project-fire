@@ -104,7 +104,7 @@
         - !type:HealthChange
           damage:
             types:
-              Cold: 2
+              Cold: 1
         - !type:AdjustReagent
           reagent: Fresium
           amount: 0.02
