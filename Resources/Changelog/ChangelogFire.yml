@@ -6713,3 +6713,10 @@
   media:
   - url: https://github.com/user-attachments/assets/e3d9ab54-dd9a-4199-9289-b5559353c99c
     description: Скриншот-20261225-193316
+- author: Lunar
+  time: '2026-12-26T16:15:05.0000000+00:00'
+  changes:
+  - type: Add
+    message: Оку ИИ добавлено ночное зрение
+  id: 614
+  url: https://github.com/makura-games/project-fire/pull/1266
