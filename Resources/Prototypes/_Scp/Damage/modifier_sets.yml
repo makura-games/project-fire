@@ -50,6 +50,7 @@
     Radiation: 0.0
     Mangleness: 0.0
     Shock: 0.0
+    Asphyxiation : 0.0
 
 - type: damageModifierSet
   id: SCP-492
@@ -65,6 +66,7 @@
     Radiation: 0.0
     Mangleness: 0.0
     Shock: 0.0
+    Asphyxiation : 0.0
 
 - type: damageModifierSet
   id: SCP-059
@@ -93,6 +95,7 @@
     Radiation: 0.0
     Mangleness: 0.0
     Shock: 0.0
+    Asphyxiation : 0.0
 
 - type: damageModifierSet
   id: Scp096FaceSet
