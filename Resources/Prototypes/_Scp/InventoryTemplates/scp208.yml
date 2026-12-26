@@ -1,15 +1,84 @@
 ﻿- type: inventoryTemplate
   id: scp208
   slots:
-  - name: back
-    slotTexture: back
-    fullTextureName: template_small
-    slotFlags: BACK
-    stripTime: 15
-    uiWindowPos: 1,1
-    strippingWindowPos: 0,3
-    displayName: Back
-    stripHidden: true
+  - name: bra
+    slotTexture: bra
+    slotFlags: BRA
+    stripTime: 3
+    uiWindowPos: 3,2
+    strippingWindowPos: 2,1
+    displayName: Bra
+    offset: 0, -0.03125
+  - name: pants
+    slotTexture: pants
+    slotFlags: PANTS
+    stripTime: 6
+    uiWindowPos: 3,1
+    strippingWindowPos: 2,2
+    displayName: Pants
+    offset: 0, -0.03125
+  - name: socks
+    slotTexture: socks
+    slotFlags: SOCKS
+    stripTime: 3
+    uiWindowPos: 3,0
+    strippingWindowPos: 2,3
+    displayName: Socks
+  - name: shoes
+    slotTexture: shoes
+    slotFlags: FEET
+    stripTime: 3
+    uiWindowPos: 1,0
+    strippingWindowPos: 1,3
+    displayName: Shoes
+  - name: jumpsuit
+    slotTexture: uniform
+    slotFlags: INNERCLOTHING
+    stripTime: 6
+    uiWindowPos: 0,1
+    strippingWindowPos: 0,2
+    displayName: Jumpsuit
+  - name: gloves
+    slotTexture: gloves
+    slotFlags: GLOVES
+    uiWindowPos: 2,1
+    strippingWindowPos: 2,0
+    displayName: Gloves
+  - name: neck
+    slotTexture: neck
+    slotFlags: NECK
+    uiWindowPos: 0,2
+    strippingWindowPos: 0,1
+    displayName: Neck
+    offset: 0, -0.0625
+  - name: mask
+    slotTexture: mask
+    slotFlags: MASK
+    uiWindowPos: 1,2
+    strippingWindowPos: 1,1
+    displayName: Mask
+    offset: 0, -0.03125
+  - name: eyes
+    slotTexture: glasses
+    slotFlags: EYES
+    stripTime: 3
+    uiWindowPos: 0,3
+    strippingWindowPos: 0,0
+    displayName: Eyes
+    offset: 0, -0.03125
+  - name: ears
+    slotTexture: ears
+    slotFlags: EARS
+    stripTime: 3
+    uiWindowPos: 2,2
+    strippingWindowPos: 2,-1
+    displayName: Ears
+  - name: head
+    slotTexture: head
+    slotFlags: HEAD
+    uiWindowPos: 1,3
+    strippingWindowPos: 1,0
+    displayName: Head
   - name: pocket1
     slotTexture: pocket
     fullTextureName: template_small
@@ -18,6 +87,7 @@
     stripTime: 3
     uiWindowPos: 0,3
     strippingWindowPos: 0,4
+    dependsOn: jumpsuit
     displayName: Pocket 1
     stripHidden: true
   - name: pocket2
@@ -28,14 +98,31 @@
     stripTime: 3
     uiWindowPos: 2,3
     strippingWindowPos: 1,4
+    dependsOn: jumpsuit
     displayName: Pocket 2
     stripHidden: true
-  - name: neck
-    slotTexture: neck
-    slotFlags: NECK
-    uiWindowPos: 0,2
-    strippingWindowPos: 0,1
-    displayName: Neck
+  - name: suitstorage
+    slotTexture: suit_storage
+    slotFlags: SUITSTORAGE
+    slotGroup: MainHotbar
+    stripTime: 3
+    uiWindowPos: 2,0
+    strippingWindowPos: 0,3
+    dependsOnComponents:
+    - type: AllowSuitStorage
+    displayName: Suit Storage
+    offset: 0, -0.03125
+  - name: id
+    slotTexture: id
+    fullTextureName: template_small
+    slotFlags: IDCARD
+    slotGroup: SecondHotbar
+    stripTime: 6
+    uiWindowPos: 2,1
+    strippingWindowPos: 2,4
+    dependsOn: jumpsuit
+    displayName: ID
+    offset: 0, -0.0625
   - name: belt
     slotTexture: belt
     fullTextureName: template_small
@@ -45,40 +132,17 @@
     uiWindowPos: 3,1
     strippingWindowPos: 1,5
     displayName: Belt
-  - name: head
-    slotTexture: head
-    slotFlags: HEAD
-    uiWindowPos: 1,2
-    strippingWindowPos: 0,0
-    displayName: Head
-  - name: ears
-    slotTexture: ears
-    slotFlags: EARS
-    stripTime: 3
-    uiWindowPos: 0,3
-    strippingWindowPos: 1,2
-    displayName: Ears
-  - name: jumpsuit
-    slotTexture: uniform
-    slotFlags: INNERCLOTHING
-    stripTime: 6
-    uiWindowPos: 1,0
-    strippingWindowPos: 0,2
-    displayName: Jumpsuit
-  - name: id
-    slotTexture: id
+    offset: 0, -0.03125
+  - name: back
+    slotTexture: back
     fullTextureName: template_small
-    slotFlags: IDCARD
+    slotFlags: BACK
     slotGroup: SecondHotbar
     stripTime: 6
-    uiWindowPos: 2,2
-    strippingWindowPos: 2,4
-    dependsOn: jumpsuit
-    displayName: ID
-  - name: shoes
-    slotTexture: shoes
-    slotFlags: FEET
-    stripTime: 3
-    uiWindowPos: 1,3
-    strippingWindowPos: 1,4
-    displayName: Shoes
+    uiWindowPos: 3,0
+    strippingWindowPos: 0,5
+    displayName: Back
+    blacklist:
+      tags:
+      - PetOnly
+    offset: 0, -0.03125
