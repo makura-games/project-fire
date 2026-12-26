@@ -156,6 +156,7 @@
         sound: !type:SoundPathSpecifier
           path: /Audio/_Scp/demon-dying.ogg
   - type: NightVision
+    action: ActionToggleNightVision
   - type: Tag
     tags:
     - FootstepSound
@@ -283,3 +284,6 @@
     damage:
       types:
         Blunt: 5
+  - type: JobStatus
+  - type: StatusIcon
+    bounds: -0.5,-0.5,0.5,0.5
