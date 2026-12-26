@@ -56,7 +56,7 @@
     - whitelist:
         components:
         - Blinkable
-        - HumanoidProfile
+        - MobState
         requireAll: true
       damage:
         types:

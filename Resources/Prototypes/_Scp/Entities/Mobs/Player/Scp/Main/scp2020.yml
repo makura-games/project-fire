@@ -24,7 +24,7 @@
       180: 0.7
   - type: TTS
     voice: meepo_dota_2
-#  - type: Blinkable
+  - type: Blinkable
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900

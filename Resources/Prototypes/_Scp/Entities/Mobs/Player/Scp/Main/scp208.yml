@@ -24,7 +24,7 @@
   - type: TTS
     voice: Kopatich
   - type: Mood
-#  - type: Blinkable
+  - type: Blinkable
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
