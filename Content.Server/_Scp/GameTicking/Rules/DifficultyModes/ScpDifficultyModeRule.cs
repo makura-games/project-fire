@@ -52,26 +52,25 @@ public sealed partial class ScpDifficultyModeRule : GameRuleSystem<ScpDifficulty
         if (!isGameModeStarted || rule == null)
             return;
 
-        // Получаем все работки SCP, которые соответствуют классу содержания зашедшего SCP объекта
-        var matchingScp = _prototype.EnumeratePrototypes<JobPrototype>()
-            .Where(proto => IsMatchingScpJob(ent.Comp.Class, proto, rule.PlayableWhitelist, rule.PlayableBlacklist));
+        // если для этого класса безлимит или он не настроен - ничего не закрываем
+        if (!rule.RemainingSlots.TryGetValue(ent.Comp.Class, out var remaining))
+            return;
 
-        // Забираем у каждого SCP с классом схожим с только что зашедшим слот
-        foreach (var scp in matchingScp)
+        // уменьшаем общий пул доступных объектов этого класса на 1
+        remaining = Math.Max(0, remaining - 1);
+        rule.RemainingSlots[ent.Comp.Class] = remaining;
+
+        // если лимит исчерпан - закрываем все оставшиеся слоты этого класса
+        if (remaining <= 0)
         {
-            if (scp.ID == args.JobId)
-                continue;
+            var matchingScp = _prototype.EnumeratePrototypes<JobPrototype>()
+                .Where(proto => IsMatchingScpJob(ent.Comp.Class, proto, rule.PlayableWhitelist, rule.PlayableBlacklist));
 
-            if (rule.ScpSlots.TryGetValue(ent.Comp.Class, out var slots) && slots == ScpDifficultyModeRuleComponent.UnlimitedSlotsFlag)
-                continue;
-
-            if (!_stationJobs.TryGetJobSlot(args.Station, scp, out var currentSlots))
-                continue;
-
-            if (currentSlots == null || currentSlots <= 0)
-                continue;
-
-            _stationJobs.TrySetJobSlot(args.Station, scp, currentSlots.Value - 1);
+            // Устанавливаем для каждого подходящего SCP количество слотов
+            foreach (var scp in matchingScp)
+            {
+                _stationJobs.TrySetJobSlot(args.Station, scp, 0);
+            }
         }
     }
 
@@ -94,22 +93,26 @@ public sealed partial class ScpDifficultyModeRule : GameRuleSystem<ScpDifficulty
 
     private void DealWithPlayableScp(ScpDifficultyModeRuleComponent component, EntityUid targetStation)
     {
+        component.RemainingSlots.Clear();
+
         foreach (var (classification, slots) in component.ScpSlots)
         {
             if (slots == ScpDifficultyModeRuleComponent.UnlimitedSlotsFlag)
                 continue;
 
-            // Получаем все работки SCP, которые соответствуют текущему классу содержания
             var matchingScp = _prototype.EnumeratePrototypes<JobPrototype>()
                 .Where(proto => IsMatchingScpJob(classification, proto, component.PlayableWhitelist, component.PlayableBlacklist));
 
-            // Подсчитываем, сколько будет доступно слотов
+            // считаем общий лимит объектов этого класса на раунд и запоминаем его
             var targetSlots = slots.Next(_random);
+            component.RemainingSlots[classification] = targetSlots;
 
-            // Устанавливаем для каждого подходящего SCP количество слотов
+            // каждому отдельному SCP ставим максимум 1 слот (или 0 если лимит выпал в 0)
+            var perJobSlot = targetSlots > 0 ? 1 : 0;
+
             foreach (var job in matchingScp)
             {
-                _stationJobs.TrySetJobSlot(targetStation, job, targetSlots);
+                _stationJobs.TrySetJobSlot(targetStation, job, perJobSlot);
             }
         }
     }
