@@ -22,6 +22,9 @@ public sealed partial class ScpDifficultyModeRuleComponent : Component
     [DataField(required: true)]
     public Dictionary<Classification, MinMaxExtended> ScpSlots;
 
+    [ViewVariables]
+    public Dictionary<Classification, int> RemainingSlots = new();
+
     #region Whitelist and blacklist
 
     /// <summary>
