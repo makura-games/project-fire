@@ -2,17 +2,22 @@
   id: ScpRandomVendingSnacks
   name: random vending machine spawner
   suffix: Snacks
-  parent: RandomVendingSnacks
+  parent: MarkerBase # RandomVendingSnacks
   components:
-  - type: RandomSpawner
-    rarePrototypes:
-    - Scp261
-    rareChance: 0.03
-    prototypes:
-      - ScpVendingMachineDiscount
-      - ScpVendingMachineSnack
-      - ScpVendingMachineSnackBlue
-      - ScpVendingMachineSnackOrange
-      - ScpVendingMachineSnackTeal
-      - ScpVendingMachineChang
-      - ScpVendingMachineDonut
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Structures/Machines/VendingMachines/random.rsi
+      state: snack
+  - type: EntityTableSpawner
+    table: !type:GroupSelector
+      children:
+      - id: ScpVendingMachineDiscount
+      - id: ScpVendingMachineSnack
+      - id: ScpVendingMachineSnackBlue
+      - id: ScpVendingMachineSnackOrange
+      - id: ScpVendingMachineSnackTeal
+      - id: ScpVendingMachineChang
+      - id: ScpVendingMachineDonut
+      - id: Scp261
+        weight: 0.3
