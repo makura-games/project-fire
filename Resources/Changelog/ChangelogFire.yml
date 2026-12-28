@@ -6720,3 +6720,22 @@
     message: Оку ИИ добавлено ночное зрение
   id: 614
   url: https://github.com/makura-games/project-fire/pull/1266
+- author: timur
+  time: '2026-12-27T14:58:26.0000000+00:00'
+  changes:
+  - type: Fix
+    message: исправлена возможность зайти нескольким людям за одного SCP
+  id: 615
+  url: https://github.com/makura-games/project-fire/pull/1273
+  media:
+  - url: https://github.com/user-attachments/assets/4468430e-c3b7-493f-9095-d74c2ab9f9b0
+    description: image
+- author: Wardex
+  time: '2026-12-28T11:24:11.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Обновлены карты до последней версии: Compact, Standard, Modular, Sector-02'
+  - type: Tweak
+    message: Торговые автоматы теперь не спавнятся по два на тайл
+  id: 616
+  url: https://github.com/makura-games/project-fire/pull/1275
