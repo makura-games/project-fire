@@ -6739,3 +6739,17 @@
     message: Торговые автоматы теперь не спавнятся по два на тайл
   id: 616
   url: https://github.com/makura-games/project-fire/pull/1275
+- author: timur
+  time: '2026-12-28T11:45:51.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлено 3 новых монстра в измерение SCP-106
+  - type: Add
+    message: теперь в измерении SCP-106 спавнится фейковый постер и документ о SCP-106
+  - type: Tweak
+    message: урон от костоломки изменен на 30 клеточных и 15 колющих
+  id: 617
+  url: https://github.com/makura-games/project-fire/pull/1272
+  media:
+  - url: https://github.com/user-attachments/assets/13982324-0ce5-42ac-8a61-bc928e2620cb
+    description: Скриншот-20261227-142043
