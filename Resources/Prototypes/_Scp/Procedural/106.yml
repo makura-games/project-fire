@@ -32,12 +32,30 @@
 
 - type: entity
   name: paper
-  parent: BaseDocumentInfo
+  parent: PaperScpLogo
   id: DocumentInfoScp106Fake
   categories: [HideSpawnMenu]
   components:
+  - type: Item
+    sprite: Objects/Misc/bureaucracy.rsi
+  - type: Sprite
+    sprite: _Scp/Objects/Misc/bureaucracy.rsi
+    layers:
+    - state: secret_documents
+    - state: secret_documents
+      map: [ "enum.PaperVisualLayers.Writing" ]
+      visible: false
+    - state: paper_stamp-generic
+      map: [ "enum.PaperVisualLayers.Stamp" ]
+      sprite: Objects/Misc/bureaucracy.rsi
+      visible: false
   - type: Paper
     content: info-paper-scp-106-fake-content
+    editingDisabled: True
+    stampState: paper_stamp-hos
+    stampedBy:
+    - stampedColor: '#cc0000'
+      stampedName: stamp-component-stamped-name-regional-command
 
 - type: entity
   parent: BaseItem
