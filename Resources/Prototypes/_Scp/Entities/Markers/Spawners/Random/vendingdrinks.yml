@@ -2,15 +2,20 @@
   id: ScpRandomVendingDrinks
   name: random vending machine spawner
   suffix: Drinks
-  parent: RandomVendingDrinks
+  parent: MarkerBase # RandomVendingDrinks
   components:
-  - type: RandomSpawner
-    rarePrototypes:
-    - Scp261
-    rareChance: 0.03
-    prototypes:
-      - VendingMachineCoffee
-      - ScpVendingMachineColaBlack
-      - ScpVendingMachineColaRed
-      - ScpVendingMachineSmite
-      - ScpVendingMachineSoda
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Structures/Machines/VendingMachines/random.rsi
+      state: drink
+  - type: EntityTableSpawner
+    table: !type:GroupSelector
+      children:
+      - id: VendingMachineCoffee
+      - id: ScpVendingMachineColaBlack
+      - id: ScpVendingMachineColaRed
+      - id: ScpVendingMachineSmite
+      - id: ScpVendingMachineSoda
+      - id: Scp261
+        weight: 0.3

@@ -2,23 +2,29 @@
   id: ScpRandomVending
   name: random vending machine spawner
   suffix: Any
-  parent: RandomVending
+  parent: MarkerBase # RandomVending
   components:
-  - type: RandomSpawner
-    prototypes:
-    - ScpVendingMachineChang
-    - VendingMachineCigs
-    - VendingMachineCoffee
-    - ScpVendingMachineColaBlack
-    - ScpVendingMachineColaRed
-    - ScpVendingMachineDiscount
-    - ScpVendingMachineDonut
-    - ScpVendingMachineSmite
-    - ScpVendingMachineSnack
-    - ScpVendingMachineSnackBlue
-    - ScpVendingMachineSnackOrange
-    - ScpVendingMachineSnackTeal
-    - ScpVendingMachineSoda
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Structures/Machines/VendingMachines/random.rsi
+      state: any
+  - type: EntityTableSpawner
+    table: !type:GroupSelector
+      children:
+      - id: ScpVendingMachineChang
+      - id: VendingMachineCigs
+      - id: VendingMachineCoffee
+      - id: ScpVendingMachineColaBlack
+      - id: ScpVendingMachineColaRed
+      - id: ScpVendingMachineDiscount
+      - id: ScpVendingMachineDonut
+      - id: ScpVendingMachineSmite
+      - id: ScpVendingMachineSnack
+      - id: ScpVendingMachineSnackBlue
+      - id: ScpVendingMachineSnackOrange
+      - id: ScpVendingMachineSnackTeal
+      - id: ScpVendingMachineSoda
 
 - type: entityTable
   id: ScpClothingVendorTable
