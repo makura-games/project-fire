@@ -14,8 +14,8 @@ public sealed partial class Scp106BoneBreakerCellComponent : Component
     {
         DamageDict = new()
         {
-            {"Piercing", 20f },
-			{"Cellular", 20f }
+            {"Piercing", 15f },
+			{"Cellular", 30f }
         }
     };
 }

@@ -370,6 +370,181 @@
   - type: SoundWhileAlive
 
 - type: entity
+  parent: BaseMobScp106Monster
+  id: Scp106MonsterTall
+  components:
+  - type: Sprite
+    offset: 0, 0.6
+    sprite: _Scp/Mobs/Scp106Servants/tall.rsi
+    state: icon
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      300: Dead
+  - type: GuideHelp
+    guides:
+    - ScpFear
+  - type: HTN
+    constantlyReplan: true
+    rootTask:
+      task: SimpleHostileCompound
+    blackboard:
+      VisionRadius: !type:Single
+        12
+      AggroVisionRadius: !type:Single
+        9
+      FollowRange: !type:Single
+        9
+      MeleeRange: !type:Single
+        1
+  - type: InputMover
+  - type: MobMover
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 2
+  - type: RotationVisuals
+    defaultRotation: 90
+    horizontalRotation: 90
+  - type: StandingState
+  - type: ScpRestriction
+    canStandingState: true
+  - type: Butcherable
+    spawned:
+      - id: Scp106Cloth
+        amount: 2
+  - type: AmbientSound
+    enabled: true
+    volume: -8
+    range: 8
+    sound:
+      path: /Audio/_Scp/Scp106/Servants/horn.ogg
+  - type: SoundWhileAlive
+  - type: MeleeWeapon
+    hidden: true
+    soundHit:
+      path: /Audio/Weapons/Xeno/alien_claw_flesh3.ogg
+    angle: 0
+    animation: WeaponArcClaw
+    damage:
+      types:
+        Slash: 10
+        Blunt: 10
+        Structural: 20
+
+- type: entity
+  parent: BaseMobScp106Monster
+  id: Scp106MonsterChimera
+  components:
+  - type: Sprite
+    sprite: _Scp/Mobs/Scp106Servants/chimera.rsi
+    state: icon
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      15: Dead
+  - type: GuideHelp
+    guides:
+    - ScpFear
+  - type: HTN
+    constantlyReplan: true
+    rootTask:
+      task: ScpWanderCombatCompound
+    blackboard:
+      VisionRadius: !type:Single
+        10
+      AggroVisionRadius: !type:Single
+        8
+      FollowRange: !type:Single
+        8
+      MeleeRange: !type:Single
+        1
+  - type: InputMover
+  - type: MobMover
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 5
+    baseSprintSpeed: 6
+  - type: RotationVisuals
+    defaultRotation: 90
+    horizontalRotation: 90
+  - type: StandingState
+  - type: ScpRestriction
+    canStandingState: true
+  - type: Butcherable
+    spawned:
+      - id: Scp106Cloth
+        amount: 1
+      - id: FoodMeatRotten
+        amount: 1
+  - type: AmbientSound
+    enabled: true
+    volume: -8
+    range: 6
+    sound:
+      path: /Audio/_Scp/Scp106/Servants/chimera.ogg
+  - type: SoundWhileAlive
+
+- type: entity
+  parent: BaseMobScp106Monster
+  id: Scp106MonsterTeeth
+  components:
+  - type: Sprite
+    sprite: _Scp/Mobs/Scp106Servants/teeth.rsi
+    state: icon
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      50: Dead
+  - type: GuideHelp
+    guides:
+    - ScpFear
+  - type: HTN
+    constantlyReplan: true
+    rootTask:
+      task: BasiliskCompound
+    blackboard:
+      VisionRadius: !type:Single
+        10
+      AggroVisionRadius: !type:Single
+        5
+      FollowRange: !type:Single
+        5
+      MeleeRange: !type:Single
+        1
+  - type: InputMover
+  - type: MobMover
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 4
+  - type: RotationVisuals
+    defaultRotation: 90
+    horizontalRotation: 90
+  - type: StandingState
+  - type: ScpRestriction
+    canStandingState: true
+  - type: Butcherable
+    spawned:
+      - id: Scp106Cloth
+        amount: 2
+  - type: BasicEntityAmmoProvider
+    proto: Scp127Tooth
+    capacity: 1
+    count: 1
+  - type: RechargeBasicEntityAmmo
+    rechargeCooldown: 5
+    rechargeSound: /Audio/_Sunrise/FleshCult/flesh_cultist_mutation.ogg
+    showExamineText: false
+  - type: Gun
+    fireRate: 5
+    selectedMode: SemiAuto
+    minAngle: 30
+    maxAngle: 90
+    projectileSpeed: 9
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Effects/drop.ogg
+
+- type: entity
   parent: Scp106MonsterFakeHuman
   id: Scp106MonsterFakeCorpse
   components:
