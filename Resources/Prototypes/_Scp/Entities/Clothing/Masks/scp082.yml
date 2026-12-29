@@ -15,7 +15,7 @@
       components:
       - Scp082
   - type: Item
-    size: Huge
+    size: Normal
 
 - type: entity
   parent: ClothingMaskBaseScp082
@@ -27,3 +27,14 @@
     clothingVisuals:
       mask:
       - state: mask1
+
+- type: entity
+  parent: ClothingMaskBaseScp082
+  id: ClothingMaskMustacheScp082
+  components:
+  - type: Sprite
+    state: icon-mustache
+  - type: Clothing
+    clothingVisuals:
+      mask:
+      - state: mustache

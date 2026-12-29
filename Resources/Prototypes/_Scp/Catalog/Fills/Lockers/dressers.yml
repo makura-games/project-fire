@@ -158,6 +158,8 @@
     whitelist:
       tags:
       - Scp082Clothing
+      components:
+      - Paint
     grid:
     - 0,0,21,5
     maxItemSize: Ginormous
@@ -172,7 +174,13 @@
         - !type:NestedSelector
           tableId: DresserScp082RandomEntityTable
         - !type:NestedSelector
-          tableId: DresserScp082AccessoryEntityTable
+          tableId: DresserScp082BasicAccessoryEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082FunnyAccessoryEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082RandomAccessoryEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082RandomSprayPaintEntityTable
 
 - type: entityTable
   id: DresserScp082BasicEntityTable
@@ -222,7 +230,29 @@
       weight: 0.04
 
 - type: entityTable
-  id: DresserScp082AccessoryEntityTable
+  id: DresserScp082BasicAccessoryEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: ClothingEyesGlassesScp082
+      weight: 0.05
+    - id: ClothingHeadHairShortScp082
+      weight: 0.05
+    - id: ClothingHeadHatGreyScp082
+      weight: 0.05
+
+- type: entityTable
+  id: DresserScp082FunnyAccessoryEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: ClothingHeadHairLongScp082
+      weight: 0.05
+    - id: ClothingMaskMimeScp082
+      weight: 0.05
+    - id: ClothingMaskMustacheScp082
+      weight: 0.05
+
+- type: entityTable
+  id: DresserScp082RandomAccessoryEntityTable
   table: !type:GroupSelector
     children:
     - id: ClothingEyesGlassesScp082
@@ -232,4 +262,25 @@
     - id: ClothingHeadHairLongScp082
       weight: 0.05
     - id: ClothingMaskMimeScp082
+      weight: 0.05
+    - id: ClothingMaskMustacheScp082
+      weight: 0.05
+    - id: ClothingHeadHatGreyScp082
+      weight: 0.05
+
+- type: entityTable
+  id: DresserScp082RandomSprayPaintEntityTable # чтобы мог красить одежду
+  table: !type:GroupSelector
+    children:
+    - id: SprayPaintWhite
+      weight: 0.05
+    - id: SprayPaintBlack
+      weight: 0.05
+    - id: SprayPaintBlue
+      weight: 0.05
+    - id: SprayPaintGreen
+      weight: 0.05
+    - id: SprayPaintOrange
+      weight: 0.05
+    - id: SprayPaintRed
       weight: 0.05

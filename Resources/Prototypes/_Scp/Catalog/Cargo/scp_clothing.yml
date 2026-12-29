@@ -7,3 +7,13 @@
   cost: 2000
   category: cargoproduct-category-name-science
   group: market
+
+- type: cargoProduct
+  id: Scp082Clothing
+  icon:
+    sprite: _Scp/Mobs/Scp/scp-082.rsi
+    state: clothing
+  product: CrateScp082Clothing6
+  cost: 1500
+  category: cargoproduct-category-name-science
+  group: market

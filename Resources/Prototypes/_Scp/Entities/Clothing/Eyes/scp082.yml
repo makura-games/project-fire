@@ -15,7 +15,7 @@
       components:
       - Scp082
   - type: Item
-    size: Huge
+    size: Normal
 
 - type: entity
   parent: ClothingEyesBaseScp082
