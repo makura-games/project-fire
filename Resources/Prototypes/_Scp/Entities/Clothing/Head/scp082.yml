@@ -15,7 +15,7 @@
       components:
       - Scp082
   - type: Item
-    size: Huge
+    size: Normal
 
 - type: entity
   parent: ClothingHeadBaseScp082
@@ -28,7 +28,7 @@
     clothingVisuals:
       head:
       - state: hair1
-        offset: "0, 0.1"
+        offset: "-0.02, 0.1"
 
 - type: entity
   parent: ClothingHeadBaseScp082
@@ -41,4 +41,16 @@
     clothingVisuals:
       head:
       - state: hair2
-        offset: "0, 0.1"
+        offset: "-0.02, 0.1"
+
+- type: entity
+  parent: ClothingHeadBaseScp082
+  id: ClothingHeadHatGreyScp082
+  components:
+  - type: Sprite
+    state: icon-hat1
+  - type: Clothing
+    clothingVisuals:
+      head:
+      - state: hat1
+        offset: "-0.02, 0.1"
