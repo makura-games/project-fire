@@ -6753,3 +6753,26 @@
   media:
   - url: https://github.com/user-attachments/assets/13982324-0ce5-42ac-8a61-bc928e2620cb
     description: Скриншот-20261227-142043
+- author: timur
+  time: '2026-12-30T17:28:24.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: респрайт шлема сб
+  id: 618
+  url: https://github.com/makura-games/project-fire/pull/1276
+- author: timur
+  time: '2026-12-30T17:29:03.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлены аксессуары усов и серой кепки для SCP-082
+  - type: Tweak
+    message: размер аксессуаров SCP-082 уменьшен
+  - type: Add
+    message: Теперь для SCP-082 можно заказать костюмы и аксессуары в логистике
+  - type: Add
+    message: Теперь в комоде SCP-082 может заспавниться баллончик с краской
+  id: 619
+  url: https://github.com/makura-games/project-fire/pull/1277
+  media:
+  - url: https://github.com/user-attachments/assets/e011c309-5e96-4960-af7e-d54d5710c800
+    description: Скриншот-20261229-231936
