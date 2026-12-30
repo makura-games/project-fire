@@ -1,18 +1,17 @@
 - type: entity
-  parent: BookBase
+  parent: ScpBookBase
   id: ScpPassport
+  name: ent-ScpPassport
+  description: ent-ScpPassport.desc
   components:
   - type: Sprite
     sprite: _Scp/Objects/Misc/passport.rsi
     layers:
     - state: closed
-      map: ["enum.ToggleableVisuals.Layer"]
-  - type: ItemToggle
-  - type: ToggleableVisuals
-    spriteLayer: enum.ToggleableVisuals.Layer
+      map: ["enum.ScpBookVisuals.Base"]
   - type: GenericVisualizer
     visuals:
-      enum.ToggleableVisuals.Enabled:
-        enum.ToggleableVisuals.Layer:
-          True: { state: open }
-          False: { state: closed }
+      enum.ScpBookVisualLayers.ScpBookVisualState:
+        ScpBookVisuals.Base:
+          Closed: { state: closed }
+          Open: { state: open }
