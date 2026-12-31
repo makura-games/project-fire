@@ -1,5 +1,4 @@
-﻿# Fire edit - карта вырезана
-#- type: gameMap
+﻿#- type: gameMap
 #  id: Angle
 #  mapName: 'Angle'
 #  mapPath: /Maps/_Sunrise/Station/OutPool/angle.yml
@@ -55,4 +54,5 @@
 #            SeniorPhysician: [ 1, 1 ]
 #            SeniorOfficer: [ 1, 1 ]
 #            SeniorResearcher: [ 1, 1 ]
+#
 #

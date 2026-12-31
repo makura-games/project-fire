@@ -184,7 +184,10 @@ jobs:
       if: ${{ inputs.use_private_content }}
       run: python3 ../automation/Tools/_sunrise/publishing/validate_private_code.py
 
-    # Fire edit start - обработка названий в локализации
+    # Fire edit start
+    - name: Process Sunrise Maps
+      run: python3 Tools/_fire/comment_sunrise_maps.py --path Resources/Prototypes/_Sunrise/Maps
+
     - name: Process localization
       run: python3 Tools/_fire/replace_nt.py --path Resources/Locale
     # Fire edit end
