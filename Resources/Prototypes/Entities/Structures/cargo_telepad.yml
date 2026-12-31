@@ -1,5 +1,6 @@
 - type: entity
   id: CargoTelepad
+  categories: [ HideSpawnMenu ] # Fire edit
   parent: [ BaseMachinePowered, ConstructibleMachine, BaseConstructibleMachineDestructible ]
   name: cargo telepad
   description: Beam in the pizzas and dig in.
