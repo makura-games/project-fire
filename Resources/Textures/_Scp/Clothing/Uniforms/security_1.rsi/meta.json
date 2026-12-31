@@ -11,11 +11,7 @@
             "name": "icon"
         },
         {
-<<<<<<<< HEAD:Resources/Textures/_Scp/Clothing/Uniforms/security_1.rsi/meta.json
             "name": "equipped-INNERCLOTHING",
-========
-            "name": "equipped-HELMET",
->>>>>>>> sunrise/master:Resources/Textures/_Sunrise/Objects/Fun/plushielizard_jobs/secsergeant.rsi/meta.json
             "directions": 4
         },
         {
