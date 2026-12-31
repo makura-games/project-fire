@@ -1,7 +1,7 @@
-﻿{
+{
     "version": 1,
-    "license": "CLA",
-    "copyright": "SUNRISE",
+    "license": "CC-BY-SA-3.0",
+    "copyright": "lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github), lite recolor by KaiserMaus (Github)",
     "size": {
         "x": 32,
         "y": 32
@@ -11,7 +11,11 @@
             "name": "icon"
         },
         {
+<<<<<<<< HEAD:Resources/Textures/_Scp/Clothing/Uniforms/security_1.rsi/meta.json
             "name": "equipped-INNERCLOTHING",
+========
+            "name": "equipped-HELMET",
+>>>>>>>> sunrise/master:Resources/Textures/_Sunrise/Objects/Fun/plushielizard_jobs/secsergeant.rsi/meta.json
             "directions": 4
         },
         {

@@ -1,16 +1,21 @@
 {
   "version": 1,
   "license": "CC-BY-SA-3.0",
+<<<<<<<< HEAD:Resources/Textures/_Scp/Structures/Storage/Crates/cage.rsi/meta.json
   "copyright": "Created by brainfood# 7460",
+========
+  "copyright": "Created by MakuraGames",
+>>>>>>>> sunrise/master:Resources/Textures/_Sunrise/Disease/strain_vial.rsi/meta.json
   "size": {
     "x": 32,
     "y": 32
   },
   "states": [
     {
-      "name": "base"
+      "name": "strain"
     },
     {
+<<<<<<<< HEAD:Resources/Textures/_Scp/Structures/Storage/Crates/cage.rsi/meta.json
       "name": "closed"
     },
     {
@@ -18,6 +23,12 @@
     },
     {
       "name": "open"
+========
+      "name": "blank"
+    },
+    {
+      "name": "designed"
+>>>>>>>> sunrise/master:Resources/Textures/_Sunrise/Disease/strain_vial.rsi/meta.json
     }
   ]
 }
