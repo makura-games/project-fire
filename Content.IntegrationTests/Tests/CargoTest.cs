@@ -1,4 +1,17 @@
-// Fire edit - отключено до починки на Sunrise
+using System.Collections.Generic;
+using System.Linq;
+using Content.IntegrationTests.Fixtures;
+using Content.IntegrationTests.Fixtures.Attributes;
+using Content.Server.Cargo.Components;
+using Content.Server.Cargo.Systems;
+using Content.Shared.Cargo.Prototypes;
+using Content.Shared.Mobs.Components;
+using Content.Shared.Prototypes;
+using Content.Shared.Stacks;
+using Content.Shared.Storage;
+using Content.Shared.Tools.Components;
+using Robust.Shared.GameObjects;
+using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests;
 
