@@ -95,7 +95,7 @@ public sealed partial class FloorTileSystem : EntitySystem
                 tuple.weh = false;
                 return false;
             });
-        
+
         if (!state.inRange)
         {
             if (_netManager.IsClient && _timing.IsFirstTimePredicted)
