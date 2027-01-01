@@ -221,6 +221,9 @@
   id: ScpSocks
 
 - type: Tag
+  id: CartridgeRifleHeavy127mm
+
+- type: Tag
   id: CartridgeRifleHeavy127MMM
 
 - type: Tag

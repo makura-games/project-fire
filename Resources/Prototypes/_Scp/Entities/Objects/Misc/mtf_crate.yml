@@ -662,7 +662,7 @@
     - 0,0,13,3
   - type: StorageFill
     contents:
-      - id: WeaponRifleAsh12
+      - id: SunriseWeaponRifleAsh13
       - id: ClothingBeltMtfAmmoRifleAsh12
 
 - type: entity

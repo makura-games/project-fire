@@ -2655,7 +2655,7 @@
 
 - type: listing
   id: ScpUplinkMagazineAsh12Slug
-  productEntity: MagazineAsh12Slug
+  productEntity: SunriseMagazineAsh13
   cost:
     SupplyPoint: 1
   categories:

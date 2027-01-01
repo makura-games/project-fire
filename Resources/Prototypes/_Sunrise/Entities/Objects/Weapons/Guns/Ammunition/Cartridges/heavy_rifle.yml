@@ -138,29 +138,6 @@
         color: "#65fe08"
 
 - type: entity
-  id: CartridgeRifleHeavy127mm
-  categories: [ HideSpawnMenu ] # Fire edit
-  name: cartridge (12,7mm)
-  parent: BaseCartridgeRifleHeavy
-  components:
-  - type: Tag
-    tags:
-    - CartridgeHeavyRifle
-    - CartridgeRifleHeavy127mm
-    - CartridgeRifleHeavy127MMM # Fire edit
-  - type: CartridgeAmmo
-    proto: BulletRifleHeavy127mm
-  - type: Sprite
-    scale: 0.7, 0.7
-    sprite: _Sunrise/Objects/Weapons/Guns/Ammunition/Casings/12.7x99.rsi
-    layers:
-    - state: base
-      map: [ "enum.AmmoVisualLayers.Base" ]
-    - state: tip
-      map: [ "enum.AmmoVisualLayers.Tip" ]
-      color: "#B68F0E"
-
-- type: entity
   id: CartridgeHeavyRifleRSP
   name: cartridge (7.62mmR SP)
   parent: BaseCartridgeHeavyRifleR
