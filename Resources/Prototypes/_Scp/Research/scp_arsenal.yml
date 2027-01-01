@@ -132,7 +132,7 @@
   cost: 5000
   defaultToScpScale: 0.1
   recipeUnlocks:
-  - BorgModuleAdvancedCombat
+  - BorgModuleCombatAdvanced
   radioChannels:
   - Security
 

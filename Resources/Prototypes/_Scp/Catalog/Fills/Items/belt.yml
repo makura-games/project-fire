@@ -247,7 +247,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: MagazineAsh12Slug
+      - id: SunriseMagazineAsh13
         amount: 7
 
 - type: entity
