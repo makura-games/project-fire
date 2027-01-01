@@ -1,6 +1,7 @@
 # Базальтовые и андезитовые стены нужны Sunrise-прототипам после их удаления из Wizden.
 - type: entity
   id: WallRockBasalt
+  categories: [ HideSpawnMenu ] # Fire edit
   name: basalt
   parent: WallRock
   components:
@@ -26,6 +27,7 @@
 
 - type: entity
   id: WallRockAndesite
+  categories: [ HideSpawnMenu ] # Fire edit
   name: andesite
   parent: WallRock
   components:
