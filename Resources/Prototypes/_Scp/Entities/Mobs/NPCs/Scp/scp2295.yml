@@ -107,7 +107,7 @@
   - type: ActionGrant
     actions:
     - ActionScp2295Fiber
-    - ActionOpenStorageImplant
+    - ActionScp2295Take
   - type: RotationVisuals
     defaultRotation: 0
     horizontalRotation: 90
