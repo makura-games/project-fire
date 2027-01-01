@@ -12,6 +12,18 @@
 
 - type: entity
   parent: [ClothingMaskBase, BaseRestrictedContraband]
+  id: ClothingMaskSecurityBandSkull
+  name: black security bandana
+  description: A black sec bandana to make you look cool.
+  suffix: SCP Guard
+  components:
+  - type: Sprite
+    sprite: _Scp/Clothing/Mask/skull_bandana.rsi
+  - type: Clothing
+    sprite: _Scp/Clothing/Mask/skull_bandana.rsi
+
+- type: entity
+  parent: [ClothingMaskBase, BaseRestrictedContraband]
   id: ClothingMaskSecurityBalaklava
   name: black balaklava
   description: A black security balaclava that reflects no light and appears slightly different each time it’s seen.

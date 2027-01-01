@@ -1,0 +1,88 @@
+- type: latheRecipe
+  id: Magazine545SP
+  result: Magazine545SP
+  categories:
+  - Weapons
+  completetime: 6
+  materials:
+    Steel: 500
+
+- type: latheRecipe
+  id: MagazineBox545SP
+  result: MagazineBox545SP
+  categories:
+  - Weapons
+  completetime: 5
+  materials:
+    Steel: 800
+
+- type: latheRecipe
+  id: MagazineBox545FMJ
+  result: MagazineBox545FMJ
+  categories:
+  - Weapons
+  completetime: 7
+  materials:
+    Steel: 620
+    Plasteel: 200
+
+- type: latheRecipe
+  id: Magazine545FMJ
+  result: Magazine545FMJ
+  categories:
+  - Weapons
+  completetime: 6
+  materials:
+    Steel: 400
+    Plasteel: 100
+
+- type: latheRecipe
+  id: MagazineBox545AP
+  result: MagazineBox545AP
+  categories:
+  - Weapons
+  completetime: 8
+  materials:
+    Steel: 560
+    Plasteel: 250
+    Uranium: 100
+
+- type: latheRecipe
+  id: Magazine545AP
+  result: Magazine545AP
+  categories:
+  - Weapons
+  completetime: 7
+  materials:
+    Steel: 560
+    Plasteel: 250
+    Uranium: 100
+
+- type: latheRecipe
+  id: MagazineBox545Incendiary
+  result: MagazineBox545Incendiary
+  categories:
+  - Weapons
+  completetime: 6
+  materials:
+    Steel: 200
+    Plastic: 900
+
+- type: latheRecipe
+  id: Magazine545Incendiary
+  result: Magazine545Incendiary
+  categories:
+  - Weapons
+  completetime: 7
+  materials:
+    Steel: 25
+    Plastic: 600
+
+- type: latheRecipe
+  id: Magazine545Empty
+  result: Magazine545Empty
+  categories:
+  - Weapons
+  completetime: 4
+  materials:
+    Steel: 25

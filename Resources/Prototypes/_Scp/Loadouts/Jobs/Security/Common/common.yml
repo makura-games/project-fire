@@ -11,6 +11,14 @@
     mask: ClothingMaskSecurityBandBlack
 
 - type: loadout
+  id: ScpLoadoutClothingMaskSecurityBandSkull
+  equipment:
+    mask: ClothingMaskSecurityBandSkull
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ScpbandskullClothingTimer
+
+- type: loadout
   id: ScpLoadoutClothingMaskSecurityBalaklava
   equipment:
     mask: ClothingMaskSecurityBalaklava
