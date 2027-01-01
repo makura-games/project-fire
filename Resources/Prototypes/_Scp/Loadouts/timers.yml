@@ -212,3 +212,21 @@
     requirement:
       !type:OverallPlaytimeRequirement
       time: 1800000 # 500 часов
+
+- type: loadoutEffectGroup
+  id: ScpbandskullClothingTimer
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:DepartmentTimeRequirement
+      department: HeavyContainmentSecurityService
+      time: 360000 # 100 часов
+
+- type: loadoutEffectGroup
+  id: ScpSecurityRSHTimer
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobSecurityCommander
+      time: 360000 # 100 часов

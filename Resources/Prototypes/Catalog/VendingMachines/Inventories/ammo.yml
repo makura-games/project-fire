@@ -16,3 +16,8 @@
 
     BoxLethalshot: 6
     BoxShotgunPractice: 3
+    # Fire-Start
+    MagazineBoxHeavyRifleSP: 4
+    MagazineBox545SP: 5
+    MagazineBoxRifleBig: 5
+    # Fire-End

@@ -16,6 +16,9 @@
   - MagazinePistolHighCapacityRubber
   - MagazinePistolHighCapacityEmpty
   - MagazinePistolHighCapacityFMJ
+  - MagazineBox545SP
+  - Magazine545SP
+  - Magazine545Empty
 
 - type: latheRecipePack
   id: SecurityStaticToolsScp

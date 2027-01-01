@@ -181,6 +181,8 @@
     - MagazinePistolSubMachineGunTopMounted
     - MagazineRifleFMJ
     - MagazineRifleHeavyFMJ
+    - MagazineBox545FMJ # Fire-add
+    - Magazine545FMJ # Fire-add
     - ComputerGunneryCircuitboard
     - WeaponMiniEnergyGun
     - WeaponEnergyGunPistol
@@ -226,6 +228,8 @@
     - LecterUpgrade
     - DrozdUpgrade
   #####################BOX#######################
+    - MagazineBox545Incendiary # Fire-add
+    - MagazineBox545AP # Fire-add
   # Light Rifle
     - MagazineBoxLightRifleIncendiary
     - MagazineBoxLightRifleUranium
@@ -254,6 +258,8 @@
     - BoxShellTranquilizer
     - BoxShotgunFlechette
   #####################MAGAZINE#######################
+    - Magazine545AP # Fire-add
+    - Magazine545Incendiary # Fire-add
   # LMG
     - MagazineLightRifleBeltBoxIncendiary
     - MagazineLightRifleBeltBoxUranium

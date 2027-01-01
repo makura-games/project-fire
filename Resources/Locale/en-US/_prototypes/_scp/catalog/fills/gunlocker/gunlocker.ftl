@@ -28,4 +28,7 @@ ent-GunLockerFilledM4A1 = gun safe M4A1
 ent-GunLockerFilledAR18M = gun safe AR-18 M
     .suffix = Armory, AR-18 M
     .desc = { ent-GunLocker5x3.desc }
+ent-GunLockerFilledAKS = gun safe AKS-74U
+    .suffix = Armory, AKS-74U
+    .desc = { ent-GunLocker3x3.desc }
 ent-ScpWeaponSpawner = gun safe random weapon
