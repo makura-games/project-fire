@@ -228,5 +228,5 @@
   - !type:JobRequirementLoadoutEffect
     requirement:
       !type:RoleTimeRequirement
-      role: SecurityCommander
+      role: JobSecurityCommander
       time: 360000 # 100 часов
