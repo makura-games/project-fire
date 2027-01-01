@@ -82,10 +82,11 @@ public sealed partial class FloorTileSystem : EntitySystem
         const bool inRange = true;
         var state = (inRange, location.EntityId, _biomeQuery); // Fire edit
         _map.FindGridsIntersecting(map.MapId, new Box2(map.Position - CheckRange, map.Position + CheckRange), ref state,
-            static (EntityUid entityUid, MapGridComponent grid, ref (bool weh, EntityUid EntityId, EntityQuery<BiomeComponent> query) tuple) =>
+            static (EntityUid entityUid, MapGridComponent grid, ref (bool weh, EntityUid EntityId, EntityQuery<BiomeComponent> query) tuple) => // Fire edit
             {
                 if (tuple.EntityId == entityUid)
                     return true;
+                
                 // Fire edit start
                 if (tuple.query.HasComponent(entityUid))
                     return true;
