@@ -95,7 +95,7 @@ public sealed partial class FloorTileSystem : EntitySystem
                 tuple.weh = false;
                 return false;
             });
-        // Fire-edti-end
+        // Fire-edit-end
         
         if (!state.inRange)
         {
