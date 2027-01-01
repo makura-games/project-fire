@@ -8,6 +8,7 @@ using Content.Shared.Maps;
 using Content.Shared.Physics;
 using Content.Shared.Popups;
 using Content.Shared.Stacks;
+using Content.Shared.Parallax.Biomes;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Map;
@@ -77,18 +78,25 @@ public sealed partial class FloorTileSystem : EntitySystem
         // FTLing close is okay but this makes alignment too finnicky.
         // While you may already have a tile close you want to replace when we get half-tiles that may also be finnicky
         // so we're just gon with this for now.
+        // Fire-edit-start
         const bool inRange = true;
-        var state = (inRange, location.EntityId);
+        var biomeQuery = GetEntityQuery<BiomeComponent>(); // Fire-edit
+        var state = (inRange, location.EntityId, biomeQuery);
         _map.FindGridsIntersecting(map.MapId, new Box2(map.Position - CheckRange, map.Position + CheckRange), ref state,
-            static (EntityUid entityUid, MapGridComponent grid, ref (bool weh, EntityUid EntityId) tuple) =>
+            static (EntityUid entityUid, MapGridComponent grid, ref (bool weh, EntityUid EntityId, EntityQuery<BiomeComponent> query) tuple) =>
             {
                 if (tuple.EntityId == entityUid)
                     return true;
+                // Fire-edit-start
+                if (tuple.query.HasComponent(entityUid))
+                    return true;
+                // Fire-edit-end
 
                 tuple.weh = false;
                 return false;
             });
-
+        // Fire-edti-end
+        
         if (!state.inRange)
         {
             if (_netManager.IsClient && _timing.IsFirstTimePredicted)
