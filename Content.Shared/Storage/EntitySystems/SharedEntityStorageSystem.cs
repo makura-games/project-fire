@@ -131,7 +131,7 @@ public abstract partial class SharedEntityStorageSystem : EntitySystem
         Dirty(uid, component);
 
         if (component.OpenOnMove)
-            TryOpenStorage(args.Entity, uid, requireHands: false);
+            TryOpenStorage(args.Entity, uid, requireHandsOverride: true);
     }
 
     private void OnFoldAttempt(EntityUid uid, EntityStorageComponent component, ref FoldAttemptEvent args)
@@ -426,9 +426,9 @@ public abstract partial class SharedEntityStorageSystem : EntitySystem
         return _whitelistSystem.CheckBoth(toInsert, component.Blacklist, component.Whitelist);
     }
 
-    public bool TryOpenStorage(EntityUid user, EntityUid target, bool silent = false, bool requireHands = true)
+    public bool TryOpenStorage(EntityUid user, EntityUid target, bool silent = false, bool requireHandsOverride = false)
     {
-        if (!CanOpen(user, target, silent, requireHands:requireHands))
+        if (!CanOpen(user, target, silent, requireHandsOverride: requireHandsOverride))
             return false;
 
         OpenStorage(target, user);
@@ -454,16 +454,15 @@ public abstract partial class SharedEntityStorageSystem : EntitySystem
         return component.Open;
     }
 
-    public bool CanOpen(EntityUid user, EntityUid target, bool silent = false, EntityStorageComponent? component = null, bool requireHands = true)
+    public bool CanOpen(EntityUid user, EntityUid target, bool silent = false, EntityStorageComponent? component = null, bool requireHandsOverride = false)
     {
         if (!Resolve(target, ref component))
             return false;
 
-        // Fire edit
         if (!component.Contents.Contains(user) &&
-            (!HasComp<HandsComponent>(user) && requireHands))
+            !HasComp<HandsComponent>(user)
+            && !requireHandsOverride)
             return false;
-        // Fire edit end
 
         if (_weldable.IsWelded(target))
         {
