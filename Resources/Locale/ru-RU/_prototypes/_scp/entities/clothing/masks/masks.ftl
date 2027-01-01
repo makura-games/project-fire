@@ -7,3 +7,4 @@ ent-HunkGasMask = противогаз
     .suffix = Ханк
 ent-ClothingMaskSecurityBandSkull = маска с черепом
     .desc = Бандана службы безопасности с узором черепа. Вы должно быть неверятно опытный сотрудник раз носите её!
+    .suffix = SCP охрана
