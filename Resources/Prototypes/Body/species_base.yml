@@ -210,7 +210,7 @@
   save: false
   components:
   # Fire start
-  - type: ScpHoldable
+  #- type: ScpHoldable ВРЕМЕННО УДАЛЕНО. Компонент сломан :(
   - type: FieldOfView
   - type: Blinkable
   - type: SpeakOnEyeStateChange
