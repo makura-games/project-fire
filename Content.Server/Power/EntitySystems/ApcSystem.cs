@@ -1,7 +1,11 @@
 using Content.Server.Popups;
 using Content.Server.Power.Components;
 using Content.Server.Power.Pow3r;
+// Fire edit start
+using Content.Shared.GameTicking.Components;
 using Content.Shared._Scp.Other.Blackout;
+using Content.Shared._Scp.GameTicking.Rules.ContainmentBreachRuleSystem;
+// Fire edit end
 using Content.Shared.Access.Systems;
 using Content.Shared.Administration.Logs;
 using Content.Shared.APC;
@@ -106,6 +110,19 @@ public sealed partial class ApcSystem : EntitySystem
         // We cannot update immediately, as various network/battery state is not valid yet.
         // Defer until the next tick.
         ent.Comp.NeedStateUpdate = true;
+
+        // Fire edit start
+        var query = EntityQueryEnumerator<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>();
+        while (query.MoveNext(out _, out var rule, out _))
+        {
+            if (rule.IsBreached && !rule.EnableAPC)
+            {
+                ent.Comp.MainBreakerEnabled = false;
+                if (TryComp<PowerNetworkBatteryComponent>(ent.Owner, out var battery))
+                    battery.CanDischarge = false;
+            }
+        }
+        // Fire edit end
     }
 
     [SubscribeLocalEvent]
@@ -180,6 +197,13 @@ public sealed partial class ApcSystem : EntitySystem
         // Fire edit start
         if (HasComp<MalfunctionApcComponent>(uid))
             return;
+        // Fire edit end
+        
+        // Fire edit start
+        var query = EntityQueryEnumerator<ScpContainmentBreachRuleComponent, ActiveGameRuleComponent>();
+        while (query.MoveNext(out _, out var rule, out _))
+            if (rule.IsBreached && !rule.EnableAPC)
+                return;
         // Fire edit end
 
         apc.MainBreakerEnabled = !apc.MainBreakerEnabled;

@@ -43,6 +43,15 @@ scp-description-thaumiel =
     | Безопасный: Максимум 3
     | Евклид: Максимум 3
     | Кетер: ДА
+scp-title-ContainmentBreach = ████████
+scp-description-ContainmentBreach =
+    Обычная и спокойная смена. Странно, но кофе сегодня намного вкуснее.
+    | Неигровые SCP: ████████
+    | SCP-019: ████████
+    | SCP-035: ████████
+    | Безопасный: ████████
+    | Евклид: ████████
+    | Кетер: ████████
 
 scp-title-chaos-raid = Рейд Повстанцев Хаоса
 scp-description-chaos-raid =
