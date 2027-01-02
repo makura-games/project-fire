@@ -7,3 +7,16 @@
     contents:
     - id: KeyCardEmpty
       amount: 4
+
+- type: entity
+  parent: GlockBox
+  id: RSHBox
+  name: RSH-12 box
+  description: Contains a loaded RSh-12 and three speedloaders filled with 12.7mm caliber cartridges.
+  components:
+  - type: SpawnItemsOnUse
+    items:
+      - id: WeaponRevolverRSH12
+      - id: SpeedLoader127RSH
+      - id: SpeedLoader127RSH
+      - id: SpeedLoader127RSH

@@ -6776,3 +6776,31 @@
   media:
   - url: https://github.com/user-attachments/assets/e011c309-5e96-4960-af7e-d54d5710c800
     description: Скриншот-20261229-231936
+- author: MrZero1984
+  time: '2027-01-01T20:38:18.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена маска с черепом для СБ за 100 часов игры на ОСН.
+  - type: Add
+    message: Теперь за 100 часов в лодауте НСБ будет доступен РШ-12 с ограниченным боезапасом.
+  - type: Add
+    message: Добавлен оружейный сейф с АКС-74У.
+  - type: Add
+    message: 'В пулемат были добавлены: пять ящиков патронов 5,56 на 200 штук каждый, четыре коробки патронов .308 на 40 штук каждый и пять коробок с патронами 5,45 на 60 штук каждый. Все патроны типа SP.'
+  - type: Add
+    message: В техфаб СБ был добавлен калибр 5,45 SP, типы этого патрона (зажигательные, ББ и обычный) теперь также можно получить в этом же техфабе при изучении ветки СБ научным отделом.
+  - type: Tweak
+    message: В малом магазинном подсумке теперь можно хранить 4 магазина, а не 3.
+  - type: Fix
+    message: Исправлен баг с отображением спрайта тактического шлема СБ.
+  id: 620
+  url: https://github.com/makura-games/project-fire/pull/1282
+  media:
+  - url: https://github.com/user-attachments/assets/ee0d2683-4c92-470f-8399-04256d3fc077
+    description: image
+  - url: https://github.com/user-attachments/assets/df71b08d-fe75-4ba8-bddb-ce0c92bebc1e
+    description: image
+  - url: https://github.com/user-attachments/assets/b8439a4e-2bdd-4131-9143-f3dba86cc980
+    description: image
+  - url: https://github.com/user-attachments/assets/2b30cbf6-c136-42cb-ac85-6e96f13269d5
+    description: image
