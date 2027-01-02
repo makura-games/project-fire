@@ -38,6 +38,7 @@
 
 - type: entity
   id: CartridgeRifleHeavy127mm
+  categories: [ HideSpawnMenu ] # Fire edit
   name: cartridge (12,7mm)
   parent: BaseCartridgeRifleHeavy
   components:
