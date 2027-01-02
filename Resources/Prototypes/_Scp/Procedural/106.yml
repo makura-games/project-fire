@@ -21,6 +21,43 @@
         acts: [ "Destruction" ]
 
 - type: entity
+  parent: PosterScpContainmentRoomBase
+  id: PosterScp106Fake
+  name: SCP-106 poster
+  description: Information poster for SCP-106.
+  components:
+  - type: Sprite
+    sprite: _Scp/Structures/Wallmounts/posters.rsi
+    state: scp106
+
+- type: entity
+  name: paper
+  parent: PaperScpLogo
+  id: DocumentInfoScp106Fake
+  categories: [HideSpawnMenu]
+  components:
+  - type: Item
+    sprite: Objects/Misc/bureaucracy.rsi
+  - type: Sprite
+    sprite: _Scp/Objects/Misc/bureaucracy.rsi
+    layers:
+    - state: secret_documents
+    - state: secret_documents
+      map: [ "enum.PaperVisualLayers.Writing" ]
+      visible: false
+    - state: paper_stamp-generic
+      map: [ "enum.PaperVisualLayers.Stamp" ]
+      sprite: Objects/Misc/bureaucracy.rsi
+      visible: false
+  - type: Paper
+    content: info-paper-scp-106-fake-content
+    editingDisabled: True
+    stampState: paper_stamp-hos
+    stampedBy:
+    - stampedColor: '#cc0000'
+      stampedName: stamp-component-stamped-name-regional-command
+
+- type: entity
   parent: BaseItem
   id: FakeItemScp106
   categories: [HideSpawnMenu]
@@ -98,6 +135,8 @@
       amount: 1
     - id: LootSpawnerRandomAnomalyItem
       amount: 1
+    - id: SoundEmitterScp432 # страшные звуки
+      amount: 1
 
 - type: entityTable
   id: BackroomsCorridorEntities
@@ -150,6 +189,9 @@
   id: BackroomsWalls
   table: !type:GroupSelector
     children:
+    - id: PosterScp106Fake
+      amount: 1
+      prob: 0.05
     - id: ExtinguisherCabinetFilled
       amount: 1
       prob: 0.05
@@ -170,6 +212,12 @@
     - id: Scp106MonsterBehemoth
       amount: 1
     - id: Scp106MonsterRespirator
+      amount: 1
+    - id: Scp106MonsterTeeth
+      amount: 1
+    - id: Scp106MonsterChimera
+      amount: 2
+    - id: Scp106MonsterTall
       amount: 1
 
 - type: entityTable
@@ -243,6 +291,10 @@
     contents: BaseClutter
 
   - !type:LimitedEntityDunGen
+    entity: DocumentInfoScp106Fake
+    limit: 3
+
+  - !type:LimitedEntityDunGen
     entity: Scp106Backrooms
     limit: 4
 
@@ -276,8 +328,8 @@
     limit: 1
 
   - !type:MobsDunGen
-    minCount: 5
-    maxCount: 8
+    minCount: 10
+    maxCount: 15
     contents: BackroomsMobs
 
   - !type:MiddleConnectionDunGen

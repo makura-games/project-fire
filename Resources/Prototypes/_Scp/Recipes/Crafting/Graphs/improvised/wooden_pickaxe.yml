@@ -1,0 +1,17 @@
+- type: constructionGraph
+  id: ScpWoodenPickaxe
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: pickaxe
+          steps:
+            - material: WoodPlank
+              amount: 4
+              doAfter: 2
+            - material: Cloth
+              amount: 3
+              doAfter: 2
+
+    - node: pickaxe
+      entity: ScpWoodenPickaxe

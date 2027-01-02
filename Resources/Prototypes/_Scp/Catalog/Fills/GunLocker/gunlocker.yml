@@ -221,6 +221,31 @@
         amount: 2
 
 - type: entity
+  id: GunLockerFilledAKS
+  parent: GunLocker3x3
+  name: gun safe AKS-74U
+  suffix: Armory, AKS-74U
+  components:
+  - type: Sprite
+    sprite: _Scp/Structures/Storage/GunLocker/gunlocker/base.rsi
+    noRot: true
+    layers:
+    - state: locker
+      map: ["enum.StorageVisualLayers.Base"]
+    - state: gun-0
+      sprite: _Scp/Structures/Storage/GunLocker/gunlocker/mp7.rsi
+      map: ["enum.StorageFillLayers.Fill"]
+    - state: locker_door
+      map: ["enum.StorageVisualLayers.Door"]
+    - state: locked
+      map: ["enum.LockVisualLayers.Lock"]
+      shader: unshaded
+  - type: StorageFill
+    contents:
+      - id: WeaponAKS74U
+        amount: 4
+
+- type: entity
   id: ScpWeaponSpawner
   parent: MarkerBase
   components:

@@ -155,6 +155,7 @@
   id: ScpLoadoutGroupSecurityCommanderWeapon
   name: loadout-group-weapon
   loadouts:
+  - ScpLoadoutWeaponRevolverRSH12
   - ScpLoadoutWeaponPistolACP14
   - ScpLoadoutWeaponRevolverMatebaNew
 

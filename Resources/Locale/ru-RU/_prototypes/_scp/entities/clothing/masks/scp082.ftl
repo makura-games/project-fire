@@ -5,3 +5,7 @@ ent-ClothingMaskBaseScp082 = огромная маска
 ent-ClothingMaskMimeScp082 = огромная маска мима
     .desc = { ent-ClothingMaskBaseScp082.desc }
     .suffix = SCP-082
+
+ent-ClothingMaskMustacheScp082 = огромные усы
+    .desc = Громадные черные усы. Видимо, это часть какого-то костюма.
+    .suffix = SCP-082

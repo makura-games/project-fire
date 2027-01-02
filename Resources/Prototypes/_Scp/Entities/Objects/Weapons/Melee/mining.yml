@@ -1,0 +1,64 @@
+- type: entity
+  name: wooden pickaxe
+  parent: Pickaxe
+  id: ScpWoodenPickaxe
+  description: Crooked and gnarled, but at least it’s homemade. You can use it to break up stones.
+  components:
+  - type: Tag
+    tags:
+    - Pickaxe
+  - type: Sprite
+    sprite: _Scp/Objects/Weapons/Melee/wooden_pickaxe.rsi
+    state: pickaxe
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    soundHit:
+      path: "/Audio/Weapons/smash.ogg"
+      params:
+        volume: -3
+    damage:
+      types:
+        Piercing: 4
+    attackRate: 0.5
+  - type: Wieldable
+  - type: IncreaseDamageOnWield
+    damage:
+      types:
+        Piercing: 4
+        Structural: 22
+  - type: Item
+    size: Normal
+    shape:
+    - 0,0,2,0
+    - 1,1,1,2
+    sprite: _Scp/Objects/Weapons/Melee/wooden_pickaxe.rsi
+    storedRotation: -45
+  - type: PhysicalComposition
+    materialComposition:
+      Wood: 100
+  - type: Construction
+    graph: ScpWoodenPickaxe
+    node: pickaxe
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          path: /Audio/Effects/poster_broken.ogg
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ScpMaterialWoodPlank1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: DamageOnHit # ломается после около 50 ударов
+    damage:
+      types:
+        Blunt: 2

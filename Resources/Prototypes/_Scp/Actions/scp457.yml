@@ -17,5 +17,5 @@
   - type: InstantAction
     event: !type:InstantSpawnSpellEvent
       prototype: Scp457Flame
-      posData: !type:TargetCasterPos
+      posData: !type:TargetInFront
   - type: SafeTimeRestricted

@@ -328,6 +328,27 @@
   name: ScpItemScpRandomMark
   id: ScpItemScpRandomMark
   parent: MarkerBase
+  suffix: 2022, 714, 427, 207, 133, 124
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _Scp/Objects/Scp/scp-427.rsi
+      state: icon
+  - type: ScpItemScpRandomMark
+    scpProtoIds:
+    - Scp2022
+    - Scp714
+    - Scp427
+    - Scp207
+    - Scp133
+    - Scp124
+
+- type: entity
+  name: ScpItemScpRandomMarkHeavyContainment
+  id: ScpItemScpRandomMarkHeavyContainment
+  parent: MarkerBase
+  suffix: 2908, 2398, 500, 127, 018, 005
   components:
   - type: Sprite
     layers:
@@ -338,16 +359,33 @@
     scpProtoIds:
     - Scp2908
     - Scp2398
-    - Scp2022
-    - Scp714
     - Scp500
-    - Scp427
-    - Scp330
-    - Scp207
-    - Scp133
     - Scp127
-    - Scp124
+    - Scp018
     - Scp005
+    spawnChances:
+    - 0.31
+    - 0.56
+    - 0.74
+    - 0.98
+
+- type: entity
+  name: ScpItemScpRandomMarkScp330
+  id: ScpItemScpRandomMarkScp330
+  parent: MarkerBase
+  suffix: 330
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: _Scp/Objects/Scp/scp-330.rsi
+      state: bowl
+  - type: ScpItemScpRandomMark
+    scpProtoIds:
+    - Scp330
+    spawnChances:
+    - 0.54
+    - 0.88
 
 - type: entity
   name: ScpItemScpRandomPosterMark

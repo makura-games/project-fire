@@ -71,7 +71,7 @@ public sealed partial class Scp939System : EntitySystem
         var querySleeping = EntityQueryEnumerator<Scp939Component, SleepingComponent>();
         while (querySleeping.MoveNext(out var uid, out var scp939Component, out _))
         {
-            _damageableSystem.TryChangeDamage(uid, scp939Component.HibernationHealingRate * frameTime);
+            _damageableSystem.TryChangeDamage(uid, scp939Component.HibernationHealingRate * frameTime, ignoreResistances: true, ignoreVariance: true);
         }
 
         var querySimple = EntityQueryEnumerator<Scp939Component>();

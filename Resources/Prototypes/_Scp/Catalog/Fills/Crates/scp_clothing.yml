@@ -16,3 +16,34 @@
         amount: 1
       - id: Scp2020SpaceClothing
         amount: 1
+
+- type: entity
+  id: CrateScp082Clothing6
+  parent: CrateGenericSteel
+  name: SCP-082 clothing crate
+  description: A sealed steel crate containing six accessories for SCP-082.
+  components:
+  - type: Sprite
+    scale: 1.3, 1.3
+  - type: EntityStorage
+    capacity: 10
+    airtight: false
+    whitelist:
+      tags:
+        - Scp082Clothing
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: DresserScp082BasicEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082FunnyEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082RandomEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082BasicAccessoryEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082FunnyAccessoryEntityTable
+        - !type:NestedSelector
+          tableId: DresserScp082RandomAccessoryEntityTable

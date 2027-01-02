@@ -7,6 +7,7 @@ using Content.Shared.Damage.Systems;
 using Content.Shared.FixedPoint;
 using Content.Shared.Interaction;
 using Content.Shared.Mobs;
+using Content.Shared.Prying.Components;
 using Content.Shared.Rounding;
 using JetBrains.Annotations;
 
@@ -23,7 +24,7 @@ public abstract partial class SharedScp096System
 
     private void InitializeFace()
     {
-        SubscribeLocalEvent<Scp096FaceComponent, DamageChangedEvent>(OnFaceDamageChanged);
+        SubscribeLocalEvent<Scp096FaceComponent, DamageDealtEvent>(OnFaceDamageChanged);
         SubscribeLocalEvent<Scp096FaceComponent, MobStateChangedEvent>(OnFaceMobStateChanged);
         SubscribeLocalEvent<Scp096FaceComponent, AccessibleOverrideEvent>(OnFaceAccessible);
         SubscribeLocalEvent<Scp096FaceComponent, InRangeOverrideEvent>(OnFaceInRange);
@@ -37,7 +38,7 @@ public abstract partial class SharedScp096System
     /// <summary>
     /// Метод, обрабатывающий полное исцеление лица для перехода в стандартное состояние.
     /// </summary>
-    private void OnFaceDamageChanged(Entity<Scp096FaceComponent> ent, ref DamageChangedEvent args)
+    private void OnFaceDamageChanged(Entity<Scp096FaceComponent> ent, ref DamageDealtEvent args)
     {
         if (TryGetScp096FromFace(ent, out var owner))
             ActualizeAlert(owner.Value);
@@ -62,12 +63,20 @@ public abstract partial class SharedScp096System
             case MobState.Dead:
             case MobState.Critical:
                 EnsureComp<ActiveScp096WithoutFaceComponent>(ent.Comp.FaceOwner.Value);
+
+                // Включаем возможность открывать шлюзы Alt + клик
+                if (TryComp<PryingComponent>(ent.Comp.FaceOwner.Value, out var prying))
+                    prying.Enabled = true;
                 break;
             case MobState.Invalid:
             case MobState.Alive:
                 // Используем RemCompDeferred, чтобы избежать конфликта с уже запланированным удалением
                 // (например, при воскрешении через OnRejuvenate)
                 RemCompDeferred<ActiveScp096WithoutFaceComponent>(ent.Comp.FaceOwner.Value);
+
+                // Отключаем возможность открывать шлюзы Alt + клик
+                if (TryComp<PryingComponent>(ent.Comp.FaceOwner.Value, out var prying1))
+                    prying1.Enabled = false;
                 break;
         }
     }

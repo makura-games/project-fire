@@ -185,6 +185,14 @@
 
 # Suit Storage
 - type: loadout
+  id: ScpLoadoutWeaponRevolverRSH12
+  equipment:
+    suitstorage: RSHBox
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ScpSecurityRSHTimer
+
+- type: loadout
   id: ScpLoadoutWeaponPistolACP14
   startingGear: GearWeaponPistolACP14
 

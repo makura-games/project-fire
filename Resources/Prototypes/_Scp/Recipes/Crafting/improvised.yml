@@ -15,6 +15,14 @@
   objectType: Item
 
 - type: construction
+  id: ScpWoodenPickaxe
+  graph: ScpWoodenPickaxe
+  startNode: start
+  targetNode: pickaxe
+  category: construction-category-weapons
+  objectType: Item
+
+- type: construction
   name: crafting-menu-name-WH
   id: ScpHiltWood
   graph: ScpHiltWoodGraph

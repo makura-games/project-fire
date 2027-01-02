@@ -6554,3 +6554,253 @@
     message: Прыбытие эвакуационного шаттла исправлено
   id: 601
   url: https://github.com/makura-games/project-fire/pull/1252
+- author: Wardex, John Desolator
+  time: '2026-12-15T20:04:12.0000000+00:00'
+  changes:
+  - type: Add
+    message: Сделана полноценная система амнезиаков с информационными окнами о применяемых эффектах
+  id: 602
+  url: https://github.com/makura-games/project-fire/pull/1256
+- author: Wardex
+  time: '2026-12-15T20:04:39.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Предметные объекты в ЛЗС и ТЗС теперь имеют свой собственный шанс спавна
+  - type: Tweak
+    message: Scp330 теперь имеет свой шанс спавна
+  id: 603
+  url: https://github.com/makura-games/project-fire/pull/1257
+- author: Lunar
+  time: '2026-12-16T08:39:32.0000000+00:00'
+  changes:
+  - type: Add
+    message: Пули больше не наносят урон по стамине.
+  id: 604
+  url: https://github.com/makura-games/project-fire/pull/1248
+- author: MrZero1984
+  time: '2026-12-16T08:51:40.0000000+00:00'
+  changes:
+  - type: Add
+    message: Был добавлен новый калибр 5.45x39, обычные магазины под него, а также барабанный на 95 выстрелов. 4 вида патронов - ПС (FMJ/ПП), БП (AP/ББ), зажигательный и обычный (SP).
+  - type: Add
+    message: Был добавлен АК-12 под калибр 5,45x39.
+  - type: Add
+    message: Был добавлен АКС-74У под калибр 5,45x39.
+  - type: Add
+    message: Был добавлен спидлоадер под патрон 12,7 для РШ-12.
+  - type: Add
+    message: 'Для всех (почти) ролей была добавлена медаль "Звезда Фонда" настройки снаряжения роли. Она становится доступной при условии наличия времени на следующих отделах: СБ ОСН-200 часов, СБ КО-200 часов, НС-75 часов и 500 общих часов. Данная медаль является высшей наградой, что может получить сотрудник.'
+  - type: Add
+    message: Тактический шлем МОГ Альфа-1/Омега-1 теперь имеет встроенный рабочий прибор ночного зрения, а также даёт защиту от 035, 012 и 247.
+  id: 605
+  url: https://github.com/makura-games/project-fire/pull/1232
+  media:
+  - url: https://github.com/user-attachments/assets/355aec23-4b1c-44d0-ac94-7df0443db990
+    description: image
+- author: timur
+  time: '2026-12-16T17:34:15.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: теперь SCP-049 может поднимать на руки других существ
+  - type: Tweak
+    message: теперь SCP-049 можно заковать в наручники
+  - type: Tweak
+    message: теперь SCP-049 имеет колесо эмоций
+  - type: Tweak
+    message: теперь речь SCP-049 прерывается при получении урона
+  - type: Fix
+    message: исправлена масса разумных гуманоидных SCP
+  - type: Fix
+    message: исправлен поворот спрайта SCP-049 в крите
+  id: 606
+  url: https://github.com/makura-games/project-fire/pull/1259
+- author: Wardex
+  time: '2026-12-16T17:44:52.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Временно отключён режим ШПХ до полноценной починки
+  - type: Fix
+    message: Починена регенерация SCP-939
+  - type: Fix
+    message: Исправлен туториал с гарнитурой департамента
+  id: 607
+  url: https://github.com/makura-games/project-fire/pull/1258
+- author: Wardex
+  time: '2026-12-16T19:14:02.0000000+00:00'
+  changes:
+  - type: Fix
+    message: SCP-096 снова может сдирать своё лицо!
+  id: 608
+  url: https://github.com/makura-games/project-fire/pull/1260
+- author: Wardex
+  time: '2026-12-19T12:59:14.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Карты обновлены: Compact, Standard, Modular, Sector-02'
+  id: 609
+  url: https://github.com/makura-games/project-fire/pull/1264
+- author: Wardex
+  time: '2026-12-19T14:32:29.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: Для SCP-096 добавлена возможность открывать шлюзы с помощью Alt + клик
+  id: 610
+  url: https://github.com/makura-games/project-fire/pull/1265
+- author: timur
+  time: '2026-12-24T13:32:25.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: теперь вместо гиба костоломка телепортирует в измерение SCP-106
+  - type: Tweak
+    message: при телепортации SCP-106 теперь спавнит мелкую лужу
+  id: 611
+  url: https://github.com/makura-games/project-fire/pull/1268
+- author: timur
+  time: '2026-12-26T16:12:47.0000000+00:00'
+  changes:
+  - type: Add
+    message: SCP-4449 добавлен особый японский акцент
+  - type: Add
+    message: SCP-208, SCP-2020, SCP-527, SCP-007 теперь могут моргать и умирать от SCP-173 и SCP-096
+  - type: Add
+    message: SCP-208, SCP-2020, SCP-527, SCP-049, SCP-492 добавлен вежливый акцент
+  - type: Add
+    message: SCP-4449, SCP-208, SCP-2020 сделаны нормальные слоты инвентаря
+  - type: Add
+    message: Теперь при прикосновении к SCP-457 без перчаток человек получает урон
+  - type: Add
+    message: Теперь SCP-457 поджигает сталкивающихся с ним существ
+  - type: Tweak
+    message: скорость передвижения SCP-457 увеличена на 0.5 единиц
+  - type: Tweak
+    message: Множитель регенерации SCP-457 увеличен с 2 до 5
+  - type: Tweak
+    message: скорость бега SCP-4449 увеличена на 0.3 единицы
+  - type: Tweak
+    message: способность воспламенения тайла SCP-457 теперь создает 3 пламени перед SCP-457
+  - type: Tweak
+    message: SCP-999 теперь может брать только еду и игрушки
+  - type: Tweak
+    message: SCP-457 теперь получает на 1 единицу меньше урона от воды
+  - type: Fix
+    message: многих SCP теперь нельзя покрасить
+  - type: Fix
+    message: SCP-457 теперь снова может пить топливо
+  - type: Fix
+    message: исправлен неверный спрайт удара гуманоидных SCP
+  - type: Fix
+    message: исправлен поворот спрайта SCP-082 при смерти
+  - type: Fix
+    message: гуманоидные SCP теперь могут прыгать и танцевать как обычные люди
+  - type: Fix
+    message: SCP теперь снова могут включать и выключать ночное зрение
+  - type: Fix
+    message: исправлен баг с невозможностью тащить SCP-096 с мешком на голове
+  id: 612
+  url: https://github.com/makura-games/project-fire/pull/1269
+  media:
+  - url: https://github.com/user-attachments/assets/288117f9-2685-4075-95cf-f6ae01312257
+    description: Скриншот-20261225-164001
+- author: timur
+  time: '2026-12-26T16:13:36.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлен крафт деревянной кирки
+  - type: Add
+    message: теперь шлюзы можно рассмотреть на наличие урона
+  id: 613
+  url: https://github.com/makura-games/project-fire/pull/1270
+  media:
+  - url: https://github.com/user-attachments/assets/e3d9ab54-dd9a-4199-9289-b5559353c99c
+    description: Скриншот-20261225-193316
+- author: Lunar
+  time: '2026-12-26T16:15:05.0000000+00:00'
+  changes:
+  - type: Add
+    message: Оку ИИ добавлено ночное зрение
+  id: 614
+  url: https://github.com/makura-games/project-fire/pull/1266
+- author: timur
+  time: '2026-12-27T14:58:26.0000000+00:00'
+  changes:
+  - type: Fix
+    message: исправлена возможность зайти нескольким людям за одного SCP
+  id: 615
+  url: https://github.com/makura-games/project-fire/pull/1273
+  media:
+  - url: https://github.com/user-attachments/assets/4468430e-c3b7-493f-9095-d74c2ab9f9b0
+    description: image
+- author: Wardex
+  time: '2026-12-28T11:24:11.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: 'Обновлены карты до последней версии: Compact, Standard, Modular, Sector-02'
+  - type: Tweak
+    message: Торговые автоматы теперь не спавнятся по два на тайл
+  id: 616
+  url: https://github.com/makura-games/project-fire/pull/1275
+- author: timur
+  time: '2026-12-28T11:45:51.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлено 3 новых монстра в измерение SCP-106
+  - type: Add
+    message: теперь в измерении SCP-106 спавнится фейковый постер и документ о SCP-106
+  - type: Tweak
+    message: урон от костоломки изменен на 30 клеточных и 15 колющих
+  id: 617
+  url: https://github.com/makura-games/project-fire/pull/1272
+  media:
+  - url: https://github.com/user-attachments/assets/13982324-0ce5-42ac-8a61-bc928e2620cb
+    description: Скриншот-20261227-142043
+- author: timur
+  time: '2026-12-30T17:28:24.0000000+00:00'
+  changes:
+  - type: Tweak
+    message: респрайт шлема сб
+  id: 618
+  url: https://github.com/makura-games/project-fire/pull/1276
+- author: timur
+  time: '2026-12-30T17:29:03.0000000+00:00'
+  changes:
+  - type: Add
+    message: добавлены аксессуары усов и серой кепки для SCP-082
+  - type: Tweak
+    message: размер аксессуаров SCP-082 уменьшен
+  - type: Add
+    message: Теперь для SCP-082 можно заказать костюмы и аксессуары в логистике
+  - type: Add
+    message: Теперь в комоде SCP-082 может заспавниться баллончик с краской
+  id: 619
+  url: https://github.com/makura-games/project-fire/pull/1277
+  media:
+  - url: https://github.com/user-attachments/assets/e011c309-5e96-4960-af7e-d54d5710c800
+    description: Скриншот-20261229-231936
+- author: MrZero1984
+  time: '2027-01-01T20:38:18.0000000+00:00'
+  changes:
+  - type: Add
+    message: Добавлена маска с черепом для СБ за 100 часов игры на ОСН.
+  - type: Add
+    message: Теперь за 100 часов в лодауте НСБ будет доступен РШ-12 с ограниченным боезапасом.
+  - type: Add
+    message: Добавлен оружейный сейф с АКС-74У.
+  - type: Add
+    message: 'В пулемат были добавлены: пять ящиков патронов 5,56 на 200 штук каждый, четыре коробки патронов .308 на 40 штук каждый и пять коробок с патронами 5,45 на 60 штук каждый. Все патроны типа SP.'
+  - type: Add
+    message: В техфаб СБ был добавлен калибр 5,45 SP, типы этого патрона (зажигательные, ББ и обычный) теперь также можно получить в этом же техфабе при изучении ветки СБ научным отделом.
+  - type: Tweak
+    message: В малом магазинном подсумке теперь можно хранить 4 магазина, а не 3.
+  - type: Fix
+    message: Исправлен баг с отображением спрайта тактического шлема СБ.
+  id: 620
+  url: https://github.com/makura-games/project-fire/pull/1282
+  media:
+  - url: https://github.com/user-attachments/assets/ee0d2683-4c92-470f-8399-04256d3fc077
+    description: image
+  - url: https://github.com/user-attachments/assets/df71b08d-fe75-4ba8-bddb-ce0c92bebc1e
+    description: image
+  - url: https://github.com/user-attachments/assets/b8439a4e-2bdd-4131-9143-f3dba86cc980
+    description: image
+  - url: https://github.com/user-attachments/assets/2b30cbf6-c136-42cb-ac85-6e96f13269d5
+    description: image

@@ -28,7 +28,7 @@
     - SimpleNeutral
   - type: MovementSpeedModifier
     baseWalkSpeed: 0.25
-    baseSprintSpeed: 0.5 # в основном передвигается способкой (прыжками)
+    baseSprintSpeed: 0.8 # в основном передвигается способкой (прыжками)
   - type: GhostPanelAntagonistMarker
     name: ghost-panel-antagonist-scp-minor-name
     description: ghost-panel-antagonist-scp-minor-description
@@ -90,6 +90,8 @@
     canTakeStaminaDamage: false
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: scp4449
 
 - type: startingGear
   id: Scp4449Gear

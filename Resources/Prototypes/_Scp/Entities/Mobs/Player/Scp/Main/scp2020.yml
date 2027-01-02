@@ -24,7 +24,7 @@
       180: 0.7
   - type: TTS
     voice: meepo_dota_2
-#  - type: Blinkable
+  - type: Blinkable
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
@@ -94,6 +94,7 @@
     - FootstepSound
     - DoorBumpOpener
     - Scp2020
+    - NoPaint
   - type: Satiation
     satiations:
       Hunger:
@@ -102,6 +103,8 @@
         prototype: NormalSatiationThirst
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: politeScp
 
 - type: startingGear
   id: Scp2020FormalGear

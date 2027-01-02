@@ -39,7 +39,7 @@ public sealed partial class EntityStorageSystem : SharedEntityStorageSystem
         if (args.Cancelled || args.Handled)
             return;
 
-        if (!CanOpen(args.User, ent, requireHands:false))
+        if (!CanOpen(args.User, ent, requireHandsOverride: true))
             return;
 
         DoOpenStorage(ent.Owner, ent.Comp, args.User);

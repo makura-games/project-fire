@@ -224,7 +224,7 @@
         location: Middle
         whitelist:
           components:
-          - Edible
+          - FlavorProfile
           tags:
           - Payload
         blacklist:

@@ -1,8 +1,9 @@
-﻿using Content.Server._Sunrise.Helpers;
+﻿using Content.Server._Scp.Scp106.Systems;
+using Content.Server._Sunrise.Helpers;
 using Content.Server.Chat.Systems;
 using Content.Shared._Scp.Scp106.Components;
 using Content.Shared._Scp.Scp106.Containment;
-using Content.Shared.Gibbing;
+using Content.Shared.Damage.Systems;
 using Content.Shared.Humanoid;
 using Content.Shared.Mobs.Systems;
 using Robust.Server.Audio;
@@ -19,8 +20,9 @@ public sealed partial class Scp106ContainmentSystem : SharedScp106ContainmentSys
     [Dependency] private AudioSystem _audio = default!;
     [Dependency] private MobStateSystem _mobState = default!;
     [Dependency] private TransformSystem _transform = default!;
-    [Dependency] private GibbingSystem _gibbing = default!;
     [Dependency] private SunriseHelpersSystem _helpers = default!;
+    [Dependency] private Scp106System _scp106 = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
 
     private static readonly SoundSpecifier ContainSound = new SoundPathSpecifier("/Audio/_Scp/scp106_contained_sound.ogg");
 
@@ -42,7 +44,9 @@ public sealed partial class Scp106ContainmentSystem : SharedScp106ContainmentSys
         if (!TryContain())
             return;
 
-        _gibbing.Gib(args.OtherEntity);
+        _damageable.TryChangeDamage(args.OtherEntity, ent.Comp.Damage, ignoreResistances: true, origin: ent);
+
+        _ = _scp106.SendToBackrooms(args.OtherEntity);
 
         _audio.PlayGlobal(ContainSound, Filter.BroadcastMap(Transform(ent).MapID), true);
         _chat.DispatchStationAnnouncement(ent, Loc.GetString("scp106-return-to-containment"));
@@ -75,3 +79,4 @@ public sealed partial class Scp106ContainmentSystem : SharedScp106ContainmentSys
         return true;
     }
 }
+

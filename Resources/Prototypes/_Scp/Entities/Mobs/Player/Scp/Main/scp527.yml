@@ -18,7 +18,7 @@
   - type: TTS
     voice: ChocolateFabricWonka
   - type: Mood
-#  - type: Blinkable
+  - type: Blinkable
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
@@ -89,6 +89,8 @@
         prototype: NormalSatiationThirst
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: politeScp
 
 - type: startingGear
   id: Scp527Gear

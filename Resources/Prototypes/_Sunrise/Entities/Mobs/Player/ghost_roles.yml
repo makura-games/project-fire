@@ -151,8 +151,6 @@
     - CableDetStack
     - BoxDetonator
     - MedkitCombatFilled
-    - Bluecrystal10
-    - Crystallite15
 
 - type: startingGear
   id: ERTSecurityGearRed
@@ -249,8 +247,6 @@
     - WeaponRevolverSpearhead
     - BoxShotgunHoly
     - DrinkHolyWaterFull
-    - Bluecrystal10
-    - Crystallite15
 
 - type: startingGear
   id: ERTChaplainGearGamma
@@ -279,8 +275,6 @@
     - WeaponRevolverSpearhead
     - BoxShotgunHoly
     - DrinkHolyWaterFull
-    - Bluecrystal15
-    - Crystallite20
 
 # Engineer
 - type: startingGear
@@ -374,10 +368,10 @@
     back:
     - BoxErtBaseKit
     - AdvancedJetInjector
-    - JugPunctTranex
-    - JugPyraDerma
-    - JugDexPlusSaline
-    - JugTrico
+    - VialBluespacePunctTranex
+    - VialBluespacePyraDerma
+    - VialBluespaceDexPlusSaline
+    - VialBluespaceTrico
     - BeakerSmallArith
     - MedkitCombatFilled
     - ChemistryBottleOmnizine
@@ -405,10 +399,10 @@
   storage:
     back:
     - BoxErtBaseKit
-    - JugPunctTranex
-    - JugPyraDerma
-    - JugDexPlusSaline
-    - JugTrico
+    - VialBluespacePunctTranex
+    - VialBluespacePyraDerma
+    - VialBluespaceDexPlusSaline
+    - VialBluespaceTrico
     - BeakerSmallArith
     - DefibrillatorCompact
     - MedkitCombatFilled
@@ -443,8 +437,6 @@
     - LightReplacer
     - BoxCleanerGrenades
     - CrowbarRed
-    - Bluecrystal10
-    - Crystallite15
 
 - type: startingGear
   id: ERTJanitorGearGamma
@@ -470,5 +462,3 @@
     - BoxCleanerGrenades
     - CrowbarRed
     - ClothingHandsPowerGlovesNoUplink
-    - Bluecrystal15
-    - Crystallite20

@@ -111,7 +111,7 @@
    - !type:TileNotBlocked
 
  - type: entity
-   parent: Airlock
+   parent: ScpAirlock
    id: ScpAirlockLogotype
    components:
    - type: Sprite

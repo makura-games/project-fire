@@ -27,6 +27,8 @@
   - MagazinePistolSubMachineGunTopMounted
   - MagazineRifleFMJ
   - MagazineRifleHeavyFMJ
+  - MagazineBox545FMJ
+  - Magazine545FMJ
   technologyPrerequisites:
   - scp_NonlethalAmmunition
   radioChannels:
@@ -60,6 +62,8 @@
   - MagazinePistolHighCapacityAP
   - MagazineBoxHeavyRifleAP
   - MagazineRifleHeavyAP
+  - MagazineBox545AP
+  - Magazine545AP
   radioChannels:
   - Security
 
@@ -132,7 +136,7 @@
   cost: 5000
   defaultToScpScale: 0.1
   recipeUnlocks:
-  - BorgModuleAdvancedCombat
+  - BorgModuleCombatAdvanced
   radioChannels:
   - Security
 
@@ -184,6 +188,8 @@
   - MagazineRifleBoxIncendiary # Sunrise-Add
   - MagazineLightRifleBeltBoxIncendiary # Sunrise-Add
   - SpeedLoaderShotgunIncendiary # Sunrise-Add
+  - MagazineBox545Incendiary # Fire-Add
+  - Magazine545Incendiary # Fire-Add
   radioChannels: # Sunrise-Add
   - Security
 

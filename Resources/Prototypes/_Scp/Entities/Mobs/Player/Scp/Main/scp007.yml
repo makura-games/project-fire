@@ -18,7 +18,7 @@
   - type: TTS
     voice: DeathNoteYagami
   - type: Mood
-#  - type: Blinkable
+  - type: Blinkable
   - type: AutoGhostRole
     disconnectDelay: 600
     pollDuration: 900
@@ -70,6 +70,7 @@
     - CannotSuicide
     - DoorBumpOpener
     - Scp007
+    - NoPaint
   - type: Body
   - type: Paws
     screamInterval: 3

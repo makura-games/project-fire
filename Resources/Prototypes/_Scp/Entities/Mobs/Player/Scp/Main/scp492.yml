@@ -75,6 +75,8 @@
     canTakeStaminaDamage: false
   - type: Vocal
     emoteSounds: MaleHuman
+  - type: ReplacementAccent
+    accent: politeScp
 
 - type: startingGear
   id: Scp492Gear

@@ -1,5 +1,6 @@
 using Content.Shared._Scp.Mobs.Components;
 using Content.Shared.GameTicking;
+using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
@@ -10,8 +11,8 @@ public sealed partial class ScpItemScpRandomSystem : EntitySystem
     [Dependency] private EntityLookupSystem _lookup = default!;
     [Dependency] private IRobustRandom _random = default!;
 
-    private List<EntProtoId<ScpComponent>>? _scpProtoIds;
-    private float? _currentSpawnChance;
+    private Dictionary<string, List<EntProtoId<ScpComponent>>> _pools = new();
+    private Dictionary<string, float> _spawnChancesPool = new();
 
     public override void Initialize()
     {
@@ -23,44 +24,77 @@ public sealed partial class ScpItemScpRandomSystem : EntitySystem
 
     private void OnMapInit(Entity<ScpItemScpRandomMarkComponent> ent, ref MapInitEvent args)
     {
-        if (_scpProtoIds == null)
-            _scpProtoIds = ent.Comp.ScpProtoIds;
+        var entProtoId = MetaData(ent).EntityPrototype?.ID;
 
-        if (_currentSpawnChance == null)
-            _currentSpawnChance = _random.Pick(ent.Comp.SpawnChances);
+        if (entProtoId == null)
+            return;
 
-        var targetScpProtoId = _random.Pick(_scpProtoIds);
-        var targetPosterProtoId = $"Poster{targetScpProtoId}";
-        _scpProtoIds.Remove(targetScpProtoId);
+        if (!_pools.TryGetValue(entProtoId, out var pool))
+        {
+            pool = new(ent.Comp.ScpProtoIds);
+            _pools.TryAdd(entProtoId, pool);
+        }
 
-        if (!ProtoMan.HasIndex(targetScpProtoId) ||
-            !_random.Prob(_currentSpawnChance.Value))
+        if (!_spawnChancesPool.TryGetValue(entProtoId, out var spawnChance))
+        {
+            spawnChance = ent.Comp.SpawnChances.Count > 0
+                ? _random.Pick(ent.Comp.SpawnChances)
+                : 1.0f;
+            _spawnChancesPool.TryAdd(entProtoId, spawnChance);
+        }
+
+        if (pool.Count == 0)
         {
             QueueDel(ent);
             return;
         }
 
-        if (ProtoMan.HasIndex(targetPosterProtoId))
-        {
-            var lookup = _lookup.GetEntitiesInRange(ent, ent.Comp.PosterSearchRange);
-            foreach (var entity in lookup)
-            {
-                if (!HasComp<ScpItemScpRandomPosterMarkComponent>(entity))
-                    continue;
+        var targetScpProtoId = _random.Pick(pool);
+        pool.Remove(targetScpProtoId);
 
-                Spawn(targetPosterProtoId, Transform(entity).Coordinates);
-                QueueDel(entity);
-                break;
-            }
+        if (!_random.Prob(spawnChance))
+        {
+            QueueDel(ent);
+            return;
         }
 
-        Spawn(targetScpProtoId, Transform(ent).Coordinates);
+        if (!ProtoMan.HasIndex(targetScpProtoId))
+        {
+            QueueDel(ent);
+            return;
+        }
+
+        var coordinates = Transform(ent).Coordinates;
+        TrySpawnPoster(ent, coordinates, targetScpProtoId);
+
+        Spawn(targetScpProtoId, coordinates);
         QueueDel(ent);
+    }
+
+    private void TrySpawnPoster(
+        Entity<ScpItemScpRandomMarkComponent> markEnt,
+        EntityCoordinates origin,
+        string scpProtoId)
+    {
+        var posterProtoId = new EntProtoId($"Poster{scpProtoId}");
+
+        if (!ProtoMan.HasIndex(posterProtoId.Id))
+            return;
+
+        foreach (var entity in _lookup.GetEntitiesInRange(origin, markEnt.Comp.PosterSearchRange))
+        {
+            if (!HasComp<ScpItemScpRandomPosterMarkComponent>(entity))
+                continue;
+
+            Spawn(posterProtoId, Transform(entity).Coordinates);
+            QueueDel(entity);
+            break;
+        }
     }
 
     private void OnRoundEnd(RoundRestartCleanupEvent args)
     {
-        _scpProtoIds = null;
-        _currentSpawnChance = null;
+        _pools.Clear();
+        _spawnChancesPool.Clear();
     }
 }

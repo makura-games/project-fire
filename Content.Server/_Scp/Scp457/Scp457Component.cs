@@ -48,7 +48,7 @@ public sealed partial class Scp457Component : Component
     public float DamageModifierLimit = 3f;
 
     [DataField]
-    public float RegenerationModifierLimit = 2f;
+    public float RegenerationModifierLimit = 5f;
 
     [DataField]
     public string BodyFixtureId = "fix1";

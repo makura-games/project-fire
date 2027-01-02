@@ -1,0 +1,10 @@
+ent-BaseMagazineBox545 = crate of ammunition (5,45)
+    .desc = A cardboard box for 5.45mm cartridges. Designed for storing ammunition with semi-jacketed, expanding bullets.
+ent-MagazineBox545SP = crate of ammunition (5,45)
+    .desc = { ent-BaseMagazineBox545.desc }
+ent-MagazineBox545AP = crate of ammunition (5,45 AP)
+    .desc = A cardboard box containing 5.45mm cartridges. Designed for the storage of armor-piercing ammunition.
+ent-MagazineBox545FMJ = crate of ammunition (5,45 FMJ)
+    .desc = A cardboard box containing 5.45mm cartridges. Intended for the storage of standard ammunition.
+ent-MagazineBox545Incendiary = crate of ammunition (5,45 Incendiary)
+    .desc = A cardboard box for 5.45mm cartridges. Designed for the storage of self-igniting incendiary ammunition.

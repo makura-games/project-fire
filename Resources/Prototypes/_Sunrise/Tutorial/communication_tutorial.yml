@@ -224,7 +224,7 @@
   conditions:
   - !type:ChatMessageListenedCondition
     kind: DepartmentRadio
-    channel: Engineering
+    channel: EngineeringTechnicalService # Fire edit
 
 - type: tutorialStep
   id: CommTutHelpRequestExample
@@ -371,12 +371,19 @@
     ears: CommunicationTutorialHeadset
 
 - type: entity
-  parent: ClothingHeadsetEngineering
+  parent: ClothingHeadsetEngineeringTechnicalService # Fire edit
   id: CommunicationTutorialHeadset
   suffix: Tutorial
   categories: [ HideSpawnMenu ]
   components:
   - type: TelecomExempt
+  # Fire edit start
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - EncryptionKeyEngineeringTechnicalService
+      - EncryptionKeyCommon
+  # Fire edit end
 
 - type: entity
   parent: MessengerServer
